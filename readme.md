@@ -242,6 +242,7 @@ _Native or cross-platform Android applications._
 - [prateek-chaubey/YTPro](https://github.com/prateek-chaubey/YTPro) - YouTube client with older Android version support, background player, Google Gemini ✨ and many more features.
 - [alexch33/super-video-downloader](https://github.com/alexch33/super-video-downloader) - Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using YouTube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS.
 - [shibaFoss/AIO-Video-Downloader](https://github.com/shibaFoss/AIO-Video-Downloader) - 📥 Powerful Video/Audio Downloader for Android — Open Source, Ad-Free, and Built on yt-dlp for a Seamless, User-Centric Experience.
+- [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Finds videos and files on web pages in a built-in browser with ad blocking, including HLS and DASH streams, with quality and audio track choice; also handles torrents and plain links.
 
 ## Browser extensions and userscripts
 
