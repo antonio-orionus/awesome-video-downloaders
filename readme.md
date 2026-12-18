@@ -216,6 +216,7 @@ _Desktop apps that ship for at least two of {Windows, macOS, Linux} — Electron
 
 _Apps that build and ship for Windows only — WPF, WinForms, .NET, batch scripts, AutoHotkey, PowerShell._
 
+- [aryandas079/youtube_video_download](https://github.com/aryandas079/youtube_video_download) - A WinUI 3 media downloader with video, audio and playlist support powered by yt-dlp and FFmpeg.
 - [kannagi0303/yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) - Windows GUI for yt-dlp.
 - [Bluegrams/Vividl](https://github.com/Bluegrams/Vividl) - Modern Windows GUI for YouTube-dl/ yt-dlp. Download videos from hundreds of websites.
 - [database64128/youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - WPF GUI for YouTube-dl and yt-dlp.
