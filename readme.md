@@ -216,7 +216,6 @@ _Desktop apps that ship for at least two of {Windows, macOS, Linux} — Electron
 
 _Apps that build and ship for Windows only — WPF, WinForms, .NET, batch scripts, AutoHotkey, PowerShell._
 
-- [aryandas079/youtube_video_download](https://github.com/aryandas079/youtube_video_download) - A WinUI 3 media downloader with video, audio and playlist support powered by yt-dlp and FFmpeg.
 - [kannagi0303/yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) - Windows GUI for yt-dlp.
 - [Bluegrams/Vividl](https://github.com/Bluegrams/Vividl) - Modern Windows GUI for YouTube-dl/ yt-dlp. Download videos from hundreds of websites.
 - [database64128/youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - WPF GUI for YouTube-dl and yt-dlp.
@@ -227,6 +226,7 @@ _Apps that build and ship for Windows only — WPF, WinForms, .NET, batch script
 - [2harshpandey/ClipToast](https://github.com/2harshpandey/ClipToast) - Downloads the link on your clipboard with a global hotkey or a tray click, showing progress, cancel and play buttons in native toast notifications.
 - [taherx7/MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader) - YouTube playlists Music with cover/art downloading ,Open source tool.
 - [ivan-an/YouStealD](https://github.com/ivan-an/YouStealD) - Qt GUI application for downloading videos, playlists and monitoring streams.
+- [aryandas079/Haze_Media_Downloader](https://github.com/aryandas079/Haze_Media_Downloader) - WinUI 3 media downloader with video, audio and playlist support powered by yt-dlp and FFmpeg.
 
 ## Linux-only desktop apps
 
