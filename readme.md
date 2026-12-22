@@ -26,17 +26,17 @@ Every cross-platform desktop GUI on the list, ranked by total features (each fea
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.1k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
 | 3 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
 | 4 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 250 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
-| 5 | [Arroxy](https://github.com/antonio-orionus/Arroxy)<br><sub>Electron · GPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 961 | 2026‑12 | **31** | in-app YouTube browser · download profiles · cookie-free PO tokens |
+| 5 | [Arroxy](https://github.com/antonio-orionus/Arroxy)<br><sub>Electron · GPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 962 | 2026‑12 | **31** | in-app YouTube browser · download profiles · cookie-free PO tokens |
 | 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
-| 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.3k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 868 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 872 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
 | 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 598 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
 | 12 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
 | 13 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 10.9k | 2026‑12 | **24** | built-in video compressor |
 | 14 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
-| 15 | [mediaharbor](https://github.com/MediaHarbor/mediaharbor)<br><sub>Electron · GPL-3.0 · MS Store</sub> | 268 | 2026‑12 | **22** | Tidal / Qobuz / Deezer · built-in player |
+| 15 | [mediaharbor](https://github.com/MediaHarbor/mediaharbor)<br><sub>Electron · GPL-3.0 · MS Store</sub> | 269 | 2026‑12 | **22** | Tidal / Qobuz / Deezer · built-in player |
 | 16 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 807 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
 | 17 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri · GPL-3.0 · Flathub</sub> | 75 | 2026‑12 | **20** | preset system · video converter mode |
 | 18 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron · custom</sub> | 29 | 2026‑11 | **19** | nine platforms · built-in editor · browser extension |
@@ -45,7 +45,7 @@ Every cross-platform desktop GUI on the list, ranked by total features (each fea
 | 21 | [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron · MIT</sub> | 47 | 2026‑10 | **13** | turbo mode · clip studio |
 | 22 | [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python/PyQt · GPL-3.0 · 🪟🐧 · Flathub, Winget</sub> | 36 | 2026‑12 | **13** | PGP-verified yt-dlp updates |
 | 23 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 44 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
-| 24 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 233 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
+| 24 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 234 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
 | 25 | [YT-Forge](https://github.com/Shaikh-Suja-Rahaman/YT-Forge)<br><sub>Electron · MIT</sub> | 42 | 2026‑10 | **9** |  |
 | 26 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 527 | 2026‑11 | **9** | channel-first UI · size & ETA preview |
 | 27 | [cosmo-downloader](https://github.com/seckinaktunc/cosmo-downloader)<br><sub>Electron · custom · 🪟🐧</sub> | 69 | 2026‑12 | **8** | granular codec / bitrate UI |
