@@ -23,27 +23,31 @@ A project is eligible if **all** of the following are true:
 ## Adding an entry
 
 1. Pick the right section: Cross-platform desktop GUIs, Windows-only desktop apps, Linux-only desktop apps, Android apps, iOS and macOS apps, Browser extensions and userscripts, or Self-hosted.
-2. Add the entry in this exact format:
+2. Add a row at the end of the section's table, in this exact format:
 
    ```
-   - [owner/name](https://github.com/owner/name) - Short description ending with a period.
+   | [name](https://github.com/owner/name)<br><sub>stack · license</sub> |  |  | trait · trait · trait |
    ```
 
-3. Sort by relevance within the section — established, well-maintained projects toward the top; newer or less-polished entries lower.
+   Leave ⭐ and Pushed empty: a daily job fills them in and sorts the table by stars.
+3. Cross-platform desktop GUIs are ranked by features, so that table has two more columns. Leave `#` and Score empty too; the maintainer audits the app, then fills them in and adds it to the capabilities matrix:
+
+   ```
+   |  | [name](https://github.com/owner/name)<br><sub>stack · license</sub> |  |  |  | trait · trait · trait |
+   ```
+
 4. Open a pull request. The title should be `Add owner/name`. The description should briefly explain why the project meets the criteria above.
 
-## Description style
+## "Stands out for" style
 
-- One sentence is best. Two short sentences max.
-- Sentence case. End with a period.
-- No marketing language ("blazing fast", "next-generation", "premium", "🚀").
-- No emojis at the start. The Awesome badge is the only decoration.
-- Don't restate the section name (e.g. don't write "A cross-platform downloader for…" inside the cross-platform section).
-- Mention what's distinctive: what platforms, what sites, what UX.
+- At most three short traits, separated by ` · `. No full sentences.
+- Say what sets the app apart: sites, workflow, integrations. Skip what every app here does.
+- No marketing language ("blazing fast", "next-generation", "premium", "🚀") and no emojis.
+- Don't restate the section name or the stack.
 
 ## Updating an entry
 
-If a project is renamed, relocates, changes scope, or its description becomes inaccurate, open a PR to update it.
+If a project is renamed, relocates, changes scope, or its row becomes inaccurate, open a PR to update it.
 
 ## Removing an entry
 

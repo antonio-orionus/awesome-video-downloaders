@@ -17,6 +17,8 @@ import re
 import sys
 
 README = "readme.md"
+BOARD_START = "\n## Cross-platform desktop GUIs\n"
+BOARD_END = "<table>"  # the capabilities matrix
 GROUP_SIZES = [7, 11, 7, 5, 4, 7, 9]
 GROUP_NAMES = ["S", "D", "Q", "P", "Su", "A", "Au"]
 REPO_RE = re.compile(r"github\.com/([\w.-]+/[\w.-]+)")
@@ -46,8 +48,12 @@ def matrix_rows(src):
     return rows
 
 
+def board_text(src):
+    return src.split(BOARD_START)[1].split(BOARD_END)[0]
+
+
 def board_rows(src):
-    board = src.split('### The board')[1].split('### Capabilities matrix')[0]
+    board = board_text(src)
     rows = {}
     for line in [l for l in board.splitlines() if re.match(r'\| \d+ \|', l)]:
         parts = [p.strip() for p in line.strip().strip('|').split('|')]
@@ -134,7 +140,7 @@ def cmd_apply(args):
     end = src.index('</tbody>')
     src = src[:start] + "\n" + "\n".join(lines_m) + "\n" + src[end:]
 
-    board = src.split('### The board')[1].split('### Capabilities matrix')[0]
+    board = board_text(src)
     out, i = [], 0
     for line in board.splitlines():
         if re.match(r'\| \d+ \|', line):
@@ -142,8 +148,8 @@ def cmd_apply(args):
         else:
             out.append(line)
     assert i == len(brows)
-    # splitlines()/join() drops board's trailing newline(s); re-attach them so the
-    # heading stays on its own line (refresh-board-data.py needs it as its own line).
+    # splitlines()/join() drops board's trailing newline(s); re-attach them so
+    # the matrix's <table> stays on its own line.
     gap = board[len("\n".join(board.splitlines())):]
     src = src.replace(board, "\n".join(out) + gap)
     open(README, "w", encoding="utf-8").write(src)

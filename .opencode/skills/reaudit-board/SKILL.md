@@ -85,7 +85,6 @@ python3 scripts/apply-board-audit.py verify
 - `audits.md`: add a row per project to the log (date, project, depth with SHA, changes),
   and update the project's line in "Latest audit per row".
 - **Stands out for** in the board (at most three short traits) for rows whose story changed materially.
-- **List description bullets** for big movers.
 
 ### 7. Verify and commit
 
