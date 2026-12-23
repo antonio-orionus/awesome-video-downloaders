@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Refresh the mechanical cells of The board in readme.md.
+"""Refresh the mechanical cells of every app table in readme.md.
 
-For every row, fetch stars / last push / license via `gh api repos/<owner>/<repo>`
-and update the ⭐ and Pushed cells and the license in the Project cell's <sub> line
-(`stack · license · ...`). Feature cells, scores, and row order are never touched. Requires the gh CLI. Use --dry-run to preview changes.
+An app table is any Markdown table with Project, ⭐ and Pushed columns. For every row,
+fetch stars / last push / license via `gh api repos/<owner>/<repo>` and update the ⭐ and
+Pushed cells and the license in the Project cell's <sub> line (`stack · license · ...`).
+Tables with a Score column (the board) keep their row order; the others are sorted by ⭐.
+Feature cells and scores are never touched. Requires the gh CLI. Use --dry-run to preview
+changes.
 """
 
 import argparse
@@ -11,12 +14,11 @@ import json
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 README = "readme.md"
-BOARD_HEADING = "### The board"
-NEXT_HEADING = "### Capabilities matrix"
-
-HEADER = ["#", "Project", "⭐", "Pushed", "Score", "Stands out for"]
+LIVE_COLUMNS = {"Project", "⭐", "Pushed"}
+FETCH_WORKERS = 8
 
 REPO_RE = re.compile(r"github\.com/([\w.-]+/[\w.-]+)")
 SUB_RE = re.compile(r"<sub>(.*?)</sub>")
@@ -37,6 +39,12 @@ def row_name(project_cell):
 
 def format_stars(n):
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
+def parse_stars(cell):
+    if not cell:
+        return 0
+    return float(cell[:-1]) * 1000 if cell.endswith("k") else float(cell)
 
 
 def get_license(project_cell):
@@ -67,41 +75,55 @@ def fetch_repo(repo):
     }
 
 
-def refresh_row(cells, dry_run):
-    """Return (changed, fetch_failed)."""
-    match = REPO_RE.search(cells[1])
-    if not match:
-        print(f"  ! {row_name(cells[1])}: no GitHub repo link, skipped")
-        return False, False
-    repo = match.group(1).removesuffix(".git")
-    data = fetch_repo(repo)
-    if data is None:
-        return False, True
-    license_ = data["license"] if data["license"] not in SKIP_LICENSES else None
-    if license_ and get_license(cells[1]) is None:
-        sys.exit(f"{row_name(cells[1])}: Project cell has no `<sub>stack · license</sub>` line")
+def row_repo(project_cell):
+    match = REPO_RE.search(project_cell)
+    return match.group(1).removesuffix(".git") if match else None
+
+
+def find_tables(lines):
+    """Yield (header cells, index of the first row, index after the last row)."""
+    i = 0
+    while i < len(lines):
+        header = split_row(lines[i]) if lines[i].startswith("|") else []
+        if not LIVE_COLUMNS <= set(header):
+            i += 1
+            continue
+        start = end = i + 2  # skip the header and the |---| line
+        while end < len(lines) and lines[end].startswith("|"):
+            end += 1
+        yield header, start, end
+        i = end
+
+
+def refresh_row(row, data):
+    """Update the row's cells (a dict by column name). Return True if anything changed."""
+    name = row_name(row["Project"])
     changes = []
 
     def update(label, old, new):
-        if new is not None and new != old:
+        if new and new != old:
             changes.append(f"{label} {old or '—'} → {new}")
-            return not dry_run
+            return True
         return False
 
     stars = format_stars(data["stars"]) if data["stars"] is not None else None
-    if update("⭐", cells[2], stars):
-        cells[2] = stars
-    if update("Pushed", cells[3], data["pushed"] or None):
-        cells[3] = data["pushed"]
-    if update("License", get_license(cells[1]), license_):
-        cells[1] = set_license(cells[1], license_)
+    if update("⭐", row["⭐"], stars):
+        row["⭐"] = stars
+    if update("Pushed", row["Pushed"], data["pushed"]):
+        row["Pushed"] = data["pushed"]
+    license_ = data["license"] if data["license"] not in SKIP_LICENSES else None
+    old_license = get_license(row["Project"])
+    if license_ and old_license is None:
+        print(f"  ! {name}: no `<sub>stack · license</sub>` line, license skipped", file=sys.stderr)
+    elif update("License", old_license, license_):
+        row["Project"] = set_license(row["Project"], license_)
     if changes:
-        print(f"  {row_name(cells[1])}: {'; '.join(changes)}")
-    return bool(changes), False
+        print(f"  {name}: {'; '.join(changes)}")
+    return bool(changes)
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Refresh stars, last push, and license cells in The board.")
+    ap = argparse.ArgumentParser(description="Refresh stars, last push, and license cells in readme.md's app tables.")
     ap.add_argument("--dry-run", action="store_true", help="print changes without writing readme.md")
     ap.add_argument("--strict", action="store_true", help="exit non-zero if any repo fetch fails")
     args = ap.parse_args()
@@ -109,45 +131,50 @@ def main():
     with open(README, encoding="utf-8") as fh:
         text = fh.read()
     lines = text.splitlines()
-    try:
-        start = lines.index(BOARD_HEADING)
-        end = lines.index(NEXT_HEADING, start)
-    except ValueError:
-        sys.exit(f"could not find {BOARD_HEADING!r} / {NEXT_HEADING!r} in {README}")
 
-    out = lines[:start + 1]
-    header_seen = False
+    tables = []
+    for header, start, end in find_tables(lines):
+        rows = []
+        for line in lines[start:end]:
+            cells = split_row(line)
+            if len(cells) != len(header):
+                sys.exit(f"unexpected row width ({len(cells)} cells, header has {len(header)}): {cells[:3]}")
+            rows.append(dict(zip(header, cells)))
+        tables.append((header, start, end, rows))
+    if not tables:
+        sys.exit(f"no table with {', '.join(sorted(LIVE_COLUMNS))} columns found in {README}")
+
+    repos = {row_repo(row["Project"]) for *_, rows in tables for row in rows} - {None}
+    with ThreadPoolExecutor(FETCH_WORKERS) as pool:
+        fetched = dict(zip(repos, pool.map(fetch_repo, repos)))
+
     changed = failures = 0
-
-    for line in lines[start + 1:end]:
-        cells = split_row(line) if line.startswith("|") else []
-        if cells == HEADER:
-            header_seen = True
-        elif header_seen and cells and cells[0].isdigit():
-            if len(cells) != len(HEADER):
-                sys.exit(f"unexpected row width ({len(cells)} cells): {cells[:3]}")
-            row_changed, row_failed = refresh_row(cells, args.dry_run)
-            changed += row_changed
-            failures += row_failed
-            line = join_row(cells)
-        out.append(line)
-
-    if not header_seen:
-        sys.exit(f"board header {join_row(HEADER)!r} not found")
+    for header, start, end, rows in tables:
+        stars = {}
+        for row in rows:
+            repo = row_repo(row["Project"])
+            data = fetched.get(repo)
+            if repo is None:
+                print(f"  ! {row_name(row['Project'])}: no GitHub repo link, skipped")
+            elif data is None:
+                failures += 1
+            else:
+                changed += refresh_row(row, data)
+            exact = data["stars"] if data else None
+            stars[id(row)] = exact if exact is not None else parse_stars(row["⭐"])
+        if "Score" not in header:
+            rows.sort(key=lambda row: -stars[id(row)])
+        # Row counts don't change, so later tables' indices stay valid
+        lines[start:end] = [join_row(row.values()) for row in rows]
 
     if args.dry_run:
         print(f"dry run: {changed} row(s) would change, {failures} fetch failure(s)")
-        if failures and args.strict:
-            sys.exit(f"{failures} repo fetch(es) failed")
-        return
-
-    new_text = "\n".join(out + lines[end:])
-    if text.endswith("\n"):
-        new_text += "\n"
-    if new_text != text:
-        with open(README, "w", encoding="utf-8") as fh:
-            fh.write(new_text)
-    print(f"done: {changed} row(s) updated, {failures} fetch failure(s)")
+    else:
+        new_text = "\n".join(lines) + ("\n" if text.endswith("\n") else "")
+        if new_text != text:
+            with open(README, "w", encoding="utf-8") as fh:
+                fh.write(new_text)
+        print(f"done: {changed} row(s) updated, {failures} fetch failure(s)")
     if failures and args.strict:
         sys.exit(f"{failures} repo fetch(es) failed")
 

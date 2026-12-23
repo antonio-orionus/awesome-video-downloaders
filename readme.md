@@ -1,50 +1,38 @@
 # Awesome Video Downloaders [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of user-facing apps for downloading video and audio from YouTube and other sites.
+> Open-source apps for downloading video and audio from YouTube and other sites.
 
-## Contents
+[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Linux](#linux-only-desktop-apps) · [Android](#android-apps) · [Browser](#browser-extensions-and-userscripts) · [Self-hosted](#self-hosted)
 
-- [Comparison at a glance](#comparison-at-a-glance)
-- [Cross-platform desktop GUIs](#cross-platform-desktop-guis)
-- [Windows-only desktop apps](#windows-only-desktop-apps)
-- [Linux-only desktop apps](#linux-only-desktop-apps)
-- [Android apps](#android-apps)
-- [Browser extensions and userscripts](#browser-extensions-and-userscripts)
-- [Self-hosted](#self-hosted)
+## Cross-platform desktop GUIs
 
-## Comparison at a glance
-
-This section compares the apps in [Cross-platform desktop GUIs](#cross-platform-desktop-guis) only. Windows-only, Android, browser extensions, and self-hosted apps are listed further down but not compared here. Feature data was compiled from each project's README, docs, and source on 2026-05-01, with every audit since logged in [audits.md](audits.md); ⭐ and **Pushed** are live snapshots refreshed daily by a GitHub Action. Apps ship — open a PR to correct anything stale.
-
-### The board
-
-Every cross-platform desktop GUI on the list, ranked by total features (each feature is in the matrix below) and annotated with what makes each one stand out. Under each name: stack · license · platforms, when not all of 🪟 Windows, 🍎 macOS and 🐧 Linux · package managers other than GitHub releases. **Pushed** is the month of the repo's most recent push — a liveness signal refreshed daily along with ⭐.
+**Score** is the number of features an app has. [How it's counted](#methodology)
 
 | # | Project | ⭐ | Pushed | Score | Stands out for |
 |---:|---|---:|---|---:|---|
-| 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
+| 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.1k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.1k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
 | 3 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
 | 4 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 250 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
 | 5 | [Arroxy](https://github.com/antonio-orionus/Arroxy)<br><sub>Electron · GPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 962 | 2026‑12 | **31** | in-app YouTube browser · download profiles · cookie-free PO tokens |
 | 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 872 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 873 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
-| 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 598 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
+| 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 599 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
 | 12 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
 | 13 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 10.9k | 2026‑12 | **24** | built-in video compressor |
 | 14 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
 | 15 | [mediaharbor](https://github.com/MediaHarbor/mediaharbor)<br><sub>Electron · GPL-3.0 · MS Store</sub> | 269 | 2026‑12 | **22** | Tidal / Qobuz / Deezer · built-in player |
-| 16 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 807 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
+| 16 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 808 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
 | 17 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri · GPL-3.0 · Flathub</sub> | 75 | 2026‑12 | **20** | preset system · video converter mode |
 | 18 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron · custom</sub> | 29 | 2026‑11 | **19** | nine platforms · built-in editor · browser extension |
 | 19 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron · MIT</sub> | 16 | 2026‑12 | **18** | GIF generation · 8 themes |
 | 20 | [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python/GTK · MPL-2.0 · Flathub, AUR, Snap</sub> | 1.9k | 2026‑12 | **15** | download scheduler · sleep-on-completion · GTK native |
 | 21 | [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron · MIT</sub> | 47 | 2026‑10 | **13** | turbo mode · clip studio |
 | 22 | [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python/PyQt · GPL-3.0 · 🪟🐧 · Flathub, Winget</sub> | 36 | 2026‑12 | **13** | PGP-verified yt-dlp updates |
-| 23 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 44 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
+| 23 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 45 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
 | 24 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 234 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
 | 25 | [YT-Forge](https://github.com/Shaikh-Suja-Rahaman/YT-Forge)<br><sub>Electron · MIT</sub> | 42 | 2026‑10 | **9** |  |
 | 26 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 527 | 2026‑11 | **9** | channel-first UI · size & ETA preview |
@@ -57,9 +45,8 @@ Every cross-platform desktop GUI on the list, ranked by total features (each fea
 | 33 | [VidGrabber](https://github.com/oheyek/VidGrabber)<br><sub>Python/Tkinter · MIT</sub> | 30 | 2026‑12 | **4** |  |
 | 34 | [VidDownloader](https://github.com/AndreaSillano/VidDownloader)<br><sub>Flutter · MIT</sub> | 36 | 2025‑10 | **4** | Flutter UI |
 
-### Capabilities matrix
-
-Single wide matrix — every feature, every project, on one row each. Same row order as **The board** above so you can cross-reference top to bottom. The matrix scrolls horizontally on narrow screens.
+<details>
+<summary><b>Capabilities matrix: which app has which feature</b></summary>
 
 <table>
 <thead>
@@ -104,19 +91,87 @@ Single wide matrix — every feature, every project, on one row each. Same row o
 </tbody>
 </table>
 
-### Methodology
+</details>
 
-- Feature data was first compiled on 2026-05-01 and is re-audited row by row. [audits.md](audits.md) logs every audit: its date, how deep it went, and which cells changed. ⭐, **Pushed**, and License are mechanical snapshots kept current by a daily GitHub Action running [`scripts/refresh-board-data.py`](scripts/refresh-board-data.py); they say nothing about feature accuracy. Licenses are GitHub-detected SPDX IDs (`gh api repos/<owner>/<repo>` → `.license.spdx_id`).
-- **What counts.** A feature counts when the desktop app itself has it: documented in its README or docs, or found in its source (settings, UI, the commands it runs). Planned or roadmap items don't count, and neither do features only a separate CLI has. When the README claims a feature that the source shows the app lacks, the source wins. Each column's rule is in the table below.
-- **Audit depth.** A source audit (README, docs and the cloned source) finds features a README-only audit misses, so a row's score depends on how deeply it was last audited. [audits.md](audits.md) lists each row's latest audit and its depth.
-- **Plugins and AI.** A feature that comes from a plugin counts only when the app's own developer publishes that plugin. A feature that needs the user's own AI provider or API key counts.
-- Blank cells mean the feature was not documented or visible — they are not a definitive "no". When a project gains or loses a feature, please open a PR.
-- The matrix grows over time: a column is added once two or more projects document the same feature. Rows not yet re-audited against a new column stay blank ("not observed") until the next re-audit pass covers them. One exception: **In-app browser** was added on 2026-11-25 with one project, Arroxy, which this list's maintainer also maintains.
-- omniget and LibreGet: GitHub suspended the account behind [tonhowtf/omniget](https://github.com/tonhowtf/omniget) from 2026-09-27 to 2026-11-12, and meanwhile this row linked OpenSelena/omniget. That repo, renamed [OpenSelena/libreget](https://github.com/OpenSelena/libreget) in November 2026, is an independent fork that started from omniget's source and ships its own releases, so each has its own row.
-- This compares only the cross-platform desktop GUIs section. Windows-only, Android, browser-extension, and self-hosted apps below have different focuses and are not directly comparable here.
+## Windows-only desktop apps
+
+| Project | ⭐ | Pushed | Stands out for |
+|---|---:|---|---|
+| [yt-dlp-gui (kannagi0303)](https://github.com/kannagi0303/yt-dlp-gui)<br><sub>C#/WPF · MIT</sub> | 2.8k | 2026‑11 | portable · single-chapter download · development moved to [v2](https://github.com/kannagi0303/yt-dlp-gui-v2) |
+| [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#/WPF · GPL-3.0</sub> | 1.4k | 2026‑12 | playlist item picker · output templates · custom yt-dlp arguments |
+| [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#/WPF · BSD-3-Clause · Chocolatey</sub> | 1.3k | 2026‑03 | clipboard import · parallel downloads · format conversion |
+| [YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader)<br><sub>C#/Avalonia · LGPL-2.1</sub> | 397 | 2025‑11 | channel video listing · chapter markers · aria2 |
+| [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron · MIT</sub> | 20 | 2026‑08 | cover art and ID3 tags · YouTube playlists |
+| [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
+| [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
+| [Haze Media Downloader](https://github.com/aryandas079/Haze_Media_Downloader)<br><sub>C#/WinUI 3 · MIT · MS Store</sub> | 10 | 2026‑12 | lossless audio · playlists · yt-dlp self-update |
+| [Riplox](https://github.com/xniperbuilds/riplox-desktop)<br><sub>Python · GPL-3.0</sub> | 2 | 2026‑12 | send links from your phone over an encrypted relay · new-upload tracking |
+| [ClipToast](https://github.com/2harshpandey/ClipToast)<br><sub>PowerShell · MIT</sub> | 1 | 2026‑12 | downloads the copied link on a hotkey · progress in toast notifications |
+| [MediaDesk](https://github.com/nunodacosta/MediaDesk)<br><sub>C#/HTML · GPL-3.0</sub> | 0 | 2026‑11 | colour-coded drawers · media library · scheduled queue |
+
+## Linux-only desktop apps
+
+| Project | ⭐ | Pushed | Stands out for |
+|---|---:|---|---|
+| [Open Download Manager](https://github.com/fossgap/open-download-manager)<br><sub>Java/GTK4 · GPL-3.0</sub> | 2 | 2026‑12 | yt-dlp, aria2 and HTTrack in one queue · torrents · Tor routing |
+
+## Android apps
+
+| Project | ⭐ | Pushed | Stands out for |
+|---|---:|---|---|
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 31.9k | 2026‑11 | Material You design · custom yt-dlp command templates · aria2 |
+| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.7k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
+| [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
+| [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.6k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
+| [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
+| [AIO Video Downloader](https://github.com/shibaFoss/AIO-Video-Downloader)<br><sub>Java · custom</sub> | 551 | 2026‑12 | 1000+ sites through yt-dlp · no ads |
+
+## Browser extensions and userscripts
+
+| Project | ⭐ | Pushed | Stands out for |
+|---|---:|---|---|
+| [NeoDLP extension](https://github.com/neosubhamoy/neodlp-extension)<br><sub>TypeScript · MIT · Chrome Web Store, Firefox Add-ons</sub> | 25 | 2026‑11 | sends links to the [neodlp](https://github.com/neosubhamoy/neodlp) desktop app |
+
+## Self-hosted
+
+| Project | ⭐ | Pushed | Stands out for |
+|---|---:|---|---|
+| [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.2k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
+| [MeTube](https://github.com/alexta69/metube)<br><sub>Python · AGPL-3.0</sub> | 15.5k | 2026‑12 | channel and playlist subscriptions · yt-dlp presets |
+| [Pinchflat](https://github.com/kieraneglin/pinchflat)<br><sub>Elixir · AGPL-3.0</sub> | 5.5k | 2025‑12 | channel auto-download · Plex, Jellyfin and Kodi · podcast RSS feeds |
+| [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
+| [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python/Streamlit · AGPL-3.0</sub> | 1.6k | 2026‑12 | files named for your media server · playlist sync · clip cutting |
+| [MyTube](https://github.com/franklioxygen/MyTube)<br><sub>Node.js/React · MIT</sub> | 1.3k | 2026‑12 | channel subscriptions · library with a player · Cloudflare Tunnel |
+| [YTPTube](https://github.com/arabcoders/ytptube)<br><sub>Python/Vue · MIT</sub> | 1.1k | 2026‑12 | scheduled tasks · presets and conditions · built-in player |
+| [ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM)<br><sub>Python/Flask · MIT</sub> | 504 | 2026‑10 | watch YouTube and Twitch in Jellyfin or Emby without storing files |
+| [yoink](https://github.com/coah80/yoink)<br><sub>Go/Svelte · MIT</sub> | 165 | 2026‑11 | compress to a target size · transcripts and captions · Discord bot |
+| [youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer)<br><sub>Node.js/React · MIT</sub> | 136 | 2026‑05 | watch in the browser · full-text search · watch history |
+| [EazyLoader](https://github.com/ashutoshkrris/EazyLoader)<br><sub>Python/Flask · MIT</sub> | 69 | 2026‑01 | YouTube and Instagram · SlideShare to PDF or PPTX |
+| [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python/React · AGPL-3.0</sub> | 56 | 2026‑12 | multiple users · API keys · background queue |
+| [facebook-video-downloader](https://github.com/kisugez/facebook-video-downloader)<br><sub>Python/Next.js · MIT</sub> | 18 | 2026‑01 | Facebook only |
+| [youtube-downloader (jordanshatford)](https://github.com/jordanshatford/youtube-downloader)<br><sub>Python/Svelte · MIT</sub> | 17 | 2026‑10 | YouTube search · URL list |
+
+## Methodology
+
+Features are checked in each app's docs and source, and every check is logged in [audits.md](audits.md). This list's maintainer also makes Arroxy. Something wrong or out of date? Open a PR.
 
 <details>
-<summary><b>What each column counts</b></summary>
+<summary><b>How scores and tables work</b></summary>
+
+- **Score.** Only cross-platform desktop apps are scored, one point per feature in the matrix. The other sections have different focuses, so they are sorted by ⭐ instead.
+- **Under each name.** Stack · license · platforms, when not all of 🪟 Windows, 🍎 macOS and 🐧 Linux (cross-platform section only) · package managers and stores other than GitHub releases.
+- **Live data.** ⭐, **Pushed** (the month of the repo's latest push) and the license come from GitHub, refreshed daily by [`scripts/refresh-board-data.py`](scripts/refresh-board-data.py). They say nothing about feature accuracy.
+- **What counts.** A feature counts when the desktop app itself has it: documented in its README or docs, or found in its source (settings, UI, the commands it runs). Planned or roadmap items don't count, and neither do features only a separate CLI has. When the README claims a feature that the source shows the app lacks, the source wins. Each column's rule is in the table below.
+- **Audit depth.** Feature data was first compiled on 2026-05-01 and is re-audited row by row. A source audit finds features a README-only audit misses, so a row's score depends on how deeply it was last audited. [audits.md](audits.md) lists each row's latest audit and its depth.
+- **Plugins and AI.** A feature that comes from a plugin counts only when the app's own developer publishes that plugin. A feature that needs the user's own AI provider or API key counts.
+- **Blank cells** mean the feature was not documented or visible, not a definitive "no".
+- **New columns.** A column is added once two or more projects document the same feature. Rows not yet re-audited against it stay blank. One exception: **In-app browser** was added on 2026-11-25 with one project, Arroxy, which this list's maintainer also maintains.
+- **omniget and LibreGet.** GitHub suspended the account behind [tonhowtf/omniget](https://github.com/tonhowtf/omniget) from 2026-09-27 to 2026-11-12, and meanwhile this row linked OpenSelena/omniget. That repo, renamed [OpenSelena/libreget](https://github.com/OpenSelena/libreget) in November 2026, is an independent fork that started from omniget's source and ships its own releases, so each has its own row.
+
+</details>
+
+<details>
+<summary><b>What each feature column counts</b></summary>
 
 | Group | Column | Counts | Doesn't count |
 |---|---|---|---|
@@ -172,100 +227,3 @@ Single wide matrix — every feature, every project, on one row each. Same row o
 | Automation | MCP server | Exposes the app's features to AI agents over the Model Context Protocol | Code behind an unreleased flag |
 
 </details>
-
-## Cross-platform desktop GUIs
-
-_Desktop apps that ship for at least two of {Windows, macOS, Linux} — Electron, Tauri, Qt/PySide, Flutter, Java, etc._
-
-- [antonio-orionus/Arroxy](https://github.com/antonio-orionus/Arroxy) - Free, open-source, privacy-first modern YouTube and 2000+ site downloader for Windows, macOS, and Linux — built-in Explore tab to browse YouTube and download any video, playlist, or channel in one click (with in-app sign-in for private and members-only videos), 4K, 1080p60, HDR, surround/Dolby and multi-language audio, Shorts, playlists, channels, and podcasts, reusable download profiles with per-video playlist overrides, bulk URL queues, global download hotkey, part-of-video trim, filename templates, parallel queue with auto-retry, audio-only, subtitles, SponsorBlock, metadata/thumbnail embedding, ClearURLs auto-clean, speed limits, network pacing, playlist sync/M3U output, cookie-free PO-token anti-bot, and optional browser/cookies.txt auth. Available in 24 languages, MIT licensed, with Winget / Scoop / Homebrew / Flatpak packages.
-- [aandrew-me/ytDownloader](https://github.com/aandrew-me/ytDownloader) - Desktop App for downloading Videos and Audios from hundreds of sites.
-- [oop7/YTSage](https://github.com/oop7/YTSage) - Modern YouTube downloader with a clean PySide6 interface. Download videos in any quality, extract audio, fetch subtitles, sponsorBlock, and view video metadata. Built with yt-dlp for reliable performance.
-- [tonhowtf/omniget](https://github.com/tonhowtf/omniget) - Desktop app to download videos, music and the courses you bought: YouTube and 1000+ sites via yt-dlp, galleries via gallery-dl, torrents, and course platforms such as Hotmart and Udemy through first-party connectors. A built-in browser downloads from pages you open signed in, channels auto-download new uploads, and a local MCP server lets coding agents (Claude Code, Codex, Cursor, Gemini CLI) drive it. Whisper subtitles, SponsorBlock, trimming, a scheduler and a browser extension.
-- [OpenSelena/libreget](https://github.com/OpenSelena/libreget) - Independent fork of omniget (formerly OpenSelena/omniget). Desktop app to download videos, courses, music, and books. YouTube, Instagram, TikTok, Bilibili (哔哩哔哩), Douyin (抖音), 小红书, 快手, 优酷, Hotmart, Udemy, Kiwify, Telegram, and 1000+ more via yt-dlp. Download torrents and send files between devices over P2P, follow channels for automatic new-upload downloads, trim clips, limit bandwidth, skip sponsors with SponsorBlock, and generate or edit subtitles with Whisper and the built-in Subtitle Workshop.
-- [nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Downloads from 1000+ sites through yt-dlp, with RSS subscriptions, a browser extension and an MCP server for AI agents. Transcribes finished downloads locally with Whisper and other models, then summarizes or translates them with the AI provider you choose.
-- [giantpinkrobots/varia](https://github.com/giantpinkrobots/varia) - Download manager that supports regular downloads, torrents and videos.
-- [vanloctech/youwee](https://github.com/vanloctech/youwee) - A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summaries and post-processing.
-- [sylviiu/ezytdl](https://github.com/sylviiu/ezytdl) - Advanced electron-based frontend for yt-dlp.
-- [neosubhamoy/neodlp](https://github.com/neosubhamoy/neodlp) - Cross-platform Video/Audio Downloader Desktop App based on YT-DLP with Modern UI and Browser Integration (🦭 Seal for Desktop).
-- [hstr0100/GDownloader](https://github.com/hstr0100/GDownloader) - User-friendly GUI wrapper for gallery-dl, spotDL and yt-dlp (YouTube Video Downloader).
-- [Shripad735/streamfetch](https://github.com/Shripad735/streamfetch) - Fast, cross-platform video downloader optimized for Windows. Powered by Electron, React, and yt-dlp.
-- [nichind/comine](https://github.com/nichind/comine) - Cross-platform media (video, audio), file, torrent, gallery, & more downloader/archiver. Available on Windows, Linux, macOS and Android.
-- [archisvaze/arcdlp](https://github.com/archisvaze/arcdlp) - Open-source desktop video downloader powered by yt-dlp and electron. Download videos and audio from YouTube, Vimeo, Twitter, and thousands of sites. Works on macOS, Windows and Linux.
-- [FuzjaJadrowa/Pulsar](https://github.com/FuzjaJadrowa/Pulsar) - High-performance, cross-platform utility designed to redefine how you acquire and manage digital media.
-- [seckinaktunc/cosmo-downloader](https://github.com/seckinaktunc/cosmo-downloader) - A powerful all-platforms video downloader, powered by yt-dlp and FFmpeg.
-- [imsyy/yt-dlp-gui](https://github.com/imsyy/yt-dlp-gui) - A modern cross-platform GUI for yt-dlp. Download videos from YouTube, Bilibili, TikTok and 1000+ sites. Built with Tauri + Vue.
-- [ErfanNamira/ytget-gui](https://github.com/ErfanNamira/ytget-gui) - A Cross-Platform GUI-based YouTube Downloader, powered by yt-dlp and PySide6. Supports video/audio/playlist downloads in high quality.
-- [AndreaSillano/VidDownloader](https://github.com/AndreaSillano/VidDownloader) - VidDownloader is a simple desktop application that acts as a UI wrapper for pytube and pytubefix, making it easy to download YouTube videos and audio.
-- [oheyek/VidGrabber](https://github.com/oheyek/VidGrabber) - Desktop application for downloading and processing YouTube content.
-- [yassine-krichen/avrix-downloader](https://github.com/yassine-krichen/avrix-downloader) - 🎬 Avrix - A modern, feature-rich YouTube downloader with concurrent downloads, queue management, and a beautiful dark/light theme UI. Built with Python & Qt.
-- [Shaikh-Suja-Rahaman/YT-Forge](https://github.com/Shaikh-Suja-Rahaman/YT-Forge) - A blazing fast, minimalist desktop YouTube Video Downloader and yt-dlp GUI wrapper for Mac, Windows, and Linux.
-- [FrogSnot/Sunder](https://github.com/FrogSnot/Sunder) - A desktop YouTube music client that doesn't spy on you.
-- [naeem5877/vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop) - Premium Desktop YouTube Downloader with High-Quality Video & Audio Downloads for Windows, macOS, and Linux.
-- [karenpommeroy/yt-grabber](https://github.com/karenpommeroy/yt-grabber) - YouTube and YouTube Music multimedia downloader (video, audio, playlist, channels, albums).
-- [NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic) - Download web video and audio.
-- [hyperfield/yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader) - A Qt GUI app that makes it easy to selectively download multiple videos at once from YouTube and other platforms channels.
-- [thisal-d/pytube-downloader](https://github.com/thisal-d/pytube-downloader) - Quickly download YouTube videos and playlists with one click. Choose from 144p to 8K quality and download multiple videos simultaneously. PyTube Downloader 让你轻松一键下载 YouTube 视频和播放列表。支持选择 144p 到 8K 的质量，并支持同时下载多个视频。.
-- [MediaHarbor/mediaharbor](https://github.com/MediaHarbor/mediaharbor) - Cross-platform Media Ripping and Browsing GUI.
-- [MAymanKH/YouTube-Downloader](https://github.com/MAymanKH/YouTube-Downloader) - Simple & modern YouTube Downloader to download videos, playlists, subtitles, thumbnails, and search queries.
-- [BERNARDO31P/FastDownloader](https://github.com/BERNARDO31P/FastDownloader) - FastDownloader: A fast video/audio downloader for over 1800 websites!
-- [aliencaocao/ytdlp-gui](https://github.com/aliencaocao/ytdlp-gui) - A simple GUI for yt-dlp based on Tkinter, written in pure Python 3.
-- [markop404/media-downloader](https://github.com/markop404/media-downloader) - Web video/audio downloader.
-- [wangzi6224/bili-downloader](https://github.com/wangzi6224/bili-downloader) - Bilibili-focused downloader for videos, collections, anime, courses and favorites, with scheduled uploader subscriptions, AI watermark removal and a local MCP server.
-
-## Windows-only desktop apps
-
-_Apps that build and ship for Windows only — WPF, WinForms, .NET, batch scripts, AutoHotkey, PowerShell._
-
-- [kannagi0303/yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) - Windows GUI for yt-dlp.
-- [Bluegrams/Vividl](https://github.com/Bluegrams/Vividl) - Modern Windows GUI for YouTube-dl/ yt-dlp. Download videos from hundreds of websites.
-- [database64128/youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf) - WPF GUI for YouTube-dl and yt-dlp.
-- [legend2ks/YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader) - YouTube video/playlist/channel downloader.
-- [LeoTN/yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui) - This is a very basic GUI for the well known (YouTube) downloader yt-dlp.
-- [xniperbuilds/riplox-desktop](https://github.com/xniperbuilds/riplox-desktop) - Downloads links shared from your phone (Android share sheet or iPhone Shortcut) through an end-to-end encrypted relay, even if the PC was off when you sent them; also playlists, channels and new-upload tracking.
-- [nunodacosta/MediaDesk](https://github.com/nunodacosta/MediaDesk) - yt-dlp front end that organises downloads into colour-coded drawers and indexes them in a browsable media library.
-- [2harshpandey/ClipToast](https://github.com/2harshpandey/ClipToast) - Downloads the link on your clipboard with a global hotkey or a tray click, showing progress, cancel and play buttons in native toast notifications.
-- [taherx7/MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader) - YouTube playlists Music with cover/art downloading ,Open source tool.
-- [ivan-an/YouStealD](https://github.com/ivan-an/YouStealD) - Qt GUI application for downloading videos, playlists and monitoring streams.
-- [aryandas079/Haze_Media_Downloader](https://github.com/aryandas079/Haze_Media_Downloader) - WinUI 3 media downloader with video, audio and playlist support powered by yt-dlp and FFmpeg.
-
-## Linux-only desktop apps
-
-_Apps that build and ship for Linux only — GTK, Qt, and other native Linux toolkits._
-
-- [getodm/open-download-manager](https://github.com/getodm/open-download-manager) - GTK4 download manager combining yt-dlp, aria2 and HTTrack in one queue, with torrents, a weekly scheduler and Tor routing.
-
-## Android apps
-
-_Native or cross-platform Android applications._
-
-- [JunkFood02/Seal](https://github.com/JunkFood02/Seal) - 🦭 Video/Audio Downloader for Android, based on yt-dlp.
-- [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp.
-- [prateek-chaubey/YTPro](https://github.com/prateek-chaubey/YTPro) - YouTube client with older Android version support, background player, Google Gemini ✨ and many more features.
-- [alexch33/super-video-downloader](https://github.com/alexch33/super-video-downloader) - Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using YouTube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS.
-- [shibaFoss/AIO-Video-Downloader](https://github.com/shibaFoss/AIO-Video-Downloader) - 📥 Powerful Video/Audio Downloader for Android — Open Source, Ad-Free, and Built on yt-dlp for a Seamless, User-Centric Experience.
-- [Kaos599/Maglev](https://github.com/Kaos599/Maglev) - Finds videos on any page in a built-in browser, HLS and DASH included, and saves YouTube, Instagram and X links with yt-dlp. Also downloads torrents, magnets and plain file links.
-
-## Browser extensions and userscripts
-
-_Chrome / Firefox extensions and userscripts that trigger downloads from the page._
-
-- [neosubhamoy/neodlp-extension](https://github.com/neosubhamoy/neodlp-extension) - NeoDLP (Neo Downloader Plus) Browser Integration.
-
-## Self-hosted
-
-_Things you run on a server: web UIs, REST APIs, Docker images, scheduled archivers, \*-arr companions, podcast/STRM converters._
-
-- [imputnet/cobalt](https://github.com/imputnet/cobalt) - Best way to save what you love.
-- [alexta69/metube](https://github.com/alexta69/metube) - Self-hosted video downloader for YouTube and other sites (web UI for YouTube-dl / yt-dlp).
-- [kieraneglin/pinchflat](https://github.com/kieraneglin/pinchflat) - Your next YouTube media manager.
-- [DialmasterOrg/Youtarr](https://github.com/DialmasterOrg/Youtarr) - Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel content with support for Plex, Kodi, Emby and Jellyfin.
-- [franklioxygen/MyTube](https://github.com/franklioxygen/MyTube) - Self-hosted downloader and player for YouTube, Bilibili, Twitch, MissAV, and yt-dlp sites. Features channel subscriptions, auto-downloads, and local storage for media. Organize your library into collections with a sleek UI. Includes built-in Cloudflare Tunnel support for secure remote access without port forwarding. Docker-ready deployment.
-- [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) - HomeTube is a friendly video downloader managing single video URL into organized content structure for automatic home media server experience.
-- [arabcoders/ytptube](https://github.com/arabcoders/ytptube) - A WebUI for yt-dlp with concurrent downloads support, presets and scheduled tasks and many more.
-- [fe80Grau/ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM) - A little script to serve YouTube / Twitch / Crunchyroll videos without storage it. Uses yt-dlp HTTP data throught Flask and dynamic URLs. We can use this dynamic URLs to set STRM files.
-- [graham-walker/youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer) - Web app for yt-dlp, created using the MERN stack.
-- [ashutoshkrris/EazyLoader](https://github.com/ashutoshkrris/EazyLoader) - EazyLoader is Flask based web-application built to make downloading easy for you. Download videos and pictures from YouTube and Instagram in the best available quality. You can also download slides from SlideShare in PDF or PPTX format. In addition to that, you can calculate duration of YouTube Playlist at different speeds. You can also encrypt and decrypt your PDF files using this tool.
-- [coah80/yoink](https://github.com/coah80/yoink) - A simple, open-source media downloader powered by yt-dlp.
-- [TechSquidTV/Hermes](https://github.com/TechSquidTV/Hermes) - Hermes Video Downloader — Self-hosted video downloader compatible with 1,000+ sites.
-- [kisugez/facebook-video-downloader](https://github.com/kisugez/facebook-video-downloader) - A modern web application that allows users to download videos from Facebook by providing the video URL. Built with FastAPI backend and Next.js frontend.
-- [jordanshatford/youtube-downloader](https://github.com/jordanshatford/youtube-downloader) - Fast, high quality YouTube downloads.

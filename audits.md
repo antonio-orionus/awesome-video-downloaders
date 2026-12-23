@@ -1,6 +1,6 @@
 # Feature audits
 
-Every change to the feature cells of [the board and capabilities matrix](readme.md#comparison-at-a-glance), newest first. The rules each audit applies are in the [Methodology](readme.md#methodology) section.
+Every change to the feature cells of [the board and capabilities matrix](readme.md#cross-platform-desktop-guis), newest first. The rules each audit applies are in the [Methodology](readme.md#methodology) section.
 
 **Depth** says what an audit read:
 
