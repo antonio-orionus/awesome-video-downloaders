@@ -14,10 +14,10 @@
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.1k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
 | 3 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
 | 4 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 250 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
-| 5 | [Arroxy](https://github.com/antonio-orionus/Arroxy)<br><sub>Electron · GPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 962 | 2026‑12 | **31** | in-app YouTube browser · download profiles · cookie-free PO tokens |
+| 5 | [Arroxy](https://github.com/antonio-orionus/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 962 | 2026‑12 | **31** | in-app YouTube browser · download profiles · cookie-free PO tokens |
 | 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 873 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 874 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
 | 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 599 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
