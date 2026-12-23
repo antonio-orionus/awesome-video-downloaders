@@ -2,7 +2,7 @@
 
 > Open-source apps for downloading video and audio from YouTube and other sites.
 
-[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Linux](#linux-only-desktop-apps) · [Android](#android-apps) · [Browser](#browser-extensions-and-userscripts) · [Self-hosted](#self-hosted)
+[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Linux](#linux-only-desktop-apps) · [Android](#android-apps) · [Self-hosted](#self-hosted)
 
 ## Cross-platform desktop GUIs
 
@@ -97,7 +97,6 @@
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [yt-dlp-gui (kannagi0303)](https://github.com/kannagi0303/yt-dlp-gui)<br><sub>C#/WPF · MIT</sub> | 2.8k | 2026‑11 | portable · single-chapter download · development moved to [v2](https://github.com/kannagi0303/yt-dlp-gui-v2) |
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#/WPF · GPL-3.0</sub> | 1.4k | 2026‑12 | playlist item picker · output templates · custom yt-dlp arguments |
 | [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#/WPF · BSD-3-Clause · Chocolatey</sub> | 1.3k | 2026‑03 | clipboard import · parallel downloads · format conversion |
 | [YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader)<br><sub>C#/Avalonia · LGPL-2.1</sub> | 397 | 2025‑11 | channel video listing · chapter markers · aria2 |
@@ -124,13 +123,6 @@
 | [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
 | [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.6k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
 | [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
-| [AIO Video Downloader](https://github.com/shibaFoss/AIO-Video-Downloader)<br><sub>Java · custom</sub> | 551 | 2026‑12 | 1000+ sites through yt-dlp · no ads |
-
-## Browser extensions and userscripts
-
-| Project | ⭐ | Pushed | Stands out for |
-|---|---:|---|---|
-| [NeoDLP extension](https://github.com/neosubhamoy/neodlp-extension)<br><sub>TypeScript · MIT · Chrome Web Store, Firefox Add-ons</sub> | 25 | 2026‑11 | sends links to the [neodlp](https://github.com/neosubhamoy/neodlp) desktop app |
 
 ## Self-hosted
 
@@ -149,7 +141,6 @@
 | [EazyLoader](https://github.com/ashutoshkrris/EazyLoader)<br><sub>Python/Flask · MIT</sub> | 69 | 2026‑01 | YouTube and Instagram · SlideShare to PDF or PPTX |
 | [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python/React · AGPL-3.0</sub> | 56 | 2026‑12 | multiple users · API keys · background queue |
 | [facebook-video-downloader](https://github.com/kisugez/facebook-video-downloader)<br><sub>Python/Next.js · MIT</sub> | 18 | 2026‑01 | Facebook only |
-| [youtube-downloader (jordanshatford)](https://github.com/jordanshatford/youtube-downloader)<br><sub>Python/Svelte · MIT</sub> | 17 | 2026‑10 | YouTube search · URL list |
 
 ## Methodology
 
