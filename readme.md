@@ -12,15 +12,15 @@
 |---:|---|---:|---|---:|---|
 | 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.1k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.2k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
-| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 964 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
+| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 972 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
 | 4 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
 | 5 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 250 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
 | 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 877 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 879 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
-| 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 602 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
+| 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 603 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
 | 12 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
 | 13 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 10.9k | 2026‑12 | **24** | built-in video compressor |
 | 14 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
@@ -116,7 +116,7 @@
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 31.9k | 2026‑11 | Material You design · custom yt-dlp command templates · aria2 |
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32k | 2026‑11 | Material You design · custom yt-dlp command templates · aria2 |
 | [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.8k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
 | [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
 | [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.7k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
