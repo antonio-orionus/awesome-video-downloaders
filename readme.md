@@ -12,12 +12,12 @@
 |---:|---|---:|---|---:|---|
 | 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.1k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.2k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
-| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 972 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
+| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 975 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
 | 4 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
-| 5 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 250 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
+| 5 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 251 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
 | 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 879 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 883 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
 | 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 603 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
@@ -101,7 +101,7 @@
 | [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron · MIT</sub> | 20 | 2026‑08 | cover art and ID3 tags · YouTube playlists |
 | [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
 | [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
-| [Haze Media Downloader](https://github.com/aryandas079/Haze_Media_Downloader)<br><sub>C#/WinUI 3 · MIT · MS Store</sub> | 10 | 2026‑12 | lossless audio · playlists · yt-dlp self-update |
+| [Haze Media Downloader](https://github.com/aryandas079/Haze_Media_Downloader)<br><sub>C#/WinUI 3 · MIT · MS Store</sub> | 11 | 2026‑12 | lossless audio · playlists · yt-dlp self-update |
 | [Riplox](https://github.com/xniperbuilds/riplox-desktop)<br><sub>Python · GPL-3.0</sub> | 2 | 2026‑12 | send links from your phone over an encrypted relay · new-upload tracking |
 | [ClipToast](https://github.com/2harshpandey/ClipToast)<br><sub>PowerShell · MIT</sub> | 1 | 2026‑12 | downloads the copied link on a hotkey · progress in toast notifications |
 | [MediaDesk](https://github.com/nunodacosta/MediaDesk)<br><sub>C#/HTML · GPL-3.0</sub> | 0 | 2026‑11 | colour-coded drawers · media library · scheduled queue |
@@ -116,17 +116,17 @@
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32k | 2026‑11 | Material You design · custom yt-dlp command templates · aria2 |
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
 | [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.8k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
 | [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
-| [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.7k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
+| [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.8k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
 | [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
 
 ## Self-hosted
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.2k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
+| [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.3k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
 | [MeTube](https://github.com/alexta69/metube)<br><sub>Python · AGPL-3.0</sub> | 15.5k | 2026‑12 | channel and playlist subscriptions · yt-dlp presets |
 | [Pinchflat](https://github.com/kieraneglin/pinchflat)<br><sub>Elixir · AGPL-3.0</sub> | 5.5k | 2025‑12 | channel auto-download · Plex, Jellyfin and Kodi · podcast RSS feeds |
 | [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
