@@ -12,20 +12,20 @@
 |---:|---|---:|---|---:|---|
 | 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.1k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.2k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
-| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 975 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
+| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak</sub> | 980 | 2026‑12 | **38** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
 | 4 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
 | 5 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 251 | 2026‑12 | **32** | clipboard-first · yt-dlp + gallery-dl + spotDL |
-| 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 229 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
+| 6 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 230 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 7 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 883 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
+| 8 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 887 | 2026‑12 | **29** | bilingual subs merge · HDR aware · cookie-free |
 | 9 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 10 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **27** | Bilibili + YouTube · AI watermark removal · local MCP server |
 | 11 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 603 | 2026‑12 | **25** | bundled bgutil-pot · 5/7 auth options · browser extension |
 | 12 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
 | 13 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 10.9k | 2026‑12 | **24** | built-in video compressor |
 | 14 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
-| 15 | [mediaharbor](https://github.com/MediaHarbor/mediaharbor)<br><sub>Electron · GPL-3.0 · MS Store</sub> | 269 | 2026‑12 | **22** | Tidal / Qobuz / Deezer · built-in player |
-| 16 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 809 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
+| 15 | [mediaharbor](https://github.com/MediaHarbor/mediaharbor)<br><sub>Electron · GPL-3.0 · MS Store</sub> | 271 | 2026‑12 | **22** | Tidal / Qobuz / Deezer · built-in player |
+| 16 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 808 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
 | 17 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri · GPL-3.0 · Flathub</sub> | 75 | 2026‑12 | **20** | preset system · video converter mode |
 | 18 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron · custom</sub> | 29 | 2026‑11 | **19** | nine platforms · built-in editor · browser extension |
 | 19 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron · MIT</sub> | 16 | 2026‑12 | **18** | GIF generation · 8 themes |
@@ -33,9 +33,9 @@
 | 21 | [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron · MIT</sub> | 47 | 2026‑10 | **13** | turbo mode · clip studio |
 | 22 | [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python/PyQt · GPL-3.0 · 🪟🐧 · Flathub, Winget</sub> | 36 | 2026‑12 | **13** | PGP-verified yt-dlp updates |
 | 23 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 45 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
-| 24 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 234 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
+| 24 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 235 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
 | 25 | [YT-Forge](https://github.com/Shaikh-Suja-Rahaman/YT-Forge)<br><sub>Electron · MIT</sub> | 42 | 2026‑10 | **9** |  |
-| 26 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 527 | 2026‑11 | **9** | channel-first UI · size & ETA preview |
+| 26 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 529 | 2026‑12 | **9** | channel-first UI · size & ETA preview |
 | 27 | [ytdlp-gui (aliencaocao)](https://github.com/aliencaocao/ytdlp-gui)<br><sub>Python/Tkinter · none</sub> | 31 | 2026‑12 | **8** | single-file executable |
 | 28 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python/Tkinter · MIT · 🪟</sub> | 806 | 2026‑12 | **7** | Windows toast notifications |
 | 29 | [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri · AGPL-3.0 · AUR</sub> | 24 | 2026‑12 | **7** | streaming music player · 10-band EQ |
@@ -97,7 +97,7 @@
 |---|---:|---|---|
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#/WPF · GPL-3.0</sub> | 1.4k | 2026‑12 | playlist item picker · output templates · custom yt-dlp arguments |
 | [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#/WPF · BSD-3-Clause · Chocolatey</sub> | 1.3k | 2026‑03 | clipboard import · parallel downloads · format conversion |
-| [YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader)<br><sub>C#/Avalonia · LGPL-2.1</sub> | 397 | 2025‑11 | channel video listing · chapter markers · aria2 |
+| [YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader)<br><sub>C#/Avalonia · LGPL-2.1</sub> | 398 | 2025‑11 | channel video listing · chapter markers · aria2 |
 | [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron · MIT</sub> | 20 | 2026‑08 | cover art and ID3 tags · YouTube playlists |
 | [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
 | [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
@@ -116,8 +116,8 @@
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
-| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.8k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32.1k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
+| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.9k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
 | [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
 | [Maglev](https://github.com/Kaos599/Maglev)<br><sub>React Native · GPL-3.0</sub> | 1.8k | 2026‑12 | torrents and file links too · built-in browser · RSS auto |
 | [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
@@ -134,7 +134,7 @@
 | [MyTube](https://github.com/franklioxygen/MyTube)<br><sub>Node.js/React · MIT</sub> | 1.3k | 2026‑12 | channel subscriptions · library with a player · Cloudflare Tunnel |
 | [YTPTube](https://github.com/arabcoders/ytptube)<br><sub>Python/Vue · MIT</sub> | 1.1k | 2026‑12 | scheduled tasks · presets and conditions · built-in player |
 | [ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM)<br><sub>Python/Flask · MIT</sub> | 504 | 2026‑10 | watch YouTube and Twitch in Jellyfin or Emby without storing files |
-| [yoink](https://github.com/coah80/yoink)<br><sub>Go/Svelte · MIT</sub> | 165 | 2026‑11 | compress to a target size · transcripts and captions · Discord bot |
+| [yoink](https://github.com/coah80/yoink)<br><sub>Go/Svelte · MIT</sub> | 165 | 2026‑12 | compress to a target size · transcripts and captions · Discord bot |
 | [youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer)<br><sub>Node.js/React · MIT</sub> | 136 | 2026‑05 | watch in the browser · full-text search · watch history |
 | [EazyLoader](https://github.com/ashutoshkrris/EazyLoader)<br><sub>Python/Flask · MIT</sub> | 69 | 2026‑01 | YouTube and Instagram · SlideShare to PDF or PPTX |
 | [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python/React · AGPL-3.0</sub> | 56 | 2026‑12 | multiple users · API keys · background queue |
