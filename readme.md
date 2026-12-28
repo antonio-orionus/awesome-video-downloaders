@@ -134,6 +134,7 @@ Features are checked against each app's source code. This list's maintainer also
 | [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.3k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
 | [MeTube](https://github.com/alexta69/metube)<br><sub>Python · AGPL-3.0</sub> | 15.5k | 2026‑12 | channel and playlist subscriptions · yt-dlp presets |
 | [Pinchflat](https://github.com/kieraneglin/pinchflat)<br><sub>Elixir · AGPL-3.0</sub> | 5.5k | 2025‑12 | channel auto-download · Plex, Jellyfin and Kodi · podcast RSS feeds |
+| [telegram-files](https://github.com/jarvis2f/telegram-files)<br><sub>Java/Next.js · MIT</sub> | 2.5k | 2026‑12 | Telegram channels and groups · multiple accounts · rule-based auto-download |
 | [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
 | [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python/Streamlit · AGPL-3.0</sub> | 1.6k | 2026‑12 | files named for your media server · playlist sync · clip cutting |
 | [Downtify](https://github.com/henriquesebastiao/downtify)<br><sub>Python/Vue · AGPL-3.0</sub> | 1.5k | 2026‑12 | Spotify and Deezer links, with audio from YouTube · playlist monitoring · player with lyrics |
