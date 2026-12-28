@@ -2,7 +2,7 @@
 
 > Open-source apps for downloading video and audio from YouTube and other sites.
 
-[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Linux](#linux-only-desktop-apps) · [Android](#android-apps) · [Self-hosted](#self-hosted)
+[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Android](#android-apps) · [Self-hosted](#self-hosted)
 
 ## Cross-platform desktop GUIs
 
@@ -106,15 +106,6 @@
 | [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
 | [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
 | [Haze Media Downloader](https://github.com/aryandas079/Haze_Media_Downloader)<br><sub>C#/WinUI 3 · MIT · MS Store</sub> | 11 | 2026‑12 | lossless audio · playlists · yt-dlp self-update |
-| [Riplox](https://github.com/xniperbuilds/riplox-desktop)<br><sub>Python · GPL-3.0</sub> | 2 | 2026‑12 | send links from your phone over an encrypted relay · new-upload tracking |
-| [ClipToast](https://github.com/2harshpandey/ClipToast)<br><sub>PowerShell · MIT</sub> | 1 | 2026‑12 | downloads the copied link on a hotkey · progress in toast notifications |
-| [MediaDesk](https://github.com/nunodacosta/MediaDesk)<br><sub>C#/HTML · GPL-3.0</sub> | 0 | 2026‑11 | colour-coded drawers · media library · scheduled queue |
-
-## Linux-only desktop apps
-
-| Project | ⭐ | Pushed | Stands out for |
-|---|---:|---|---|
-| [Open Download Manager](https://github.com/fossgap/open-download-manager)<br><sub>Java/GTK4 · GPL-3.0</sub> | 2 | 2026‑12 | yt-dlp, aria2 and HTTrack in one queue · torrents · Tor routing |
 
 ## Android apps
 
