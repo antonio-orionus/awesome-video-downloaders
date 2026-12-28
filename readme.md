@@ -2,7 +2,7 @@
 
 > Free, open-source YouTube and video downloaders for Windows, macOS, Linux and Android: yt-dlp GUIs and other apps, with a feature-by-feature comparison.
 
-Features are checked against each app's source code. This list's maintainer also makes [Arroxy](https://github.com/Arroxy/Arroxy), one of the ranked apps.
+Features are checked against each app's source code.
 
 [Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Android](#android-apps) · [Self-hosted](#self-hosted)
 
