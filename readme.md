@@ -136,6 +136,7 @@ Features are checked against each app's source code. This list's maintainer also
 | [Pinchflat](https://github.com/kieraneglin/pinchflat)<br><sub>Elixir · AGPL-3.0</sub> | 5.5k | 2025‑12 | channel auto-download · Plex, Jellyfin and Kodi · podcast RSS feeds |
 | [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
 | [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python/Streamlit · AGPL-3.0</sub> | 1.6k | 2026‑12 | files named for your media server · playlist sync · clip cutting |
+| [Downtify](https://github.com/henriquesebastiao/downtify)<br><sub>Python/Vue · AGPL-3.0</sub> | 1.5k | 2026‑12 | Spotify and Deezer links, with audio from YouTube · playlist monitoring · player with lyrics |
 | [MyTube](https://github.com/franklioxygen/MyTube)<br><sub>Node.js/React · MIT</sub> | 1.3k | 2026‑12 | channel subscriptions · library with a player · Cloudflare Tunnel |
 | [YTPTube](https://github.com/arabcoders/ytptube)<br><sub>Python/Vue · MIT</sub> | 1.1k | 2026‑12 | scheduled tasks · presets and conditions · built-in player |
 | [ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM)<br><sub>Python/Flask · MIT</sub> | 504 | 2026‑10 | watch YouTube and Twitch in Jellyfin or Emby without storing files |
