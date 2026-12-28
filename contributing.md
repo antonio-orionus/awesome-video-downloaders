@@ -10,6 +10,7 @@ A project is eligible if **all** of the following are true:
 
 - **User-facing app.** It has a graphical UI (desktop, mobile, browser extension, or web UI). Libraries, raw CLIs, and bare yt-dlp wrappers without a UI do not belong here.
 - **Open source.** The source is publicly available under an OSI-approved license (or comparable). Closed-source apps are out of scope.
+- **Free to use.** Downloading needs no payment, trial or subscription. Optional paid extras and donations are fine.
 - **Does the downloading itself.** The code that finds, fetches and assembles the media is in the public source and runs on the user's device, or on a server the user hosts. Projects that hand the download to a vendor website or a third-party conversion service are out of scope, even when the client is open source.
 - **No hidden data flows.** It doesn't send browsing history, cookies or account tokens anywhere the user didn't ask for, and it doesn't ask users to weaken browser security (for example by installing a CORS-unblocking extension).
 - **Actively maintained.** A commit, release, or issue response within the last 12 months. Archived or clearly abandoned projects will be removed.
