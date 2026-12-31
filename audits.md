@@ -23,31 +23,29 @@ In board order.
 | Prism | 2026-12-28 | Source (`849ec12`) |
 | comine | 2026-11-25 | Source (`eddb61a`) |
 | VidBee | 2026-11-28 | Source (`587f0d0`) |
-| yt-dlp-gui (imsyy) | 2026-11-25 | Source (`e3cd1df`) |
 | Captae | 2026-12-28 | Source (`35af605`) |
+| yt-dlp-gui (imsyy) | 2026-11-25 | Source (`e3cd1df`) |
 | ytget-gui | 2026-11-25 | Source (`db2af48`) |
 | bili-downloader | 2026-11-25 | Source (`4206b45`) |
-| neodlp | 2026-11-25 | Source (`7a2d2db`) |
 | Parabolic | 2026-11-25 | Source (`1118e6a`) |
-| Ghost Downloader | 2026-12-28 | Source (`8459b75`) |
+| neodlp | 2026-11-25 | Source (`7a2d2db`) |
 | ytDownloader | 2026-11-25 | Source (`b1696ca`) |
 | YTSage | 2026-11-25 | Source (`f4c1510`) |
-| mediaharbor | 2026-11-25 | Source (`6a02153`) |
 | ezytdl | 2026-11-25 | Source (`3e12deb`) |
 | Bili23 Downloader | 2026-12-28 | Source (`e9e9442`) |
 | XDM | 2026-12-28 | Source (`1525321`) |
 | Pulsar | 2026-11-25 | Source (`3197392`) |
 | vibedownloader-desktop | 2026-11-25 | Source (`4620c9d`) |
-| yt-grabber | 2026-11-25 | Source (`f7bf3a5`) |
 | MediaGo | 2026-12-28 | Source (`d92bbc5`) |
+| yt-grabber | 2026-11-25 | Source (`f7bf3a5`) |
 | varia | 2026-11-25 | Source (`fcc91fe`) |
 | YoutubeDownloader (Tyrrrz) | 2026-12-28 | Source (`559fcce`) |
 | streamfetch | 2026-11-25 | Source (`c2a82ea`) |
 | media-downloader | 2026-11-25 | Source (`1e388f7`) |
 | FastDownloader | 2026-11-25 | Source (`fec7981`) |
 | arcdlp | 2026-11-25 | Source (`ee1b41f`) |
-| YT-Forge | 2026-11-25 | Source (`4c3793d`) |
 | yt-channel-downloader | 2026-11-25 | Source (`f682e60`) |
+| YT-Forge | 2026-11-25 | Source (`4c3793d`) |
 | pytube-downloader | 2026-11-25 | Source (`c501ed5`) |
 | Sunder | 2026-11-25 | Source (`038efeb`) |
 | avrix-downloader | 2026-11-25 | Source (`22ac3b7`) |
@@ -58,6 +56,8 @@ In board order.
 
 | Date | Project | Depth | Changes |
 |---|---|---|---|
+| 2026-12-31 | All rows | Column removed | The **Cookie-free anti-bot** column is gone. Arroxy, GDownloader, yt-dlp-gui (imsyy), neodlp, yt-grabber and YT-Forge had it, so each scores one less. No other cells changed. |
+| 2026-12-31 | Ghost Downloader, mediaharbor | Listing rules | Removed from the board: neither meets the listing rules. Maglev and YTPTube left the other tables for the same reason. The board has 37 rows. |
 | 2026-12-28 | YoutubeDownloader (Tyrrrz) | Source (`559fcce`, 1.17.2 plus the commits after it) | New row (Tyrrrz/YoutubeDownloader, C#/Avalonia, MIT). Credited 15: YouTube; Audio-only, Format picker, HDR (the picker shows YouTube's own quality labels), Playlists, URL list, Text search, Concurrent downloads (1 to 10), Skip downloaded (skips files that already exist, off by default); Metadata embed, Thumbnail embed, Filename templates; Convert / transcode (MP3 through FFmpeg); Embed in container; In-app sign-in. It downloads with the author's YoutubeExplode library, not yt-dlp. Not credited: 1000+ sites (YouTube only), Auto-retry (only the library's own segment retries), Resume on restart (the queue isn't saved), Live recording (a Live label only), Cookies from browser (its own login window only), In-app browser, Proxy, Auto-update yt-dlp, Channel / RSS auto, Clipboard watch, and the remaining columns. #28. The board has 39 rows. |
 | 2026-12-28 | MediaGo | Source (`d92bbc5`, v3.6.0) | New row (mediago-dev/mediago, Electron/Go, MIT). Credited 18: YouTube, 1000+ sites, Multi-engine (N_m3u8DL-RE, BBDown and aria2 beside yt-dlp); Audio-only (its converter page), Format picker (HLS streams only), URL list, Concurrent downloads, Skip downloaded (refuses a URL already in its list), Live recording; Resume on restart; Convert / transcode; Cookies from browser (its extension, Douyin and Xiaohongshu only), In-app sign-in, In-app browser, Proxy; Browser extension, System tray, MCP server (off by default). Not credited: Playlists (one fixed file name is passed to yt-dlp), Text search (opens a web search in the in-app browser), Clipboard watch (read only on a double-click), Auto-update yt-dlp (only on a button), Metadata embed, Thumbnail embed, Embed chapters, Embed in container and Save separate (at most a bundled engine's defaults, nothing in the app), Auto-retry, Trim, Custom args, and the remaining columns. #26. The board has 38 rows. |
 | 2026-12-28 | XDM | Source (`1525321`, 9.0.13) | New row (subhra74/xdm, Kotlin/Swing, GPL-3.0). Credited 21: 1000+ sites (Video download passes any URL to yt-dlp), Torrents, Multi-engine (yt-dlp only finds the streams; its own engine and a torrent library download); Audio-only, Format picker, Playlists, URL list (Batch download, direct links), Concurrent downloads, Skip downloaded (New download asks before fetching the same URL again; Video download doesn't), Speed limit; Auto-retry (its own engine re-requests, 5 tries by default), Resume on restart; Save separate, Format choice (SRT); Cookies from browser (through its own extension), Proxy, Custom args; Browser extension, Scheduler, System tray, Auto-update yt-dlp (checked when Video download opens). Not credited: YouTube (its docs never state it and the extension stays off YouTube, though the source has no block on a pasted link), Galleries (it collects the media of a web page), Live recording (live streams are refused), Convert / transcode (remux only), Filename templates (only a numbering switch), Clipboard watch (read only when a dialog opens), cookies.txt, Cookie-free anti-bot, Embed in container, and the remaining columns. #22. The board has 37 rows. |
