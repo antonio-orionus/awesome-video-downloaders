@@ -1,204 +1,872 @@
-# Awesome Video Downloaders [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Downloaders [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Free, open-source YouTube and video downloaders for Windows, macOS, Linux and Android: yt-dlp GUIs and other apps, with a feature-by-feature comparison.
+> Free, open-source downloaders for video, music, photos and files, each one checked in its source code.
 
-Features are checked against each app's source code.
+We read an app's code, write down what it can do and who it's for, and warn you about anything that can harm your files or your privacy.
 
-[Desktop](#cross-platform-desktop-guis) · [Windows](#windows-only-desktop-apps) · [Android](#android-apps) · [Self-hosted](#self-hosted)
+<!-- apps:start, written by a script: edits here get lost -->
 
-## Cross-platform desktop GUIs
+64 apps: [Desktop apps](#desktop-apps) (40) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (3) · [Automation](#automation) (10)
 
-**Score** is the number of features an app has. [How it's counted](#methodology)
+**Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
-| # | Project | ⭐ | Pushed | Score | Stands out for |
-|---:|---|---:|---|---:|---|
-| 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.2k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
-| 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.3k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
-| 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak · made by this list's maintainer</sub> | 1.1k | 2026‑12 | **37** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
-| 4 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
-| 5 | [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust/egui · GPL-3.0 · 🪟🍎🐧🤖 · Winget</sub> | 28.5k | 2026‑12 | **35** | torrents and gallery-dl · scheduler with queues · MCP server |
-| 6 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 254 | 2026‑12 | **31** | clipboard-first · yt-dlp + gallery-dl + spotDL |
-| 7 | [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri · MIT</sub> | 8.5k | 2026‑12 | **31** | torrents and Hugging Face models · SponsorBlock · MCP server |
-| 8 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 230 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
-| 9 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 10 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri · AGPL-3.0</sub> | 2.8k | 2026‑12 | **29** | subtitle and visual search · site cloning · self-hosted web version |
-| 11 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 923 | 2026‑12 | **28** | bilingual subs merge · HDR aware |
-| 12 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
-| 13 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **28** | Bilibili + YouTube · follows creators · local MCP server |
-| 14 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8.1k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
-| 15 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 606 | 2026‑12 | **24** | many sign-in options · browser extension |
-| 16 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 11k | 2026‑12 | **24** | built-in video compressor |
-| 17 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
-| 18 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 809 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
-| 19 | [Bili23 Downloader](https://github.com/ScottSloan/Bili23-Downloader)<br><sub>Python/Qt · GPL-3.0</sub> | 10.5k | 2026‑12 | **21** | Bilibili only · danmaku as ASS subtitles · MCP server |
-| 20 | [XDM](https://github.com/subhra74/xdm)<br><sub>Kotlin/Swing · GPL-3.0</sub> | 9.5k | 2026‑12 | **21** | torrents · HLS and DASH without ffmpeg · grabs all media on a page |
-| 21 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri · GPL-3.0 · Flathub</sub> | 77 | 2026‑12 | **20** | preset system · video converter mode |
-| 22 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron · custom</sub> | 29 | 2026‑11 | **19** | nine platforms · built-in editor · browser extension |
-| 23 | [MediaGo](https://github.com/mediago-dev/mediago)<br><sub>Electron/Go · MIT</sub> | 9.5k | 2026‑12 | **18** | in-app browser that detects streams · M3U8 live recording · Docker version |
-| 24 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron · MIT</sub> | 16 | 2026‑12 | **17** | GIF generation · 8 themes |
-| 25 | [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python/GTK · MPL-2.0 · Flathub, AUR, Snap</sub> | 1.9k | 2026‑12 | **15** | download scheduler · sleep-on-completion · GTK native |
-| 26 | [YoutubeDownloader (Tyrrrz)](https://github.com/Tyrrrz/YoutubeDownloader)<br><sub>C#/Avalonia · MIT · Scoop, AUR</sub> | 17k | 2026‑12 | **15** | YouTube only, without yt-dlp · search and batch download · tags from MusicBrainz |
-| 27 | [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron · MIT</sub> | 47 | 2026‑10 | **13** | turbo mode · clip studio |
-| 28 | [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python/PyQt · GPL-3.0 · 🪟🐧 · Flathub, Winget</sub> | 37 | 2026‑12 | **13** | PGP-verified yt-dlp updates |
-| 29 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 45 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
-| 30 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 236 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
-| 31 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 530 | 2026‑12 | **9** | channel-first UI · size & ETA preview |
-| 32 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python/Tkinter · MIT · 🪟</sub> | 807 | 2026‑12 | **7** | Windows toast notifications |
-| 33 | [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri · AGPL-3.0 · AUR</sub> | 24 | 2026‑12 | **7** | streaming music player · 10-band EQ |
-| 34 | [VidGrabber](https://github.com/oheyek/VidGrabber)<br><sub>Python/Tkinter · MIT</sub> | 30 | 2026‑12 | **4** |  |
-| 35 | [VidDownloader](https://github.com/AndreaSillano/VidDownloader)<br><sub>Flutter · MIT</sub> | 35 | 2025‑10 | **4** | Flutter UI |
+## Desktop apps
+
+Apps with a window, for Windows, macOS and Linux.
+
+| App | What it does | Downloads | Runs on | ⭐ | Features |
+| --- | --- | --- | --- | ---: | ---: |
+| [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri, Rust, Svelte · GPL-3.0</sub> | Downloads video, photo galleries, torrents and your courses, with a browser built in. | Video from many sites, torrents, photo galleries, courses | Windows, macOS, Linux | 15.2k | 48 |
+| [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri, Rust, Svelte · GPL-3.0</sub> | A separate version of omniget that follows channels and gets torrents and courses.<br>⚠ It removes omniget from your computer. | Video from many sites, torrents, photo galleries, courses | Windows, macOS, Linux | 8.3k | 46 |
+| [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri, Rust, React · MIT</sub> | Follows channels, writes subtitles and sums videos up with AI. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.7k | 37 |
+| [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron, TypeScript, React · AGPL-3.0 · made by this list's maintainer</sub> | Downloads video, sound and photo galleries, with a browser built in. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.1k | 37 |
+| [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 28.5k | 35 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, torrents | Windows, macOS, Linux | 8.5k | 31 |
+| [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java, Swing · GPL-3.0</sub> | Downloads the links you copy: video, Spotify music and photo galleries. | Video from many sites, music services, photo galleries | Windows, macOS, Linux | 254 | 31 |
+| [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron, TypeScript, React · MIT</sub> | Downloads video, writes transcripts on your computer and has an AI assistant built in. | Video from many sites | Windows, macOS, Linux | 11.4k | 29 |
+| [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri, Rust, React · AGPL-3.0</sub> | Finds the moment you need by what is said or shown in a video, and saves whole sites. | Video from many sites, photo galleries | Windows, macOS, Linux | 2.8k | 29 |
+| [comine](https://github.com/nichind/comine)<br><sub>Tauri, Rust, Svelte · GPL-3.0</sub> | Video, photo galleries and torrents, on a computer or an Android phone. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 230 | 29 |
+| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 923 | 28 |
+| [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python, Qt (PySide6) · MIT</sub> | YouTube and Spotify playlists, downloaded on a schedule. | Video from many sites, music services | Windows, macOS, Linux | 52 | 28 |
+| [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron, TypeScript, React · MIT</sub> | Downloads from Bilibili and YouTube, and follows the creators you choose. | Only Bilibili, YouTube, Douyin | Windows, macOS, Linux | 14 | 28 |
+| [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>C#, .NET, GTK and WinUI · MIT</sub> | A native app for Linux, Windows and macOS that takes a whole list of links at once. | Video from many sites | Windows, macOS, Linux | 8.1k | 25 |
+| [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron, JavaScript · GPL-3.0</sub> | Downloads video and can shrink it with a built-in compressor. | Video from many sites | Windows, macOS, Linux | 11k | 24 |
+| [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri, Rust, React · MIT</sub> | A desktop app with a browser extension and many ways to sign in. | Video from many sites | Windows, macOS, Linux | 606 | 24 |
+| [YTSage](https://github.com/oop7/YTSage)<br><sub>Python, Qt (PySide6) · MIT</sub> | A desktop app that keeps HDR and evens out the sound volume.<br>⚠ Canceling can delete other programs’ unfinished downloads. | Video from many sites | Windows, macOS, Linux | 4.8k | 23 |
+| [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron, JavaScript · GPL-3.0</sub> | Video from many sites and songs from music services. | Video from many sites, music services | Windows, macOS, Linux | 809 | 22 |
+| [Bili23 Downloader](https://github.com/ScottSloan/Bili23-Downloader)<br><sub>Python, Qt (PySide6) · GPL-3.0</sub> | Downloads from Bilibili and saves its on-screen comments as subtitles. | Only Bilibili | Windows, macOS, Linux | 10.5k | 21 |
+| [XDM](https://github.com/subhra74/xdm)<br><sub>Kotlin, Swing · GPL-3.0</sub> | A download manager that also takes torrents and grabs all the media on a page. | Video from many sites, torrents | Windows, macOS, Linux | 9.5k | 21 |
+| [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri, Rust, React · GPL-3.0</sub> | Saves your settings as presets and can also convert video files. | Video from many sites | Windows, macOS, Linux | 77 | 20 |
+| [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron, TypeScript, React · GPL-3.0-or-later</sub> | Downloads from nine popular sites and has an editor built in. | Only YouTube, Spotify, Instagram and 6 more | Windows, macOS, Linux | 29 | 19 |
+| [MediaGo](https://github.com/mediago-dev/mediago)<br><sub>Electron, Go, React · MIT</sub> | Finds the streams on a page in its own browser and records live ones. | Video from many sites | Windows, macOS, Linux | 9.5k | 18 |
+| [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#, WPF · BSD-3-Clause</sub> | A Windows app that takes links from the clipboard and converts what it downloads. | Video from many sites | Windows | 1.3k | 17 |
+| [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron, TypeScript, React · MIT</sub> | Saves music from YouTube Music with tags, and makes GIFs. | Video from many sites | Windows | 16 | 17 |
+| [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#, WPF · GPL-3.0</sub> | A small window for the yt-dlp you already have, with presets and your own options. | Video from many sites | Windows | 1.4k | 16 |
+| [YoutubeDownloader (Tyrrrz)](https://github.com/Tyrrrz/YoutubeDownloader)<br><sub>C#, Avalonia · MIT</sub> | A YouTube downloader that works without yt-dlp, with search, batch downloads and music tags. | Only YouTube | Windows, macOS, Linux | 17k | 15 |
+| [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python, GTK · MPL-2.0</sub> | A download manager for files, torrents and video that can work on a schedule. | Video from many sites, torrents | Windows, macOS, Linux | 1.9k | 15 |
+| [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++, Qt · MIT</sub> | Watches a YouTube channel for you on Windows and records its live streams.<br>⚠ Cancel can delete your own files. | Video from many sites | Windows | 19 | 14 |
+| [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron, JavaScript, React · MIT</sub> | Downloads video and cuts clips from it. | Video from many sites | Windows, macOS, Linux | 47 | 13 |
+| [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python, Qt (PySide6) · GPL-3.0</sub> | A simple desktop app that verifies the signature of every yt-dlp update. | Video from many sites | Windows, Linux | 37 | 13 |
+| [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron, JavaScript · MIT</sub> | Downloads video from many sites, and your saved Instagram collections. | Video from many sites | Windows, macOS, Linux | 236 | 11 |
+| [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron, JavaScript · GPL-3.0</sub> | Works with YouTube Premium accounts and saves music from YouTube Music.<br>⚠ It doesn’t check who it’s connected to. | Video from many sites | Windows, Linux | 45 | 11 |
+| [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | Press a hotkey on Windows to grab the video open in your browser. | Video from many sites | Windows | 17 | 11 |
+| [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python, Qt (PyQt6) · MIT</sub> | Shows a whole channel as a list, with size and time left for each video. | Video from many sites | Windows, macOS, Linux | 530 | 9 |
+| [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python, Tkinter · MIT</sub> | A YouTube downloader that shows every video of a playlist in its own row. | Only YouTube | Windows, macOS, Linux | 807 | 7 |
+| [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri, Rust, Svelte · AGPL-3.0</sub> | A YouTube music player with an equalizer that also saves songs. | Only YouTube | Windows, macOS, Linux | 24 | 7 |
+| [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron, JavaScript · MIT</sub> | Saves YouTube playlists as music files with cover art and tags.<br>⚠ It renames your other files. | Only YouTube | Windows | 20 | 7 |
+| [VidDownloader](https://github.com/AndreaSillano/VidDownloader)<br><sub>Python, Flet · MIT</sub> | A small YouTube downloader written in Python.<br>⚠ It doesn’t check who it’s connected to. | Only YouTube | Windows, macOS, Linux | 35 | 4 |
+| [VidGrabber](https://github.com/oheyek/VidGrabber)<br><sub>Python, Tkinter · MIT</sub> | A small YouTube downloader written in Python. | Only YouTube | Windows, macOS, Linux | 30 | 4 |
 
 <details>
-<summary><b>Capabilities matrix: which app has which feature</b></summary>
+<summary><b>Which app has which feature</b></summary>
 
-<table>
-<thead>
-<tr><th rowspan="2" align="left">#</th><th rowspan="2" align="left">Project</th><th colspan="7" align="center">Sources</th><th colspan="11" align="center">Downloads</th><th colspan="7" align="center">Quality of life</th><th colspan="5" align="center">Processing</th><th colspan="4" align="center">Subtitles</th><th colspan="6" align="center">Authentication</th><th colspan="9" align="center">Automation</th></tr>
-<tr><th align="center">YouTube</th><th align="center">1000+ sites</th><th align="center">Torrents</th><th align="center">Music services</th><th align="center">Galleries</th><th align="center">Courses</th><th align="center">Multi-engine</th><th align="center">Audio-only</th><th align="center">Format picker</th><th align="center">HDR</th><th align="center">Trim</th><th align="center">Playlists</th><th align="center">URL list</th><th align="center">Text search</th><th align="center">Concurrent downloads</th><th align="center">Skip downloaded</th><th align="center">Speed limit</th><th align="center">Live recording</th><th align="center">SponsorBlock</th><th align="center">Metadata embed</th><th align="center">Thumbnail embed</th><th align="center">Auto-retry</th><th align="center">Resume on restart</th><th align="center">Filename templates</th><th align="center">AI summary</th><th align="center">Convert / transcode</th><th align="center">Hardware encoding</th><th align="center">Split by chapters</th><th align="center">Embed chapters</th><th align="center">Loudness</th><th align="center">Save separate</th><th align="center">Embed in container</th><th align="center">Format choice</th><th align="center">Post-edit</th><th align="center">Cookies from browser</th><th align="center">cookies.txt</th><th align="center">In-app sign-in</th><th align="center">In-app browser</th><th align="center">Proxy</th><th align="center">Custom args</th><th align="center">Browser extension</th><th align="center">Clipboard watch</th><th align="center">Channel / RSS auto</th><th align="center">Scheduler</th><th align="center">System tray</th><th align="center">Global hotkey</th><th align="center">Auto-update yt-dlp</th><th align="center">Plugin system</th><th align="center">MCP server</th></tr>
-</thead>
-<tbody>
-<tr><td>1</td><td><a href="https://github.com/tonhowtf/omniget">omniget</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr>
-<tr><td>2</td><td><a href="https://github.com/OpenSelena/libreget">LibreGet</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr>
-<tr><td>3</td><td><a href="https://github.com/Arroxy/Arroxy">Arroxy</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>4</td><td><a href="https://github.com/vanloctech/youwee">youwee</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td></tr>
-<tr><td>5</td><td><a href="https://github.com/anefzaoui/misterdownloadmanager">Mister Download Manager</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>6</td><td><a href="https://github.com/hstr0100/GDownloader">GDownloader</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>7</td><td><a href="https://github.com/FortoGraphy/prism-download-manager">Prism</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>8</td><td><a href="https://github.com/nichind/comine">comine</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>9</td><td><a href="https://github.com/nexmoe/VidBee">VidBee</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>10</td><td><a href="https://github.com/sol1560/Captae">Captae</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>11</td><td><a href="https://github.com/imsyy/yt-dlp-gui">yt-dlp-gui (imsyy)</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td></tr>
-<tr><td>12</td><td><a href="https://github.com/ErfanNamira/ytget-gui">ytget-gui</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>13</td><td><a href="https://github.com/wangzi6224/bili-downloader">bili-downloader</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>14</td><td><a href="https://github.com/NickvisionApps/Parabolic">Parabolic</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>15</td><td><a href="https://github.com/neosubhamoy/neodlp">neodlp</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>16</td><td><a href="https://github.com/aandrew-me/ytDownloader">ytDownloader</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>17</td><td><a href="https://github.com/oop7/YTSage">YTSage</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>18</td><td><a href="https://github.com/sylviiu/ezytdl">ezytdl</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>19</td><td><a href="https://github.com/ScottSloan/Bili23-Downloader">Bili23 Downloader</a></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>20</td><td><a href="https://github.com/subhra74/xdm">XDM</a></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>21</td><td><a href="https://github.com/FuzjaJadrowa/Pulsar">Pulsar</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>22</td><td><a href="https://github.com/naeem5877/vibedownloader-desktop">vibedownloader-desktop</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>23</td><td><a href="https://github.com/mediago-dev/mediago">MediaGo</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td></tr>
-<tr><td>24</td><td><a href="https://github.com/karenpommeroy/yt-grabber">yt-grabber</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>25</td><td><a href="https://github.com/giantpinkrobots/varia">varia</a></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>26</td><td><a href="https://github.com/Tyrrrz/YoutubeDownloader">YoutubeDownloader (Tyrrrz)</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>27</td><td><a href="https://github.com/Shripad735/streamfetch">streamfetch</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>28</td><td><a href="https://github.com/markop404/media-downloader">media-downloader</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>29</td><td><a href="https://github.com/BERNARDO31P/FastDownloader">FastDownloader</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>30</td><td><a href="https://github.com/archisvaze/arcdlp">arcdlp</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>31</td><td><a href="https://github.com/hyperfield/yt-channel-downloader">yt-channel-downloader</a></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>32</td><td><a href="https://github.com/thisal-d/pytube-downloader">pytube-downloader</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td>33</td><td><a href="https://github.com/FrogSnot/Sunder">Sunder</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>34</td><td><a href="https://github.com/oheyek/VidGrabber">VidGrabber</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td></tr>
-<tr><td>35</td><td><a href="https://github.com/AndreaSillano/VidDownloader">VidDownloader</a></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center">✅</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-</tbody>
-</table>
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Where from**
+
+| App | YouTube | 1000+ sites | Torrents | Music services | Photo galleries | Online courses | A second download engine |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
+| youwee | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| Arroxy | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| Mister Download Manager | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
+| Prism | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| GDownloader | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
+| VidBee | ✅ | ✅ |  |  |  |  |  |
+| Captae | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| comine | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
+| yt-dlp-gui (imsyy) | ✅ | ✅ |  |  |  |  |  |
+| ytget-gui | ✅ |  |  | ✅ |  |  | ✅ |
+| bili-downloader | ✅ |  |  |  | ✅ |  |  |
+| Parabolic | ✅ | ✅ |  |  |  |  |  |
+| ytDownloader | ✅ | ✅ |  |  |  |  |  |
+| neodlp | ✅ | ✅ |  |  |  |  |  |
+| YTSage | ✅ | ✅ |  |  |  |  |  |
+| ezytdl | ✅ | ✅ |  | ✅ |  |  |  |
+| Bili23 Downloader |  |  |  |  |  |  |  |
+| XDM |  | ✅ | ✅ |  |  |  | ✅ |
+| Pulsar | ✅ | ✅ |  |  |  |  |  |
+| vibedownloader-desktop | ✅ |  |  | ✅ |  |  |  |
+| MediaGo | ✅ | ✅ |  |  |  |  | ✅ |
+| Vividl | ✅ | ✅ |  |  |  |  |  |
+| yt-grabber | ✅ | ✅ |  |  |  |  |  |
+| youtube-dl-wpf | ✅ | ✅ |  |  |  |  |  |
+| YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |  |  |
+| varia | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| YouStealD | ✅ | ✅ |  |  |  |  |  |
+| streamfetch | ✅ | ✅ |  |  |  |  |  |
+| media-downloader | ✅ | ✅ |  |  |  |  |  |
+| arcdlp | ✅ | ✅ |  |  |  |  |  |
+| FastDownloader | ✅ | ✅ |  |  |  |  |  |
+| yt-dlp-autohotkey-gui | ✅ | ✅ |  |  |  |  |  |
+| yt-channel-downloader | ✅ | ✅ |  |  |  |  |  |
+| pytube-downloader | ✅ |  |  |  |  |  |  |
+| Sunder | ✅ |  |  |  |  |  |  |
+| MusicYT-Downloader | ✅ |  |  |  |  |  |  |
+| VidDownloader | ✅ |  |  |  |  |  |  |
+| VidGrabber | ✅ |  |  |  |  |  |  |
+
+**Downloading**
+
+| App | Audio only | Choice of quality | HDR video | Part of a video | Whole playlists | Many links at once | Search by words | Several downloads at once | Skips what you have | Speed limit | Records live streams |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| youwee | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| Mister Download Manager | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
+| Prism | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| GDownloader | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| VidBee | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  |
+| Captae | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
+| comine | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| yt-dlp-gui (imsyy) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ |
+| ytget-gui | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |
+| bili-downloader | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| Parabolic | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| ytDownloader | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
+| neodlp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| YTSage | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |
+| ezytdl | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
+| Bili23 Downloader | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| XDM | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| Pulsar | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ |  |  |  |
+| vibedownloader-desktop | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| MediaGo | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |
+| Vividl | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |
+| yt-grabber | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+| youtube-dl-wpf | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |  |  |
+| YoutubeDownloader (Tyrrrz) | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+| varia | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  | ✅ |  |
+| YouStealD | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ | ✅ | ✅ |
+| streamfetch | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  | ✅ |  |
+| media-downloader | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |  |  |
+| arcdlp | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |
+| FastDownloader | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |
+| yt-dlp-autohotkey-gui | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |  |  |
+| yt-channel-downloader | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |  |  |
+| pytube-downloader | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |
+| Sunder | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
+| MusicYT-Downloader | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |
+| VidDownloader | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| VidGrabber | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+
+**Handy extras**
+
+| App | Removes or marks sponsors | Title and artist in the file | Cover picture in the file | Retries by itself | Resumes after a restart | Your own file names | AI summary |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| youwee | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Mister Download Manager |  |  | ✅ | ✅ | ✅ | ✅ |  |
+| Prism | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| GDownloader | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| VidBee |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Captae |  |  |  | ✅ | ✅ |  |  |
+| comine | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| yt-dlp-gui (imsyy) | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| ytget-gui | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| bili-downloader | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Parabolic | ✅ | ✅ | ✅ |  | ✅ |  |  |
+| ytDownloader |  | ✅ | ✅ |  |  | ✅ |  |
+| neodlp | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| YTSage | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| ezytdl |  | ✅ | ✅ |  |  | ✅ |  |
+| Bili23 Downloader |  |  | ✅ | ✅ | ✅ | ✅ |  |
+| XDM |  |  |  | ✅ | ✅ |  |  |
+| Pulsar | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| vibedownloader-desktop |  | ✅ | ✅ |  |  |  |  |
+| MediaGo |  |  |  |  | ✅ |  |  |
+| Vividl |  | ✅ | ✅ |  |  |  |  |
+| yt-grabber |  | ✅ | ✅ |  |  | ✅ |  |
+| youtube-dl-wpf |  | ✅ | ✅ |  |  | ✅ |  |
+| YoutubeDownloader (Tyrrrz) |  | ✅ | ✅ |  |  | ✅ |  |
+| varia |  |  |  |  | ✅ |  |  |
+| YouStealD |  |  |  |  |  |  |  |
+| streamfetch |  |  |  | ✅ | ✅ |  |  |
+| media-downloader |  | ✅ | ✅ | ✅ |  |  |  |
+| arcdlp |  | ✅ | ✅ |  |  |  |  |
+| FastDownloader |  |  | ✅ | ✅ |  |  |  |
+| yt-dlp-autohotkey-gui |  |  |  |  |  |  |  |
+| yt-channel-downloader |  |  |  |  |  |  |  |
+| pytube-downloader |  |  |  | ✅ |  |  |  |
+| Sunder |  |  |  |  |  |  |  |
+| MusicYT-Downloader |  | ✅ | ✅ |  |  |  |  |
+| VidDownloader |  |  |  |  |  |  |  |
+| VidGrabber |  |  |  |  |  |  |  |
+
+**Converting**
+
+| App | Converts files | Converts on the graphics card | One file per chapter | Chapters in the file | Evens out the volume |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ |
+| youwee | ✅ |  | ✅ | ✅ |  |
+| Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Mister Download Manager | ✅ |  | ✅ | ✅ |  |
+| Prism | ✅ |  |  | ✅ |  |
+| GDownloader | ✅ | ✅ |  | ✅ |  |
+| VidBee | ✅ |  |  | ✅ |  |
+| Captae | ✅ | ✅ |  |  |  |
+| comine | ✅ | ✅ |  | ✅ |  |
+| yt-dlp-gui (imsyy) | ✅ |  |  | ✅ |  |
+| ytget-gui |  |  | ✅ | ✅ | ✅ |
+| bili-downloader |  |  |  | ✅ |  |
+| Parabolic | ✅ |  | ✅ | ✅ |  |
+| ytDownloader | ✅ | ✅ |  | ✅ |  |
+| neodlp | ✅ |  |  | ✅ |  |
+| YTSage | ✅ |  |  | ✅ | ✅ |
+| ezytdl | ✅ | ✅ |  |  |  |
+| Bili23 Downloader | ✅ |  |  | ✅ |  |
+| XDM |  |  |  |  |  |
+| Pulsar | ✅ | ✅ |  | ✅ |  |
+| vibedownloader-desktop | ✅ | ✅ |  |  |  |
+| MediaGo | ✅ |  |  |  |  |
+| Vividl | ✅ | ✅ |  | ✅ |  |
+| yt-grabber | ✅ |  | ✅ |  |  |
+| youtube-dl-wpf |  |  |  | ✅ |  |
+| YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |
+| varia |  |  |  |  |  |
+| YouStealD | ✅ |  |  |  |  |
+| streamfetch |  |  |  |  |  |
+| media-downloader |  |  |  | ✅ |  |
+| arcdlp |  |  | ✅ | ✅ |  |
+| FastDownloader |  |  |  |  |  |
+| yt-dlp-autohotkey-gui | ✅ |  |  |  |  |
+| yt-channel-downloader | ✅ |  |  |  |  |
+| pytube-downloader |  |  |  |  |  |
+| Sunder |  |  |  |  |  |
+| MusicYT-Downloader |  |  |  | ✅ |  |
+| VidDownloader | ✅ |  |  |  |  |
+| VidGrabber |  |  |  |  |  |
+
+**Subtitles**
+
+| App | Subtitles as a file | Subtitles in the video | Choice of subtitle format | Subtitle tools |
+| --- | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ |  | ✅ | ✅ |
+| youwee | ✅ | ✅ | ✅ | ✅ |
+| Arroxy | ✅ | ✅ | ✅ |  |
+| Mister Download Manager | ✅ | ✅ |  |  |
+| Prism | ✅ | ✅ | ✅ |  |
+| GDownloader | ✅ | ✅ | ✅ |  |
+| VidBee | ✅ | ✅ |  | ✅ |
+| Captae | ✅ | ✅ | ✅ | ✅ |
+| comine |  | ✅ |  |  |
+| yt-dlp-gui (imsyy) | ✅ | ✅ | ✅ | ✅ |
+| ytget-gui | ✅ |  | ✅ |  |
+| bili-downloader | ✅ | ✅ |  |  |
+| Parabolic | ✅ | ✅ | ✅ |  |
+| ytDownloader | ✅ |  | ✅ |  |
+| neodlp |  | ✅ |  |  |
+| YTSage | ✅ | ✅ | ✅ |  |
+| ezytdl |  |  |  |  |
+| Bili23 Downloader | ✅ | ✅ | ✅ |  |
+| XDM | ✅ |  | ✅ |  |
+| Pulsar | ✅ | ✅ |  |  |
+| vibedownloader-desktop | ✅ |  | ✅ |  |
+| MediaGo |  |  |  |  |
+| Vividl |  |  |  |  |
+| yt-grabber |  |  |  |  |
+| youtube-dl-wpf |  | ✅ |  |  |
+| YoutubeDownloader (Tyrrrz) |  | ✅ |  |  |
+| varia |  |  |  |  |
+| YouStealD |  |  |  |  |
+| streamfetch |  |  |  |  |
+| media-downloader | ✅ | ✅ |  |  |
+| arcdlp |  |  |  |  |
+| FastDownloader |  |  |  |  |
+| yt-dlp-autohotkey-gui |  | ✅ |  |  |
+| yt-channel-downloader |  |  |  |  |
+| pytube-downloader |  |  |  |  |
+| Sunder |  |  |  |  |
+| MusicYT-Downloader |  |  |  |  |
+| VidDownloader |  |  |  |  |
+| VidGrabber |  |  |  |  |
+
+**Sign-in and access**
+
+| App | Uses your browser sign-in | Loads a cookies.txt file | Sign-in inside the app | Built-in browser | Proxy | Your own yt-dlp options |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| youwee | ✅ | ✅ |  |  | ✅ | ✅ |
+| Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Mister Download Manager | ✅ | ✅ |  |  | ✅ | ✅ |
+| Prism | ✅ |  |  |  | ✅ |  |
+| GDownloader | ✅ | ✅ |  |  | ✅ | ✅ |
+| VidBee | ✅ | ✅ |  |  | ✅ | ✅ |
+| Captae | ✅ | ✅ | ✅ |  | ✅ |  |
+| comine | ✅ | ✅ |  |  | ✅ |  |
+| yt-dlp-gui (imsyy) | ✅ | ✅ |  |  | ✅ | ✅ |
+| ytget-gui | ✅ | ✅ |  |  | ✅ | ✅ |
+| bili-downloader | ✅ | ✅ | ✅ |  | ✅ |  |
+| Parabolic | ✅ | ✅ |  |  | ✅ | ✅ |
+| ytDownloader | ✅ | ✅ |  |  | ✅ | ✅ |
+| neodlp | ✅ | ✅ |  |  | ✅ | ✅ |
+| YTSage | ✅ | ✅ |  |  | ✅ | ✅ |
+| ezytdl |  |  |  |  | ✅ | ✅ |
+| Bili23 Downloader |  |  |  |  | ✅ |  |
+| XDM | ✅ |  |  |  | ✅ | ✅ |
+| Pulsar | ✅ |  |  |  |  | ✅ |
+| vibedownloader-desktop | ✅ | ✅ |  |  |  |  |
+| MediaGo | ✅ |  | ✅ | ✅ | ✅ |  |
+| Vividl |  |  |  |  | ✅ | ✅ |
+| yt-grabber |  | ✅ |  |  |  | ✅ |
+| youtube-dl-wpf | ✅ | ✅ |  |  | ✅ | ✅ |
+| YoutubeDownloader (Tyrrrz) |  |  | ✅ |  |  |  |
+| varia | ✅ | ✅ |  |  |  |  |
+| YouStealD | ✅ | ✅ |  |  | ✅ |  |
+| streamfetch | ✅ | ✅ |  |  |  |  |
+| media-downloader |  |  |  |  |  |  |
+| arcdlp |  |  | ✅ |  | ✅ |  |
+| FastDownloader | ✅ |  |  |  |  |  |
+| yt-dlp-autohotkey-gui |  |  |  |  |  |  |
+| yt-channel-downloader | ✅ |  |  |  | ✅ |  |
+| pytube-downloader |  |  |  |  |  |  |
+| Sunder | ✅ | ✅ |  |  |  |  |
+| MusicYT-Downloader |  |  |  |  |  |  |
+| VidDownloader |  |  |  |  |  |  |
+| VidGrabber |  |  |  |  |  |  |
+
+**Automation**
+
+| App | Browser extension | Picks up copied links | Follows channels | Starts at a set time | Stays in the system tray | Shortcut from any app | Keeps yt-dlp up to date | Plugins | Works with AI agents |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| omniget | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| youwee | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| Arroxy |  | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |
+| Mister Download Manager | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| Prism | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |
+| GDownloader |  | ✅ |  |  | ✅ |  | ✅ |  |  |
+| VidBee | ✅ |  | ✅ |  | ✅ |  | ✅ |  | ✅ |
+| Captae | ✅ | ✅ | ✅ |  |  |  | ✅ |  | ✅ |
+| comine | ✅ | ✅ |  |  | ✅ |  | ✅ |  |  |
+| yt-dlp-gui (imsyy) | ✅ |  |  |  | ✅ |  |  | ✅ |  |
+| ytget-gui |  | ✅ |  | ✅ | ✅ |  |  |  |  |
+| bili-downloader |  | ✅ | ✅ |  | ✅ |  | ✅ |  | ✅ |
+| Parabolic | ✅ |  |  |  |  |  | ✅ |  |  |
+| ytDownloader |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+| neodlp | ✅ |  |  |  | ✅ |  | ✅ |  |  |
+| YTSage |  |  |  |  |  |  | ✅ |  |  |
+| ezytdl |  | ✅ |  |  | ✅ |  | ✅ |  |  |
+| Bili23 Downloader |  | ✅ |  |  | ✅ |  |  |  | ✅ |
+| XDM | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |
+| Pulsar |  |  |  |  | ✅ |  | ✅ |  |  |
+| vibedownloader-desktop | ✅ |  |  |  | ✅ |  | ✅ |  |  |
+| MediaGo | ✅ |  |  |  | ✅ |  |  |  | ✅ |
+| Vividl |  | ✅ |  |  |  |  | ✅ |  |  |
+| yt-grabber |  |  |  |  |  |  |  |  |  |
+| youtube-dl-wpf |  |  |  |  |  |  | ✅ |  |  |
+| YoutubeDownloader (Tyrrrz) |  |  |  |  |  |  |  |  |  |
+| varia | ✅ |  |  | ✅ | ✅ |  |  |  |  |
+| YouStealD |  |  | ✅ |  |  |  | ✅ |  |  |
+| streamfetch |  | ✅ |  |  |  |  | ✅ |  |  |
+| media-downloader |  |  |  |  |  |  | ✅ |  |  |
+| arcdlp |  |  |  |  |  |  |  |  |  |
+| FastDownloader |  |  |  |  | ✅ |  | ✅ |  |  |
+| yt-dlp-autohotkey-gui |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+| yt-channel-downloader |  |  |  |  |  |  |  |  |  |
+| pytube-downloader |  |  |  |  | ✅ |  |  |  |  |
+| Sunder |  |  |  |  |  |  | ✅ |  |  |
+| MusicYT-Downloader |  |  |  |  |  |  |  |  |  |
+| VidDownloader |  |  |  |  |  |  |  |  |  |
+| VidGrabber |  |  |  |  |  |  | ✅ |  |  |
 
 </details>
-
-## Windows-only desktop apps
-
-| Project | ⭐ | Pushed | Stands out for |
-|---|---:|---|---|
-| [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#/WPF · GPL-3.0</sub> | 1.4k | 2026‑12 | playlist item picker · output templates · custom yt-dlp arguments |
-| [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#/WPF · BSD-3-Clause · Chocolatey</sub> | 1.3k | 2026‑03 | clipboard import · parallel downloads · format conversion |
-| [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron · MIT</sub> | 20 | 2026‑08 | cover art and ID3 tags · YouTube playlists |
-| [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
-| [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
 
 ## Android apps
 
-| Project | ⭐ | Pushed | Stands out for |
-|---|---:|---|---|
-| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32.2k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
-| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 12k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
-| [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
+Apps for your phone or tablet. Also on Android: [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager), [comine](https://github.com/nichind/comine).
 
-## Self-hosted
-
-| Project | ⭐ | Pushed | Stands out for |
-|---|---:|---|---|
-| [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.4k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
-| [MeTube](https://github.com/alexta69/metube)<br><sub>Python · AGPL-3.0</sub> | 15.6k | 2026‑12 | channel and playlist subscriptions · yt-dlp presets |
-| [telegram-files](https://github.com/jarvis2f/telegram-files)<br><sub>Java/Next.js · MIT</sub> | 2.5k | 2026‑12 | Telegram channels and groups · multiple accounts · rule-based auto-download |
-| [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
-| [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python/Streamlit · AGPL-3.0</sub> | 1.6k | 2026‑12 | files named for your media server · playlist sync · clip cutting |
-| [youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer)<br><sub>Node.js/React · MIT</sub> | 136 | 2026‑05 | watch in the browser · full-text search · watch history |
-| [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python/React · AGPL-3.0</sub> | 56 | 2026‑12 | multiple users · API keys · background queue |
-
-## Methodology
-
-Features are checked in each app's docs and source, and every check is logged in [audits.md](audits.md). Something wrong or out of date? Open a PR.
+| App | What it does | Downloads | Runs on | ⭐ | Features |
+| --- | --- | --- | --- | ---: | ---: |
+| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin, Jetpack Compose · GPL-3.0</sub> | Video and photo galleries on Android, with channels, schedules and a cutter.<br>⚠ It doesn’t always check who it’s connected to. | Video from many sites, photo galleries | Android | 12k | 33 |
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin, Jetpack Compose · GPL-3.0</sub> | A clean Android app that also runs your own yt-dlp commands. | Video from many sites | Android | 32.2k | 22 |
+| [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | An Android browser that blocks ads and saves the videos you open, live streams included. | Video from many sites | Android | 1.1k | 13 |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe)<br><sub>Java, Kotlin · GPL-3.0</sub> | An Android player for YouTube, SoundCloud and others that also saves video, sound and subtitles. | Only YouTube, PeerTube, SoundCloud and 2 more | Android | 41.7k | 7 |
 
 <details>
-<summary><b>How scores and tables work</b></summary>
+<summary><b>Which app has which feature</b></summary>
 
-- **Score.** Only cross-platform desktop apps are scored, one point per feature in the matrix. The other sections have different focuses, so they are sorted by ⭐ instead.
-- **Under each name.** Stack · license · platforms, when not all of 🪟 Windows, 🍎 macOS and 🐧 Linux (cross-platform section only) · package managers and stores other than GitHub releases.
-- **Live data.** ⭐, **Pushed** (the month of the repo's latest push) and the license come from GitHub, refreshed daily by [`scripts/refresh-board-data.py`](scripts/refresh-board-data.py). They say nothing about feature accuracy.
-- **What counts.** A feature counts when the desktop app itself has it: documented in its README or docs, or found in its source (settings, UI, the commands it runs). Planned or roadmap items don't count, and neither do features only a separate CLI has. When the README claims a feature that the source shows the app lacks, the source wins. Each column's rule is in the table below.
-- **Audit depth.** Feature data was first compiled on 2026-05-01 and is re-audited row by row. A source audit finds features a README-only audit misses, so a row's score depends on how deeply it was last audited. [audits.md](audits.md) lists each row's latest audit and its depth.
-- **Plugins and AI.** A feature that comes from a plugin counts only when the app's own developer publishes that plugin. A feature that needs the user's own AI provider or API key counts.
-- **Blank cells** mean the feature was not documented or visible, not a definitive "no".
-- **New columns.** A column is added once two or more projects document the same feature. Rows not yet re-audited against it stay blank. One exception: **In-app browser** was added on 2026-11-25 with one project, Arroxy, which this list's maintainer also maintains.
-- **omniget and LibreGet.** GitHub suspended the account behind [tonhowtf/omniget](https://github.com/tonhowtf/omniget) from 2026-09-27 to 2026-11-12, and meanwhile this row linked OpenSelena/omniget. That repo, renamed [OpenSelena/libreget](https://github.com/OpenSelena/libreget) in November 2026, is an independent fork that started from omniget's source and ships its own releases, so each has its own row.
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Where from**
+
+| App | YouTube | 1000+ sites | Torrents | Music services | Photo galleries | Online courses | A second download engine |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| Seal | ✅ | ✅ |  |  |  |  |  |
+| Super Video Downloader | ✅ | ✅ |  |  |  |  |  |
+| NewPipe | ✅ |  |  |  |  |  |  |
+
+**Downloading**
+
+| App | Audio only | Choice of quality | HDR video | Part of a video | Whole playlists | Many links at once | Search by words | Several downloads at once | Skips what you have | Speed limit | Records live streams |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Seal | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
+| Super Video Downloader | ✅ | ✅ |  |  |  |  |  | ✅ |  |  | ✅ |
+| NewPipe | ✅ | ✅ |  |  |  |  | ✅ |  |  |  |  |
+
+**Handy extras**
+
+| App | Removes or marks sponsors | Title and artist in the file | Cover picture in the file | Retries by itself | Resumes after a restart | Your own file names | AI summary |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| Seal | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| Super Video Downloader |  |  |  |  | ✅ |  |  |
+| NewPipe |  |  |  | ✅ | ✅ |  |  |
+
+**Converting**
+
+| App | Converts files | Converts on the graphics card | One file per chapter | Chapters in the file | Evens out the volume |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis | ✅ |  | ✅ | ✅ |  |
+| Seal | ✅ |  | ✅ | ✅ |  |
+| Super Video Downloader | ✅ |  |  |  |  |
+| NewPipe |  |  |  |  |  |
+
+**Subtitles**
+
+| App | Subtitles as a file | Subtitles in the video | Choice of subtitle format | Subtitle tools |
+| --- | :---: | :---: | :---: | :---: |
+| YTDLnis | ✅ | ✅ | ✅ | ✅ |
+| Seal | ✅ | ✅ | ✅ |  |
+| Super Video Downloader |  | ✅ |  |  |
+| NewPipe | ✅ |  |  |  |
+
+**Sign-in and access**
+
+| App | Uses your browser sign-in | Loads a cookies.txt file | Sign-in inside the app | Built-in browser | Proxy | Your own yt-dlp options |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis |  |  | ✅ |  | ✅ | ✅ |
+| Seal |  |  | ✅ |  | ✅ | ✅ |
+| Super Video Downloader |  |  | ✅ | ✅ | ✅ |  |
+| NewPipe |  |  |  |  |  |  |
+
+**Automation**
+
+| App | Browser extension | Picks up copied links | Follows channels | Starts at a set time | Stays in the system tray | Shortcut from any app | Keeps yt-dlp up to date | Plugins | Works with AI agents |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| YTDLnis |  | ✅ | ✅ | ✅ |  |  | ✅ |  |  |
+| Seal |  |  |  |  |  |  | ✅ |  |  |
+| Super Video Downloader |  |  |  |  |  |  | ✅ |  |  |
+| NewPipe |  |  |  |  |  |  |  |  |  |
+
+</details>
+
+## Self-hosted apps
+
+Run one on your own server or computer and use it in a browser.
+
+| App | What it does | Downloads | Runs on | ⭐ | Features |
+| --- | --- | --- | --- | ---: | ---: |
+| [MeTube](https://github.com/alexta69/metube)<br><sub>Python, Angular · AGPL-3.0</sub> | A web page on your own server for downloading videos, playlists and whole channels. | Video from many sites | Self-hosted | 15.6k | 23 |
+| [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js, Express, React · ISC</sub> | Follows YouTube channels and files new videos for Plex, Jellyfin, Emby or Kodi. | Only YouTube | Self-hosted | 1.9k | 20 |
+| [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python, Streamlit · AGPL-3.0</sub> | Downloads and cuts videos on your server, and names them for your media library. | Video from many sites | Self-hosted | 1.6k | 15 |
+| [youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer)<br><sub>Node.js, Express, React · MIT</sub> | Turns your downloads into a video site of your own, with search and watch history. | Video from many sites | Self-hosted | 136 | 13 |
+| [cobalt](https://github.com/imputnet/cobalt)<br><sub>Node.js, Svelte · AGPL-3.0</sub> | A download server you run yourself: your programs send it a link and get the file back. | Video from many sites, photo galleries | Self-hosted | 48.4k | 8 |
+| [telegram-files](https://github.com/jarvis2f/telegram-files)<br><sub>Java, Next.js · MIT</sub> | Downloads from Telegram channels and groups by your rules, with several accounts. | Only Telegram | Self-hosted | 2.5k | 7 |
+| [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python, FastAPI, React · AGPL-3.0</sub> | A download server for several people, with a queue and access for other programs. | Video from many sites | Self-hosted | 56 | 5 |
+
+<details>
+<summary><b>Which app has which feature</b></summary>
+
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Where from**
+
+| App | YouTube | 1000+ sites | Torrents | Music services | Photo galleries | Online courses | A second download engine |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MeTube | ✅ | ✅ |  |  |  |  |  |
+| Youtarr | ✅ |  |  |  |  |  |  |
+| HomeTube | ✅ | ✅ |  |  |  |  |  |
+| youtube-dl-react-viewer | ✅ | ✅ |  |  |  |  |  |
+| cobalt | ✅ |  |  |  | ✅ |  |  |
+| telegram-files |  |  |  |  |  |  |  |
+| Hermes | ✅ | ✅ |  |  |  |  |  |
+
+**Downloading**
+
+| App | Audio only | Choice of quality | HDR video | Part of a video | Whole playlists | Many links at once | Search by words | Several downloads at once | Skips what you have | Speed limit | Records live streams |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MeTube | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |  |
+| Youtarr | ✅ | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| HomeTube |  | ✅ |  | ✅ | ✅ |  |  |  | ✅ |  |  |
+| youtube-dl-react-viewer | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |  |  |
+| cobalt | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| telegram-files |  |  |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+| Hermes | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |
+
+**Handy extras**
+
+| App | Removes or marks sponsors | Title and artist in the file | Cover picture in the file | Retries by itself | Resumes after a restart | Your own file names | AI summary |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MeTube | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| Youtarr | ✅ | ✅ |  | ✅ |  | ✅ |  |
+| HomeTube | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |
+| youtube-dl-react-viewer |  | ✅ |  |  |  |  |  |
+| cobalt |  | ✅ |  |  |  |  |  |
+| telegram-files |  |  |  |  |  | ✅ |  |
+| Hermes |  |  |  |  |  |  |  |
+
+**Converting**
+
+| App | Converts files | Converts on the graphics card | One file per chapter | Chapters in the file | Evens out the volume |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| MeTube | ✅ |  | ✅ | ✅ |  |
+| Youtarr |  |  |  | ✅ |  |
+| HomeTube |  |  |  | ✅ |  |
+| youtube-dl-react-viewer | ✅ |  |  | ✅ |  |
+| cobalt | ✅ |  |  |  |  |
+| telegram-files |  |  |  |  |  |
+| Hermes |  |  |  |  |  |
+
+**Subtitles**
+
+| App | Subtitles as a file | Subtitles in the video | Choice of subtitle format | Subtitle tools |
+| --- | :---: | :---: | :---: | :---: |
+| MeTube | ✅ |  | ✅ |  |
+| Youtarr | ✅ |  |  |  |
+| HomeTube |  | ✅ |  |  |
+| youtube-dl-react-viewer | ✅ |  |  |  |
+| cobalt |  | ✅ |  |  |
+| telegram-files |  |  |  |  |
+| Hermes |  |  |  |  |
+
+**Sign-in and access**
+
+| App | Uses your browser sign-in | Loads a cookies.txt file | Sign-in inside the app | Built-in browser | Proxy | Your own yt-dlp options |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| MeTube |  | ✅ |  |  |  | ✅ |
+| Youtarr |  | ✅ |  |  | ✅ | ✅ |
+| HomeTube |  | ✅ |  |  |  | ✅ |
+| youtube-dl-react-viewer |  |  |  |  |  | ✅ |
+| cobalt |  |  |  |  | ✅ |  |
+| telegram-files |  |  |  |  | ✅ |  |
+| Hermes |  |  |  |  |  |  |
+
+**Automation**
+
+| App | Browser extension | Picks up copied links | Follows channels | Starts at a set time | Stays in the system tray | Shortcut from any app | Keeps yt-dlp up to date | Plugins | Works with AI agents |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| MeTube |  |  | ✅ |  |  |  | ✅ |  |  |
+| Youtarr |  |  | ✅ | ✅ |  |  | ✅ |  |  |
+| HomeTube |  |  |  |  |  |  |  |  |  |
+| youtube-dl-react-viewer |  |  |  |  |  |  | ✅ |  |  |
+| cobalt |  |  |  |  |  |  |  |  |  |
+| telegram-files |  |  | ✅ | ✅ |  |  |  |  |  |
+| Hermes |  |  |  |  |  |  |  |  |  |
+
+</details>
+
+## Command-line tools
+
+No window: you type commands in a terminal.
+
+| App | What it does | Downloads | Runs on | ⭐ | Features |
+| --- | --- | --- | --- | ---: | ---: |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp)<br><sub>Python · Unlicense</sub> | The command-line tool inside many apps on this list, with an option for almost everything. | Video from many sites | Windows, macOS, Linux | 220k | 29 |
+| [gallery-dl](https://github.com/mikf/gallery-dl)<br><sub>Python · GPL-2.0</sub> | Downloads picture galleries and collections from image sites, from the command line. | Video from many sites, photo galleries | Windows, macOS, Linux | 21.1k | 18 |
+| [spotDL](https://github.com/spotDL/spotify-downloader)<br><sub>Python · MIT</sub> | Looks up the songs of a playlist on YouTube Music and saves what it finds, with covers and tags. | Only Spotify, YouTube | Windows, macOS, Linux | 27.4k | 17 |
+
+<details>
+<summary><b>Which app has which feature</b></summary>
+
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Where from**
+
+| App | YouTube | 1000+ sites | Torrents | Music services | Photo galleries | Online courses | A second download engine |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ | ✅ |  |  |  |  |  |
+| gallery-dl | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| spotDL | ✅ |  |  | ✅ |  |  |  |
+
+**Downloading**
+
+| App | Audio only | Choice of quality | HDR video | Part of a video | Whole playlists | Many links at once | Search by words | Several downloads at once | Skips what you have | Speed limit | Records live streams |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
+| gallery-dl |  | ✅ |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |
+| spotDL | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+
+**Handy extras**
+
+| App | Removes or marks sponsors | Title and artist in the file | Cover picture in the file | Retries by itself | Resumes after a restart | Your own file names | AI summary |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| gallery-dl |  |  |  | ✅ | ✅ | ✅ |  |
+| spotDL | ✅ | ✅ | ✅ |  |  | ✅ |  |
+
+**Converting**
+
+| App | Converts files | Converts on the graphics card | One file per chapter | Chapters in the file | Evens out the volume |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ |  | ✅ | ✅ |  |
+| gallery-dl | ✅ |  |  |  |  |
+| spotDL | ✅ |  |  |  |  |
+
+**Subtitles**
+
+| App | Subtitles as a file | Subtitles in the video | Choice of subtitle format | Subtitle tools |
+| --- | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ | ✅ | ✅ |  |
+| gallery-dl |  |  |  |  |
+| spotDL |  |  |  |  |
+
+**Sign-in and access**
+
+| App | Uses your browser sign-in | Loads a cookies.txt file | Sign-in inside the app | Built-in browser | Proxy | Your own yt-dlp options |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp | ✅ | ✅ |  |  | ✅ | ✅ |
+| gallery-dl | ✅ | ✅ |  |  | ✅ | ✅ |
+| spotDL |  | ✅ |  |  | ✅ | ✅ |
+
+**Automation**
+
+| App | Browser extension | Picks up copied links | Follows channels | Starts at a set time | Stays in the system tray | Shortcut from any app | Keeps yt-dlp up to date | Plugins | Works with AI agents |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| yt-dlp |  |  |  |  |  |  |  | ✅ |  |
+| gallery-dl |  |  |  |  |  |  |  | ✅ |  |
+| spotDL |  |  |  |  |  |  |  |  |  |
+
+</details>
+
+## Automation
+
+These apps follow a list you make, pass the work to your download client and keep your library sorted.
+
+| App | What it does | Runs on | ⭐ |
+| --- | --- | --- | ---: |
+| [Sonarr](https://github.com/Sonarr/Sonarr)<br><sub>C#, .NET, React · GPL-3.0</sub> | Keeps a library of TV series in order, in the quality you choose. | Windows, macOS, Linux, Self-hosted | 18.3k |
+| [Radarr](https://github.com/Radarr/Radarr)<br><sub>C#, .NET, React · GPL-3.0</sub> | Keeps a film library in order, in the quality you choose. | Windows, macOS, Linux, Self-hosted | 15.1k |
+| [Lidarr](https://github.com/Lidarr/Lidarr)<br><sub>C#, .NET, React · GPL-3.0</sub> | Follows artists and albums, and can write the tags into the music files. | Windows, macOS, Linux, Self-hosted | 5.9k |
+| [Bazarr](https://github.com/morpheus65535/bazarr)<br><sub>Python, Flask, React · GPL-3.0</sub> | Finds subtitles for everything in your Sonarr and Radarr libraries. | Windows, macOS, Linux, Self-hosted | 4.5k |
+| [autobrr](https://github.com/autobrr/autobrr)<br><sub>Go, React · GPL-2.0</sub> | Watches announce channels in real time and sends matching releases to your arr apps or torrent client. | Windows, macOS, Linux, Self-hosted | 3.3k |
+| [Explo](https://github.com/LumePart/Explo)<br><sub>Go, React · MIT</sub> | Builds playlists of music you may like from your listening history and adds them to your library.<br>⚠ There’s no password at first. | Self-hosted | 2.1k |
+| [Medusa](https://github.com/pymedusa/Medusa)<br><sub>Python, Vue · GPL-3.0</sub> | Follows TV series and anime, finds subtitles, and lets you pick a release by hand. | Windows, macOS, Linux, Self-hosted | 2k |
+| [FlexGet](https://github.com/Flexget/Flexget)<br><sub>Python · MIT</sub> | Automates downloads from feeds, web pages, lists and searches, all set up in a YAML file. | Windows, macOS, Linux, Self-hosted | 2k |
+| [Mylar3](https://github.com/mylar3/mylar3)<br><sub>Python, CherryPy · GPL-3.0</sub> | Follows comics, with weekly pull lists and story arcs. | Windows, macOS, Linux, Self-hosted | 1.5k |
+| [SickGear](https://github.com/SickGear/SickGear)<br><sub>Python, Tornado · GPL-3.0</sub> | Follows TV series and anime, and can delete the episodes you’ve watched. | Windows, macOS, Linux, Self-hosted | 811 |
+
+<details>
+<summary><b>Which app has which feature</b></summary>
+
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Collects**
+
+| App | TV series | Films | Music | Books | Comics | Audiobooks | Games | Subtitles |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Sonarr | ✅ |  |  |  |  |  |  |  |
+| Radarr |  | ✅ |  |  |  |  |  |  |
+| Lidarr |  |  | ✅ |  |  |  |  |  |
+| Bazarr |  |  |  |  |  |  |  | ✅ |
+| autobrr | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| Explo |  |  | ✅ |  |  |  |  |  |
+| Medusa | ✅ |  |  |  |  |  |  | ✅ |
+| FlexGet | ✅ | ✅ |  |  |  |  |  | ✅ |
+| Mylar3 |  |  |  |  | ✅ |  |  |  |
+| SickGear | ✅ |  |  |  |  |  |  | ✅ |
+
+**Gets files from**
+
+| App | Torrents | Usenet | Direct links | Soulseek | Feeds |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Sonarr | ✅ | ✅ |  |  | ✅ |
+| Radarr | ✅ | ✅ |  |  | ✅ |
+| Lidarr | ✅ | ✅ |  |  | ✅ |
+| Bazarr |  |  | ✅ |  |  |
+| autobrr | ✅ | ✅ |  |  | ✅ |
+| Explo |  |  | ✅ | ✅ |  |
+| Medusa | ✅ | ✅ |  |  | ✅ |
+| FlexGet | ✅ | ✅ | ✅ |  | ✅ |
+| Mylar3 | ✅ | ✅ | ✅ |  | ✅ |
+| SickGear | ✅ | ✅ |  |  | ✅ |
+
+**Choosing the right file**
+
+| App | Quality order | Upgrades | Tries another release |
+| --- | :---: | :---: | :---: |
+| Sonarr | ✅ | ✅ | ✅ |
+| Radarr | ✅ | ✅ | ✅ |
+| Lidarr | ✅ | ✅ | ✅ |
+| Bazarr |  | ✅ |  |
+| autobrr |  |  |  |
+| Explo | ✅ |  |  |
+| Medusa | ✅ | ✅ | ✅ |
+| FlexGet | ✅ |  | ✅ |
+| Mylar3 |  |  | ✅ |
+| SickGear | ✅ | ✅ | ✅ |
+
+**Your library**
+
+| App | Renames and sorts | Writes metadata | Imports what you have | Calendar |
+| --- | :---: | :---: | :---: | :---: |
+| Sonarr | ✅ | ✅ | ✅ | ✅ |
+| Radarr | ✅ | ✅ | ✅ | ✅ |
+| Lidarr | ✅ | ✅ | ✅ | ✅ |
+| Bazarr |  |  |  |  |
+| autobrr |  |  |  |  |
+| Explo | ✅ | ✅ |  |  |
+| Medusa | ✅ | ✅ | ✅ | ✅ |
+| FlexGet | ✅ |  |  |  |
+| Mylar3 | ✅ | ✅ | ✅ | ✅ |
+| SickGear | ✅ | ✅ | ✅ | ✅ |
+
+**Works with**
+
+| App | qBittorrent | SABnzbd | Plex | Jellyfin or Emby |
+| --- | :---: | :---: | :---: | :---: |
+| Sonarr | ✅ | ✅ | ✅ | ✅ |
+| Radarr | ✅ | ✅ | ✅ | ✅ |
+| Lidarr | ✅ | ✅ | ✅ | ✅ |
+| Bazarr |  |  | ✅ | ✅ |
+| autobrr | ✅ | ✅ |  |  |
+| Explo |  |  | ✅ | ✅ |
+| Medusa | ✅ | ✅ | ✅ | ✅ |
+| FlexGet | ✅ | ✅ | ✅ | ✅ |
+| Mylar3 | ✅ | ✅ |  |  |
+| SickGear | ✅ | ✅ | ✅ | ✅ |
+
+**Running it**
+
+| App | Docker | Several users | API | Notifications |
+| --- | :---: | :---: | :---: | :---: |
+| Sonarr | ✅ |  | ✅ | ✅ |
+| Radarr | ✅ |  | ✅ | ✅ |
+| Lidarr | ✅ |  | ✅ | ✅ |
+| Bazarr | ✅ |  | ✅ | ✅ |
+| autobrr | ✅ |  | ✅ | ✅ |
+| Explo | ✅ |  |  | ✅ |
+| Medusa | ✅ |  | ✅ | ✅ |
+| FlexGet | ✅ |  | ✅ | ✅ |
+| Mylar3 | ✅ |  | ✅ | ✅ |
+| SickGear | ✅ |  | ✅ | ✅ |
+
+</details>
+
+## What each feature means
+
+<details>
+<summary><b>All apps except Automation</b></summary>
+
+| Feature | Counts | Doesn't count |
+|---|---|---|
+| YouTube | Downloads from YouTube, stated explicitly |  |
+| 1000+ sites | Claims 1000+ or "hundreds of" supported sites, or accepts any URL yt-dlp supports | A fixed list of a few platforms |
+| Torrents | Downloads torrents or magnet links |  |
+| Music services | Downloads from a dedicated music service: Spotify, Tidal, Qobuz, Deezer, Apple Music, including matching a service's track to its YouTube audio as spotDL does | YouTube Music alone; playing or library integration without downloading |
+| Photo galleries | Downloads image galleries and boards (gallery-dl style), or all the images of a multi-image post | Collecting every image or file link on a web page |
+| Online courses | Downloads from course platforms: Udemy, Hotmart, Teachable | Paid content types of one video site (Bilibili courses) |
+| A second download engine | Runs a second download engine besides yt-dlp: gallery-dl, spotDL, or aria2 as the app's own downloader for files or torrents | aria2 used only as yt-dlp's external downloader (`--downloader aria2c`) |
+| Audio only | Extracts audio only (MP3, M4A, Opus…) |  |
+| Choice of quality | Choose quality or format before downloading |  |
+| HDR video | Downloads HDR formats: stated explicitly, or the format picker labels them |  |
+| Part of a video | Downloads or cuts a segment by start and end time |  |
+| Whole playlists | Downloads whole playlists |  |
+| Many links at once | Paste or import several URLs at once, including an app that takes only direct file links this way |  |
+| Search by words | Type a search phrase instead of a link: the app searches a site (YouTube, SoundCloud, a music service) and downloads from the results | Filtering the app's own queue, history or library; a site's own search page opened in an in-app browser (that's Built-in browser); a search only AI agents reach over MCP; a lookup the app runs by itself to match a track |
+| Several downloads at once | A configurable number of parallel downloads | Parallel fragments of one download (yt-dlp `-N`) |
+| Skips what you have | Remembers what was downloaded and skips it: a download archive, a library/history check, or a scan of the download folder |  |
+| Speed limit | Caps download bandwidth |  |
+| Records live streams | Records a stream while it is live: a recorder of its own, yt-dlp's `--live-from-start` as a setting or always on, or a download flow built for live streams (elapsed time in place of a percentage, stop and keep the file) | A live link handed to yt-dlp with nothing in the app for it; a LIVE badge alone; downloading the recording after the stream ends; saving live chat; playing a live stream |
+| Removes or marks sponsors | Removes or marks SponsorBlock segments |  |
+| Title and artist in the file | Writes title, artist and other tags into the file | Only in a separate export of a finished download (Add to Apple Music) |
+| Cover picture in the file | Writes the thumbnail into the file as cover art | Only in a separate export of a finished download (Add to Apple Music) |
+| Retries by itself | The app retries failed downloads automatically | Only setting yt-dlp's own `--retries` count |
+| Resumes after a restart | Resumes unfinished downloads after the app restarts, on its own or when the user clicks Resume, continuing from the partial file | Restoring the queue list only, with downloads starting again from zero when the user starts them |
+| Your own file names | Custom naming with variables, or picking metadata fields to add to the filename | One fixed naming style with nothing to pick |
+| AI summary | The app summarizes a video's content with an AI model, in its own UI | A site's own summary passed to AI clients only over MCP |
+| Converts files | Re-encodes or compresses media after download, including when a container the user picked can't hold the downloaded streams, or when the app's own AI agent starts it | Stream copy or remux only; re-encoding only as a side effect (watermark removal) |
+| Converts on the graphics card | Re-encodes on a hardware encoder (NVIDIA NVENC, Intel Quick Sync, AMD AMF, Apple VideoToolbox, VAAPI), picked in a setting or automatically | Hardware decoding only; a hardware encoder used only as a side effect (watermark removal) |
+| One file per chapter | Saves one file per chapter of a video | Embedding or marking chapters in one file |
+| Chapters in the file | Writes the video's chapters into the file: an option, `--embed-chapters`, the app's own FFmpeg chapter mux, or yt-dlp's `--embed-metadata`, which embeds chapters too unless `--no-embed-chapters` is passed | Chapters shown only in the app; SponsorBlock marks alone (that's Removes or marks sponsors) |
+| Evens out the volume | Evens out loudness: EBU R128 (`loudnorm`), `dynaudnorm`, or written ReplayGain tags | A player that only reads ReplayGain tags during playback; a plain volume setting |
+| Subtitles as a file | Saves subtitles as a separate file |  |
+| Subtitles in the video | Embeds subtitles into the video file (MKV, MP4) |  |
+| Choice of subtitle format | Choose the subtitle format (SRT, VTT, ASS), including a setting that converts subtitles to SRT | A conversion the app always applies, with no setting |
+| Subtitle tools | Works on subtitles beyond saving them: merge, burn in, translate, or generate (Whisper) |  |
+| Uses your browser sign-in | Reads cookies from an installed browser, directly or through the app's own browser extension |  |
+| Loads a cookies.txt file | Loads a cookies.txt file |  |
+| Sign-in inside the app | Sign in to the site inside the app's own browser window, no cookie export |  |
+| Built-in browser | Browse the site signed in inside the app and download from the pages you open (like 4K Video Downloader) | A login window that closes once you're signed in; a search box with a results list |
+| Proxy | Routes downloads through a proxy |  |
+| Your own yt-dlp options | Extra yt-dlp arguments from the user: free-form, a yt-dlp config file the user points the app to or lets it read, or an allowlist of options whose values the user fills in | A single fixed toggle; arguments only for another tool (aria2) |
+| Browser extension | A browser extension that sends links to the app |  |
+| Picks up copied links | Watches the clipboard for URLs, including an app that reacts only to direct links to media files |  |
+| Follows channels | Downloads new uploads from followed channels or feeds automatically |  |
+| Starts at a set time | Starts downloads at a set time |  |
+| Stays in the system tray | Minimizes to the tray and keeps running in the background | A tray notification only |
+| Shortcut from any app | A system-wide shortcut that works while the app is in the background |  |
+| Keeps yt-dlp up to date | Checks for a new yt-dlp by itself and updates it, on its own or on one click | Updating only when the user goes looking |
+| Plugins | Installs third-party plugins into the app, including yt-dlp plugins it imports and loads |  |
+| Works with AI agents | Exposes the app's features to AI agents over the Model Context Protocol | Code behind an unreleased flag |
 
 </details>
 
 <details>
-<summary><b>What each feature column counts</b></summary>
+<summary><b>Automation</b></summary>
 
-| Group | Column | Counts | Doesn't count |
-|---|---|---|---|
-| Sources | YouTube | Downloads from YouTube, stated explicitly | |
-| Sources | 1000+ sites | Claims 1000+ or "hundreds of" supported sites, or accepts any URL yt-dlp supports | A fixed list of a few platforms |
-| Sources | Torrents | Downloads torrents or magnet links | |
-| Sources | Music services | Downloads from a dedicated music service: Spotify, Tidal, Qobuz, Deezer, Apple Music, including matching a service's track to its YouTube audio as spotDL does | YouTube Music alone; playing or library integration without downloading |
-| Sources | Galleries | Downloads image galleries and boards (gallery-dl style), or all the images of a multi-image post | Collecting every image or file link on a web page |
-| Sources | Courses | Downloads from course platforms: Udemy, Hotmart, Teachable | Paid content types of one video site (Bilibili courses) |
-| Sources | Multi-engine | Runs a second download engine besides yt-dlp: gallery-dl, spotDL, or aria2 as the app's own downloader for files or torrents | aria2 used only as yt-dlp's external downloader (`--downloader aria2c`) |
-| Downloads | Audio-only | Extracts audio only (MP3, M4A, Opus…) | |
-| Downloads | Format picker | Choose quality or format before downloading | |
-| Downloads | HDR | Downloads HDR formats: stated explicitly, or the format picker labels them | |
-| Downloads | Trim | Downloads or cuts a segment by start and end time | |
-| Downloads | Playlists | Downloads whole playlists | |
-| Downloads | URL list | Paste or import several URLs at once, including an app that takes only direct file links this way | |
-| Downloads | Text search | Type a search phrase instead of a link: the app searches a site (YouTube, SoundCloud, a music service) and downloads from the results | Filtering the app's own queue, history or library; a site's own search page opened in an in-app browser (that's In-app browser); a search only AI agents reach over MCP; a lookup the app runs by itself to match a track |
-| Downloads | Concurrent downloads | A configurable number of parallel downloads | Parallel fragments of one download (yt-dlp `-N`) |
-| Downloads | Skip downloaded | Remembers what was downloaded and skips it: a download archive, a library/history check, or a scan of the download folder | |
-| Downloads | Speed limit | Caps download bandwidth | |
-| Downloads | Live recording | Records a stream while it is live: a recorder of its own, yt-dlp's `--live-from-start` as a setting or always on, or a download flow built for live streams (elapsed time in place of a percentage, stop and keep the file) | A live link handed to yt-dlp with nothing in the app for it; a LIVE badge alone; downloading the recording after the stream ends; saving live chat; playing a live stream |
-| Quality of life | SponsorBlock | Removes or marks SponsorBlock segments | |
-| Quality of life | Metadata embed | Writes title, artist and other tags into the file | Only in a separate export of a finished download (Add to Apple Music) |
-| Quality of life | Thumbnail embed | Writes the thumbnail into the file as cover art | Only in a separate export of a finished download (Add to Apple Music) |
-| Quality of life | Auto-retry | The app retries failed downloads automatically | Only setting yt-dlp's own `--retries` count |
-| Quality of life | Resume on restart | Resumes unfinished downloads after the app restarts, on its own or when the user clicks Resume, continuing from the partial file | Restoring the queue list only, with downloads starting again from zero when the user starts them |
-| Quality of life | Filename templates | Custom naming with variables, or picking metadata fields to add to the filename | One fixed naming style with nothing to pick |
-| Quality of life | AI summary | The app summarizes a video's content with an AI model, in its own UI | A site's own summary passed to AI clients only over MCP |
-| Processing | Convert / transcode | Re-encodes or compresses media after download, including when a container the user picked can't hold the downloaded streams, or when the app's own AI agent starts it | Stream copy or remux only; re-encoding only as a side effect (watermark removal) |
-| Processing | Hardware encoding | Re-encodes on a hardware encoder (NVIDIA NVENC, Intel Quick Sync, AMD AMF, Apple VideoToolbox, VAAPI), picked in a setting or automatically | Hardware decoding only; a hardware encoder used only as a side effect (watermark removal) |
-| Processing | Split by chapters | Saves one file per chapter of a video | Embedding or marking chapters in one file |
-| Processing | Embed chapters | Writes the video's chapters into the file: an option, `--embed-chapters`, the app's own FFmpeg chapter mux, or yt-dlp's `--embed-metadata`, which embeds chapters too unless `--no-embed-chapters` is passed | Chapters shown only in the app; SponsorBlock marks alone (that's SponsorBlock) |
-| Processing | Loudness | Evens out loudness: EBU R128 (`loudnorm`), `dynaudnorm`, or written ReplayGain tags | A player that only reads ReplayGain tags during playback; a plain volume setting |
-| Subtitles | Save separate | Saves subtitles as a separate file | |
-| Subtitles | Embed in container | Embeds subtitles into the video file (MKV, MP4) | |
-| Subtitles | Format choice | Choose the subtitle format (SRT, VTT, ASS), including a setting that converts subtitles to SRT | A conversion the app always applies, with no setting |
-| Subtitles | Post-edit | Works on subtitles beyond saving them: merge, burn in, translate, or generate (Whisper) | |
-| Authentication | Cookies from browser | Reads cookies from an installed browser, directly or through the app's own browser extension | |
-| Authentication | cookies.txt | Loads a cookies.txt file | |
-| Authentication | In-app sign-in | Sign in to the site inside the app's own browser window, no cookie export | |
-| Authentication | In-app browser | Browse the site signed in inside the app and download from the pages you open (like 4K Video Downloader) | A login window that closes once you're signed in; a search box with a results list |
-| Authentication | Proxy | Routes downloads through a proxy | |
-| Authentication | Custom args | Extra yt-dlp arguments from the user: free-form, a yt-dlp config file the user points the app to or lets it read, or an allowlist of options whose values the user fills in | A single fixed toggle; arguments only for another tool (aria2) |
-| Automation | Browser extension | A browser extension that sends links to the app | |
-| Automation | Clipboard watch | Watches the clipboard for URLs, including an app that reacts only to direct links to media files | |
-| Automation | Channel / RSS auto | Downloads new uploads from followed channels or feeds automatically | |
-| Automation | Scheduler | Starts downloads at a set time | |
-| Automation | System tray | Minimizes to the tray and keeps running in the background | A tray notification only |
-| Automation | Global hotkey | A system-wide shortcut that works while the app is in the background | |
-| Automation | Auto-update yt-dlp | Checks for a new yt-dlp by itself and updates it, on its own or on one click | Updating only when the user goes looking |
-| Automation | Plugin system | Installs third-party plugins into the app, including yt-dlp plugins it imports and loads | |
-| Automation | MCP server | Exposes the app's features to AI agents over the Model Context Protocol | Code behind an unreleased flag |
+| Feature | Counts | Doesn't count |
+|---|---|---|
+| TV series | Follows TV series |  |
+| Films | Follows films |  |
+| Music | Follows artists, albums or tracks |  |
+| Books | Follows books or ebooks |  |
+| Comics | Follows comics or manga |  |
+| Audiobooks | Follows audiobooks |  |
+| Games | Follows games |  |
+| Subtitles | Finds and downloads subtitles | Importing subtitle files that came with a release |
+| Torrents | Gets torrents: hands them to a torrent client, or downloads them itself |  |
+| Usenet | Hands Usenet releases to a client such as SABnzbd |  |
+| Direct links | Downloads files over HTTP itself, or through a direct-download client |  |
+| Soulseek | Downloads from Soulseek, itself or through slskd |  |
+| Feeds | Reads RSS or announce feeds and picks matching releases by itself | A feed the app only publishes |
+| Quality order | You set which qualities or formats you want, in order | One on/off quality switch |
+| Upgrades | Replaces a file it already has when a better version appears |  |
+| Tries another release | When a download fails, it marks it and tries another release by itself | Retrying the same file |
+| Renames and sorts | Renames and sorts finished files by a pattern you can edit |  |
+| Writes metadata | Writes tags, NFO files or artwork | Showing metadata only in the app |
+| Imports what you have | Adds a collection you already have on disk |  |
+| Calendar | Shows upcoming releases by date |  |
+| qBittorrent | Works with qBittorrent |  |
+| SABnzbd | Works with SABnzbd |  |
+| Plex | Tells Plex to update its library, or reads from Plex |  |
+| Jellyfin or Emby | The same for Jellyfin or Emby |  |
+| Docker | The project publishes or documents a Docker image |  |
+| Several users | Several accounts, each with its own login | One shared login |
+| API | A documented or key-protected HTTP API for other programs |  |
+| Notifications | Sends notifications to Discord, Telegram, email and similar | Messages inside the app |
 
 </details>
+
+<!-- apps:end -->
+
+## How apps are checked
+
+- **The code decides.** When a readme promises something the code doesn't have, the code wins. Planned features don't count.
+- **We read the apps, we don't install them.** So we say nothing about speed or stability.
+- **Not found isn't "no".** It means we didn't see it. If it's there, [tell us](https://github.com/antonio-orionus/awesome-downloaders/issues/new).
+- **Stars** come from GitHub every day. They say nothing about quality.
+- **⚠️** marks something serious, such as an app that can delete files it didn't make.
+
+The older checks are logged in [audits.md](audits.md).
+
+**AI does the checking.** Claude Sonnet reads most of the source code by our rules. Claude Opus 5.6 checks the serious findings again and writes the reviews. The person who runs the list sets the rules and decides what gets on it. AI makes mistakes, so if you find one, please [open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new).
+
+**Who runs this list.** Its maintainer also makes Arroxy, one of the desktop apps. Arroxy is checked by the same rules as the rest.
+
+## Suggest an app
+
+Read [what gets on the list](contributing.md), then [open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) with a link to the app. We check it and add it.
+
+## License
+
+This list is [CC0](LICENSE).

@@ -1,65 +1,45 @@
-# Contribution Guidelines
+# Contributing
 
-Thanks for taking the time to contribute!
+Thanks for helping! You can suggest an app, correct one, or tell us that something is wrong. For a mistake, [an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) with a link to the code is enough.
 
-Please ensure your suggestion meets the inclusion criteria below before opening a pull request.
+## What gets on the list
 
-## Inclusion criteria
+An app has to meet **all** of these:
 
-A project is eligible if **all** of the following are true:
-
-- **User-facing app.** It has a graphical UI (desktop, mobile, browser extension, or web UI). Libraries, raw CLIs, and bare yt-dlp wrappers without a UI do not belong here.
-- **Open source.** The source is publicly available under an OSI-approved license (or comparable). Closed-source apps are out of scope.
-- **Free to use.** Downloading needs no payment, trial or subscription. Optional paid extras and donations are fine.
-- **Does the downloading itself.** The code that finds, fetches and assembles the media is in the public source and runs on the user's device, or on a server the user hosts. Projects that hand the download to a vendor website or a third-party conversion service are out of scope, even when the client is open source.
-- **No hidden data flows.** It doesn't send browsing history, cookies or account tokens anywhere the user didn't ask for, and it doesn't ask users to weaken browser security (for example by installing a CORS-unblocking extension).
+- **It downloads something.** Video, music, photos, files, or a library it keeps up to date. Media players and converters that don't download are out. So are plain torrent clients and download managers that take only files, because none of our lists fits them yet.
+- **People can use it as it is.** It has a window, a web page, a phone app or a command line. Libraries for programmers don't count.
+- **Open source.** All of its source is public under an [OSI-approved license](https://opensource.org/licenses), and nothing in the repo forbids commercial use. When only a part is open, we judge the part you run yourself.
+- **Free to use.** Downloading needs no payment, trial or subscription. Paid extras and donations are fine.
+- **Does the job itself.** It downloads on your own device or server, or runs your own download client. Apps that send your link to somebody else's service don't count.
+- **Honest with your data.** It doesn't send your history, cookies or logins anywhere you didn't ask, and it doesn't ask you to weaken your browser's security.
 - **No DRM breaking.** We don't accept apps that unlock copy-protected content, even with keys or a device file you supply yourself.
 - **No piracy apps.** We don't accept apps that come with a pirate source or show a catalog of pirated content to play or download.
-- **Actively maintained.** A commit, release, or issue response within the last 12 months. Archived or clearly abandoned projects will be removed.
-- **At least 10 stars.** The repo has 10 or more stars (or the equivalent on GitLab, Codeberg and similar hosts) when the pull request is opened. A newer project is welcome back once it gets there.
-- **Working release.** There is a downloadable build, package, or hosted instance that a user can actually run — not just source code with no setup path.
-- **Genuine functionality.** The app must successfully download video or audio at the time of submission. AI-generated repos with no working binary, broken builds, or vapor projects will be rejected.
-- **Not a duplicate.** It does something meaningfully different from existing entries (different platform, different focus, different UX). Yet another minimal yt-dlp GUI without a clear distinction will likely be rejected.
-- **In scope.** Downloads video or audio from YouTube and/or other sites. Pure media players, format converters, and torrent clients are out of scope.
-- **English-readable README.** The repo's README must be understandable in English (multilingual is fine).
+- **Alive.** There was a commit, a release or a reply from a maintainer in the last 12 months. Updates made only by bots don't count.
+- **At least 10 stars** on GitHub when you suggest it. A newer app is welcome back once it gets there.
+- **It works.** There's a build, a package, a Docker image or clear steps to install it, and it really downloads.
+- **Not a copy.** It does something the apps here don't: another system, another purpose, another way of working.
+- **A readme in English.** Other languages next to it are fine.
 
-## Adding an entry
+## Suggest an app
 
-1. Pick the right section: Cross-platform desktop GUIs, Windows-only desktop apps, Linux-only desktop apps, Android apps, iOS and macOS apps, Browser extensions and userscripts, or Self-hosted.
-2. Add a row at the end of the section's table, in this exact format:
+[Open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) called `Add owner/name` with:
 
-   ```
-   | [name](https://github.com/owner/name)<br><sub>stack · license</sub> |  |  | trait · trait · trait |
-   ```
+- a link to the app's repo
+- the systems it runs on
+- a sentence or two on what it does that the apps here don't
 
-   Leave ⭐ and Pushed empty: a daily job fills them in and sorts the table by stars.
-3. Cross-platform desktop GUIs are ranked by features, so that table has two more columns. Leave `#` and Score empty too; the maintainer audits the app, then fills them in and adds it to the capabilities matrix:
+We check it against the rules, read its code and add it to the list. That can take a while, because we do read the code.
 
-   ```
-   |  | [name](https://github.com/owner/name)<br><sub>stack · license</sub> |  |  |  | trait · trait · trait |
-   ```
+Please don't edit the tables in the readme: a script writes them, so your change would be lost. A pull request for the other texts is welcome.
 
-4. Open a pull request. The title should be `Add owner/name`. The description should briefly explain why the project meets the criteria above.
+## Correct or remove an app
 
-## "Stands out for" style
+Open an issue here, too. For a feature, link to the line of code that proves it. To have an app removed, say why: closed, abandoned, broken or against a rule above.
 
-- At most three short traits, separated by ` · `. No full sentences.
-- Say what sets the app apart: sites, workflow, integrations. Skip what every app here does.
-- No marketing language ("blazing fast", "next-generation", "premium", "🚀") and no emojis.
-- Don't restate the section name or the stack.
+## Your own app
 
-## Updating an entry
-
-If a project is renamed, relocates, changes scope, or its row becomes inaccurate, open a PR to update it.
-
-## Removing an entry
-
-Open a PR with the reason in the body — archived, deleted, broken, out of scope, duplicate, etc. Maintainers may also remove entries that fall out of compliance during routine review.
-
-## Self-promotion
-
-You may submit your own project, but you must explicitly disclose the relationship in the PR description. Self-submissions are held to the same criteria as everything else.
+You're welcome to add it. Say in the issue that it's yours. The rules are the same for everyone, including the maintainer's own app.
 
 ## Code of conduct
 
-By participating, you agree to abide by the project [Code of Conduct](code-of-conduct.md).
+By taking part, you agree to the [Code of Conduct](code-of-conduct.md).
