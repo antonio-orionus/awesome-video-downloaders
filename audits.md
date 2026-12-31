@@ -54,6 +54,7 @@ In board order.
 
 | Date | Project | Depth | Changes |
 |---|---|---|---|
+| 2026-12-31 | Pinchflat, YoutubeDownloader (legend2ks), EazyLoader, MyTube, yoink, ytdlp2STRM, YTPro, Haze Media Downloader, facebook-video-downloader, Downtify | Source, listing rules only | Removed from the Windows, Android and Self-hosted tables. Pinchflat, YoutubeDownloader (legend2ks) and EazyLoader had no activity from their maintainers in the last 12 months. The others don't meet the listing rules. An app is welcome back once the reason is gone. The board didn't change. |
 | 2026-12-31 | YT-Forge, avrix-downloader | License | Removed from the board: YT-Forge moved from MIT to PolyForm Noncommercial and avrix-downloader from MIT to PolyForm Strict. Neither license is open source, so both fail the **Open source** criterion. The board has 35 rows. |
 | 2026-12-31 | All rows | Column removed | The **Cookie-free anti-bot** column is gone. Arroxy, GDownloader, yt-dlp-gui (imsyy), neodlp, yt-grabber and YT-Forge had it, so each scores one less. No other cells changed. |
 | 2026-12-31 | Ghost Downloader, mediaharbor | Listing rules | Removed from the board: neither meets the listing rules. Maglev and YTPTube left the other tables for the same reason. The board has 37 rows. |
