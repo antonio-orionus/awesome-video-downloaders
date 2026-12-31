@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-85 apps: [Desktop apps](#desktop-apps) (53) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
+86 apps: [Desktop apps](#desktop-apps) (54) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -53,6 +53,7 @@ Apps with a window, for Windows, macOS and Linux.
 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/yt-grabber/)</sub> | Saves music from YouTube Music with tags, and makes GIFs. | Video from many sites | Windows | 16 | 17 |
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#, WPF · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/youtube-dl-wpf/)</sub> | A small window for the yt-dlp you already have, with presets and your own options. | Video from many sites | Windows | 1.4k | 16 |
 | [ArrowDL](https://github.com/setvisible/ArrowDL)<br><sub>C++, Qt · LGPL-3.0 · [review](https://opensourcedownloaders.com/apps/arrowdl/)</sub> | Picks up all the links on a web page and downloads the ones you choose.<br>⚠ It doesn’t check who it’s connected to. | Video from many sites, files, torrents | Windows, Linux | 857 | 16 |
+| [VODForge](https://github.com/SnowfallHD/vodforge)<br><sub>Python, Qt · MIT · [review](https://opensourcedownloaders.com/apps/vodforge/)</sub> | Saves YouTube videos and playlists, and keeps them in a library you can search and play. | Only YouTube | Windows, macOS | 16 | 16 |
 | [YoutubeDownloader (Tyrrrz)](https://github.com/Tyrrrz/YoutubeDownloader)<br><sub>C#, Avalonia · MIT · [review](https://opensourcedownloaders.com/apps/youtubedownloader-tyrrrz/)</sub> | A YouTube downloader that works without yt-dlp, with search, batch downloads and music tags. | Only YouTube | Windows, macOS, Linux | 17k | 15 |
 | [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python, GTK · MPL-2.0 · [review](https://opensourcedownloaders.com/apps/varia/)</sub> | A download manager for files, torrents and video that can work on a schedule. | Video from many sites, files, torrents | Windows, macOS, Linux | 1.9k | 15 |
 | [Ketch](https://github.com/linroid/Ketch)<br><sub>Kotlin, Compose Multiplatform · Apache-2.0 · [review](https://opensourcedownloaders.com/apps/ketch/)</sub> | Starts a download on one device from another: computer, phone or home server. | Any file by its link, torrents | Windows, macOS, Linux, Android, Self-hosted | 622 | 15 |
@@ -116,6 +117,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber | ✅ | ✅ |  |  |  |  |  |
 | youtube-dl-wpf | ✅ | ✅ |  |  |  |  |  |
 | ArrowDL | ✅ | ✅ | ✅ |  |  |  |  |
+| VODForge | ✅ |  |  |  |  |  |  |
 | YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |  |  |
 | varia | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | Ketch |  |  | ✅ |  |  |  |  |
@@ -174,6 +176,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | youtube-dl-wpf | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |  |  |
 | ArrowDL | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |
+| VODForge | ✅ | ✅ |  |  | ✅ | ✅ |  |  | ✅ |  |  |
 | YoutubeDownloader (Tyrrrz) | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | varia | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  | ✅ |  |
 | Ketch |  | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
@@ -232,6 +235,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber |  | ✅ | ✅ |  |  | ✅ |  |
 | youtube-dl-wpf |  | ✅ | ✅ |  |  | ✅ |  |
 | ArrowDL |  |  |  |  |  | ✅ |  |
+| VODForge |  | ✅ | ✅ | ✅ | ✅ |  |  |
 | YoutubeDownloader (Tyrrrz) |  | ✅ | ✅ |  |  | ✅ |  |
 | varia |  |  |  |  | ✅ |  |  |
 | Ketch |  |  |  | ✅ | ✅ |  |  |
@@ -290,6 +294,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber | ✅ |  | ✅ |  |  |
 | youtube-dl-wpf |  |  |  | ✅ |  |
 | ArrowDL |  |  |  |  |  |
+| VODForge | ✅ | ✅ |  | ✅ |  |
 | YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |
 | varia |  |  |  |  |  |
 | Ketch |  |  |  |  |  |
@@ -348,6 +353,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber |  |  |  |  |
 | youtube-dl-wpf |  | ✅ |  |  |
 | ArrowDL | ✅ |  | ✅ |  |
+| VODForge |  | ✅ |  |  |
 | YoutubeDownloader (Tyrrrz) |  | ✅ |  |  |
 | varia |  |  |  |  |
 | Ketch |  |  |  |  |
@@ -406,6 +412,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber |  | ✅ |  |  |  | ✅ |
 | youtube-dl-wpf | ✅ | ✅ |  |  | ✅ | ✅ |
 | ArrowDL |  |  |  |  | ✅ |  |
+| VODForge | ✅ | ✅ |  |  |  |  |
 | YoutubeDownloader (Tyrrrz) |  |  | ✅ |  |  |  |
 | varia | ✅ | ✅ |  |  |  |  |
 | Ketch | ✅ |  |  |  | ✅ |  |
@@ -464,6 +471,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-grabber |  |  |  |  |  |  |  |  |  |
 | youtube-dl-wpf |  |  |  |  |  |  | ✅ |  |  |
 | ArrowDL | ✅ |  |  |  | ✅ |  | ✅ |  |  |
+| VODForge |  |  |  |  |  |  |  |  |  |
 | YoutubeDownloader (Tyrrrz) |  |  |  |  |  |  |  |  |  |
 | varia | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | Ketch | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
