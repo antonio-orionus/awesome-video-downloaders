@@ -103,11 +103,9 @@ Features are checked against each app's source code.
 |---|---:|---|---|
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#/WPF · GPL-3.0</sub> | 1.4k | 2026‑12 | playlist item picker · output templates · custom yt-dlp arguments |
 | [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#/WPF · BSD-3-Clause · Chocolatey</sub> | 1.3k | 2026‑03 | clipboard import · parallel downloads · format conversion |
-| [YoutubeDownloader](https://github.com/legend2ks/YoutubeDownloader)<br><sub>C#/Avalonia · LGPL-2.1</sub> | 398 | 2025‑11 | channel video listing · chapter markers · aria2 |
 | [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron · MIT</sub> | 20 | 2026‑08 | cover art and ID3 tags · YouTube playlists |
 | [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++/Qt · MIT</sub> | 19 | 2026‑03 | channel monitoring · live stream recording · aria2 |
 | [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT</sub> | 17 | 2026‑04 | hotkeys grab the video open in your browser · partial playlists |
-| [Haze Media Downloader](https://github.com/aryandas079/Haze_Media_Downloader)<br><sub>C#/WinUI 3 · MIT · MS Store</sub> | 11 | 2026‑12 | lossless audio · playlists · yt-dlp self-update |
 
 ## Android apps
 
@@ -115,7 +113,6 @@ Features are checked against each app's source code.
 |---|---:|---|---|
 | [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32.1k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
 | [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.9k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
-| [YTPro](https://github.com/prateek-chaubey/YTPro)<br><sub>Java/JavaScript · MIT</sub> | 2.8k | 2026‑12 | YouTube client with background play · ad blocking · Gemini summaries |
 | [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
 
 ## Self-hosted
@@ -124,18 +121,11 @@ Features are checked against each app's source code.
 |---|---:|---|---|
 | [cobalt](https://github.com/imputnet/cobalt)<br><sub>Svelte/Node.js · AGPL-3.0</sub> | 48.4k | 2026‑04 | paste a link, get the file · no ads or trackers · API |
 | [MeTube](https://github.com/alexta69/metube)<br><sub>Python · AGPL-3.0</sub> | 15.6k | 2026‑12 | channel and playlist subscriptions · yt-dlp presets |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat)<br><sub>Elixir · AGPL-3.0</sub> | 5.5k | 2025‑12 | channel auto-download · Plex, Jellyfin and Kodi · podcast RSS feeds |
 | [telegram-files](https://github.com/jarvis2f/telegram-files)<br><sub>Java/Next.js · MIT</sub> | 2.5k | 2026‑12 | Telegram channels and groups · multiple accounts · rule-based auto-download |
 | [Youtarr](https://github.com/DialmasterOrg/Youtarr)<br><sub>Node.js/React · ISC</sub> | 1.9k | 2026‑12 | channel auto-download · Plex, Jellyfin, Emby and Kodi · Sonarr and Radarr |
 | [HomeTube](https://github.com/EgalitarianMonkey/hometube)<br><sub>Python/Streamlit · AGPL-3.0</sub> | 1.6k | 2026‑12 | files named for your media server · playlist sync · clip cutting |
-| [Downtify](https://github.com/henriquesebastiao/downtify)<br><sub>Python/Vue · AGPL-3.0</sub> | 1.5k | 2026‑12 | Spotify and Deezer links, with audio from YouTube · playlist monitoring · player with lyrics |
-| [MyTube](https://github.com/franklioxygen/MyTube)<br><sub>Node.js/React · MIT</sub> | 1.3k | 2026‑12 | channel subscriptions · library with a player · Cloudflare Tunnel |
-| [ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM)<br><sub>Python/Flask · MIT</sub> | 504 | 2026‑10 | watch YouTube and Twitch in Jellyfin or Emby without storing files |
-| [yoink](https://github.com/coah80/yoink)<br><sub>Go/Svelte · MIT</sub> | 167 | 2026‑12 | compress to a target size · transcripts and captions · Discord bot |
 | [youtube-dl-react-viewer](https://github.com/graham-walker/youtube-dl-react-viewer)<br><sub>Node.js/React · MIT</sub> | 136 | 2026‑05 | watch in the browser · full-text search · watch history |
-| [EazyLoader](https://github.com/ashutoshkrris/EazyLoader)<br><sub>Python/Flask · MIT</sub> | 69 | 2026‑01 | YouTube and Instagram · SlideShare to PDF or PPTX |
 | [Hermes](https://github.com/TechSquidTV/Hermes)<br><sub>Python/React · AGPL-3.0</sub> | 56 | 2026‑12 | multiple users · API keys · background queue |
-| [facebook-video-downloader](https://github.com/kisugez/facebook-video-downloader)<br><sub>Python/Next.js · MIT</sub> | 18 | 2026‑12 | Facebook only |
 
 ## Methodology
 
