@@ -1,6 +1,6 @@
 # Feature audits
 
-Every change to the feature cells of [the board and capabilities matrix](readme.md#cross-platform-desktop-guis), newest first. The rules each audit applies are in the [Methodology](readme.md#methodology) section.
+The log of the checks behind the ranked table this list used to have, newest first. It ends on December 31, 2026. What each feature means is in the [readme](readme.md#what-each-feature-means).
 
 **Depth** says what an audit read:
 
@@ -8,9 +8,9 @@ Every change to the feature cells of [the board and capabilities matrix](readme.
 - **README**: the README only. It misses features the README doesn't mention, so these rows can score lower than they would after a source audit.
 - **First compile**: the original 2026-05-01 compile from README, docs and source; depth wasn't recorded per row.
 
-## Latest audit per row
+## Latest audit per app
 
-In board order.
+In the order of the old table.
 
 | Project | Last audit | Depth |
 |---|---|---|
