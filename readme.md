@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-71 apps: [Desktop apps](#desktop-apps) (40) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
+83 apps: [Desktop apps](#desktop-apps) (52) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -22,37 +22,49 @@ Apps with a window, for Windows, macOS and Linux.
 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri, Rust, Svelte · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/libreget/)</sub> | A separate version of omniget that follows channels and gets torrents and courses.<br>⚠ It removes omniget from your computer. | Video from many sites, torrents, photo galleries, courses | Windows, macOS, Linux | 8.3k | 46 |
 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/youwee/)</sub> | Follows channels, writes subtitles and sums videos up with AI. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.7k | 37 |
 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron, TypeScript, React · AGPL-3.0 · made by this list's maintainer · [review](https://opensourcedownloaders.com/apps/arroxy/)</sub> | Downloads video, sound and photo galleries, with a browser built in. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.1k | 37 |
-| [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mister-download-manager/)</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 28.5k | 35 |
-| [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/prism/)</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, torrents | Windows, macOS, Linux | 8.5k | 31 |
+| [DownloadCraft](https://github.com/hungry-detective/downloadcraft)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/downloadcraft/)</sub> | Files, torrents, video and photo galleries in one app, on a computer and an Android phone. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 227 | 36 |
+| [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mister-download-manager/)</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 28.5k | 35 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/prism/)</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, files, torrents | Windows, macOS, Linux | 8.5k | 31 |
 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java, Swing · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/gdownloader/)</sub> | Downloads the links you copy: video, Spotify music and photo galleries. | Video from many sites, music services, photo galleries | Windows, macOS, Linux | 254 | 31 |
 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/vidbee/)</sub> | Downloads video, writes transcripts on your computer and has an AI assistant built in. | Video from many sites | Windows, macOS, Linux | 11.4k | 29 |
 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri, Rust, React · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/captae/)</sub> | Finds the moment you need by what is said or shown in a video, and saves whole sites. | Video from many sites, photo galleries | Windows, macOS, Linux | 2.8k | 29 |
 | [comine](https://github.com/nichind/comine)<br><sub>Tauri, Rust, Svelte · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/comine/)</sub> | Video, photo galleries and torrents, on a computer or an Android phone. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 230 | 29 |
-| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 925 | 28 |
+| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 926 | 28 |
 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python, Qt (PySide6) · MIT · [review](https://opensourcedownloaders.com/apps/ytget-gui/)</sub> | YouTube and Spotify playlists, downloaded on a schedule. | Video from many sites, music services | Windows, macOS, Linux | 52 | 28 |
 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/bili-downloader/)</sub> | Downloads from Bilibili and YouTube, and follows the creators you choose. | Only Bilibili, YouTube, Douyin | Windows, macOS, Linux | 14 | 28 |
 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>C#, .NET, GTK and WinUI · MIT · [review](https://opensourcedownloaders.com/apps/parabolic/)</sub> | A native app for Linux, Windows and macOS that takes a whole list of links at once. | Video from many sites | Windows, macOS, Linux | 8.1k | 25 |
 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron, JavaScript · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/ytdownloader/)</sub> | Downloads video and can shrink it with a built-in compressor. | Video from many sites | Windows, macOS, Linux | 11k | 24 |
 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/neodlp/)</sub> | A desktop app with a browser extension and many ways to sign in. | Video from many sites | Windows, macOS, Linux | 606 | 24 |
+| [Firelink](https://github.com/nimbold/Firelink)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/firelink/)</sub> | Puts files, torrents, videos and Usenet into the same queues, with a timetable. | Video from many sites, files, torrents | Windows, macOS, Linux | 290 | 24 |
 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python, Qt (PySide6) · MIT · [review](https://opensourcedownloaders.com/apps/ytsage/)</sub> | A desktop app that keeps HDR and evens out the sound volume.<br>⚠ Canceling can delete other programs’ unfinished downloads. | Video from many sites | Windows, macOS, Linux | 4.8k | 23 |
+| [SwiftDL](https://github.com/harshsinghsv/swiftdl)<br><sub>Tauri, Rust, TypeScript · MIT · [review](https://opensourcedownloaders.com/apps/swiftdl/)</sub> | A download manager for files, torrents and video that saves its place every second. | Video from many sites, files, torrents | Windows, macOS, Linux | 937 | 23 |
 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron, JavaScript · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/ezytdl/)</sub> | Video from many sites and songs from music services. | Video from many sites, music services | Windows, macOS, Linux | 809 | 22 |
 | [Bili23 Downloader](https://github.com/ScottSloan/Bili23-Downloader)<br><sub>Python, Qt (PySide6) · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/bili23-downloader/)</sub> | Downloads from Bilibili and saves its on-screen comments as subtitles. | Only Bilibili | Windows, macOS, Linux | 10.6k | 21 |
-| [XDM](https://github.com/subhra74/xdm)<br><sub>Kotlin, Swing · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/xdm/)</sub> | A download manager that also takes torrents and grabs all the media on a page. | Video from many sites, torrents | Windows, macOS, Linux | 9.5k | 21 |
+| [XDM](https://github.com/subhra74/xdm)<br><sub>Kotlin, Swing · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/xdm/)</sub> | A download manager that also takes torrents and grabs all the media on a page. | Video from many sites, files, torrents | Windows, macOS, Linux | 9.5k | 21 |
+| [Harbor](https://github.com/thsnkhn/harbor)<br><sub>Swift, SwiftUI · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/harbor/)</sub> | A native Mac app for files, videos and torrents in one queue. | Video from many sites, files, torrents | macOS | 863 | 20 |
 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri, Rust, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/pulsar/)</sub> | Saves your settings as presets and can also convert video files. | Video from many sites | Windows, macOS, Linux | 77 | 20 |
+| [Motrix](https://github.com/agalwood/Motrix)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/motrix/)</sub> | Downloads files and torrents, and can also run on a home server. | Video from many sites, torrents | Windows, macOS, Linux, Self-hosted | 60.3k | 19 |
+| [FluxDown](https://github.com/zerx-lab/FluxDown)<br><sub>Rust, GPUI · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/fluxdown/)</sub> | A download manager for files and torrents, on computers, phones and home servers.<br>⚠ It sends your computer’s name to its maker.<br>⚠ Deleting a torrent can take other files along. | Any file by its link, torrents | Windows, macOS, Linux, Android, Self-hosted | 7.3k | 19 |
 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron, TypeScript, React · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/vibedownloader-desktop/)</sub> | Downloads from nine popular sites and has an editor built in. | Only YouTube, Spotify, Instagram and 6 more | Windows, macOS, Linux | 29 | 19 |
 | [MediaGo](https://github.com/mediago-dev/mediago)<br><sub>Electron, Go, React · MIT · [review](https://opensourcedownloaders.com/apps/mediago/)</sub> | Finds the streams on a page in its own browser and records live ones. | Video from many sites | Windows, macOS, Linux | 9.5k | 18 |
 | [KGet](https://github.com/davimf721/KGet)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/kget/)</sub> | One app for videos, torrents, ordinary files and AI models. | Video from many sites, files, torrents | Windows, macOS, Linux | 65 | 18 |
 | [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#, WPF · BSD-3-Clause · [review](https://opensourcedownloaders.com/apps/vividl/)</sub> | A Windows app that takes links from the clipboard and converts what it downloads. | Video from many sites | Windows | 1.3k | 17 |
 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/yt-grabber/)</sub> | Saves music from YouTube Music with tags, and makes GIFs. | Video from many sites | Windows | 16 | 17 |
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#, WPF · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/youtube-dl-wpf/)</sub> | A small window for the yt-dlp you already have, with presets and your own options. | Video from many sites | Windows | 1.4k | 16 |
+| [ArrowDL](https://github.com/setvisible/ArrowDL)<br><sub>C++, Qt · LGPL-3.0 · [review](https://opensourcedownloaders.com/apps/arrowdl/)</sub> | Picks up all the links on a web page and downloads the ones you choose.<br>⚠ It doesn’t check who it’s connected to. | Video from many sites, files, torrents | Windows, Linux | 857 | 16 |
 | [YoutubeDownloader (Tyrrrz)](https://github.com/Tyrrrz/YoutubeDownloader)<br><sub>C#, Avalonia · MIT · [review](https://opensourcedownloaders.com/apps/youtubedownloader-tyrrrz/)</sub> | A YouTube downloader that works without yt-dlp, with search, batch downloads and music tags. | Only YouTube | Windows, macOS, Linux | 17k | 15 |
-| [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python, GTK · MPL-2.0 · [review](https://opensourcedownloaders.com/apps/varia/)</sub> | A download manager for files, torrents and video that can work on a schedule. | Video from many sites, torrents | Windows, macOS, Linux | 1.9k | 15 |
+| [varia](https://github.com/giantpinkrobots/varia)<br><sub>Python, GTK · MPL-2.0 · [review](https://opensourcedownloaders.com/apps/varia/)</sub> | A download manager for files, torrents and video that can work on a schedule. | Video from many sites, files, torrents | Windows, macOS, Linux | 1.9k | 15 |
+| [Ketch](https://github.com/linroid/Ketch)<br><sub>Kotlin, Compose Multiplatform · Apache-2.0 · [review](https://opensourcedownloaders.com/apps/ketch/)</sub> | Starts a download on one device from another: computer, phone or home server. | Any file by its link, torrents | Windows, macOS, Linux, Android, Self-hosted | 622 | 15 |
+| [Brisk](https://github.com/BrisklyDev/brisk)<br><sub>Dart, Flutter · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/brisk/)</sub> | A download manager that also catches video streams and their subtitles from your browser.<br>⚠ Installing FFmpeg can delete your folder. | Any file by its link | Windows, macOS, Linux | 1.8k | 14 |
 | [YouStealD](https://github.com/ivan-an/YouStealD)<br><sub>C++, Qt · MIT · [review](https://opensourcedownloaders.com/apps/yousteald/)</sub> | Watches a YouTube channel for you on Windows and records its live streams.<br>⚠ Cancel can delete your own files. | Video from many sites | Windows | 19 | 14 |
 | [streamfetch](https://github.com/Shripad735/streamfetch)<br><sub>Electron, JavaScript, React · MIT · [review](https://opensourcedownloaders.com/apps/streamfetch/)</sub> | Downloads video and cuts clips from it. | Video from many sites | Windows, macOS, Linux | 47 | 13 |
 | [media-downloader](https://github.com/markop404/media-downloader)<br><sub>Python, Qt (PySide6) · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/media-downloader/)</sub> | A simple desktop app that verifies the signature of every yt-dlp update. | Video from many sites | Windows, Linux | 37 | 13 |
+| [Gopeed](https://github.com/GopeedLab/gopeed)<br><sub>Go, Flutter · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/gopeed/)</sub> | A download manager for files and torrents that you can extend, on computers, phones and servers.<br>⚠ Deleting a torrent can take other files along. | Any file by its link, torrents | Windows, macOS, Linux, Android, Self-hosted | 30.7k | 11 |
+| [AB Download Manager](https://github.com/amir1376/ab-download-manager)<br><sub>Kotlin, Jetpack Compose · Apache-2.0 · [review](https://opensourcedownloaders.com/apps/ab-download-manager/)</sub> | A download manager with queues that start and stop at the times you set. | Any file by its link | Windows, macOS, Linux, Android | 20.2k | 11 |
 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron, JavaScript · MIT · [review](https://opensourcedownloaders.com/apps/arcdlp/)</sub> | Downloads video from many sites, and your saved Instagram collections. | Video from many sites | Windows, macOS, Linux | 236 | 11 |
 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron, JavaScript · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/fastdownloader/)</sub> | Works with YouTube Premium accounts and saves music from YouTube Music.<br>⚠ It doesn’t check who it’s connected to. | Video from many sites | Windows, Linux | 45 | 11 |
 | [yt-dlp-autohotkey-gui](https://github.com/LeoTN/yt-dlp-autohotkey-gui)<br><sub>AutoHotkey · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-autohotkey-gui/)</sub> | Press a hotkey on Windows to grab the video open in your browser. | Video from many sites | Windows | 17 | 11 |
+| [Plexo](https://github.com/anmolkapil/plexo)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/plexo/)</sub> | Downloads one file over all your internet connections together: Wi-Fi, cable and phone. | Any file by its link, torrents | Windows, macOS, Linux | 6.4k | 10 |
 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python, Qt (PyQt6) · MIT · [review](https://opensourcedownloaders.com/apps/yt-channel-downloader/)</sub> | Shows a whole channel as a list, with size and time left for each video. | Video from many sites | Windows, macOS, Linux | 530 | 9 |
 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python, Tkinter · MIT · [review](https://opensourcedownloaders.com/apps/pytube-downloader/)</sub> | A YouTube downloader that shows every video of a playlist in its own row. | Only YouTube | Windows, macOS, Linux | 807 | 7 |
 | [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri, Rust, Svelte · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/sunder/)</sub> | A YouTube music player with an equalizer that also saves songs. | Only YouTube | Windows, macOS, Linux | 24 | 7 |
@@ -72,6 +84,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
 | youwee | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | Arroxy | ✅ | ✅ |  |  | ✅ |  | ✅ |
+| DownloadCraft | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
 | Mister Download Manager | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |
 | Prism | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | GDownloader | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |
@@ -84,25 +97,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ | ✅ |  |  |  |  |  |
 | ytDownloader | ✅ | ✅ |  |  |  |  |  |
 | neodlp | ✅ | ✅ |  |  |  |  |  |
+| Firelink | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | YTSage | ✅ | ✅ |  |  |  |  |  |
+| SwiftDL | ✅ |  | ✅ |  |  |  |  |
 | ezytdl | ✅ | ✅ |  | ✅ |  |  |  |
 | Bili23 Downloader |  |  |  |  |  |  |  |
 | XDM |  | ✅ | ✅ |  |  |  | ✅ |
+| Harbor | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | Pulsar | ✅ | ✅ |  |  |  |  |  |
+| Motrix | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| FluxDown |  |  | ✅ |  |  |  |  |
 | vibedownloader-desktop | ✅ |  |  | ✅ |  |  |  |
 | MediaGo | ✅ | ✅ |  |  |  |  | ✅ |
 | KGet | ✅ | ✅ | ✅ |  |  |  |  |
 | Vividl | ✅ | ✅ |  |  |  |  |  |
 | yt-grabber | ✅ | ✅ |  |  |  |  |  |
 | youtube-dl-wpf | ✅ | ✅ |  |  |  |  |  |
+| ArrowDL | ✅ | ✅ | ✅ |  |  |  |  |
 | YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |  |  |
 | varia | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| Ketch |  |  | ✅ |  |  |  |  |
+| Brisk |  |  |  |  |  |  |  |
 | YouStealD | ✅ | ✅ |  |  |  |  |  |
 | streamfetch | ✅ | ✅ |  |  |  |  |  |
 | media-downloader | ✅ | ✅ |  |  |  |  |  |
+| Gopeed |  |  | ✅ |  |  |  |  |
+| AB Download Manager |  |  |  |  |  |  |  |
 | arcdlp | ✅ | ✅ |  |  |  |  |  |
 | FastDownloader | ✅ | ✅ |  |  |  |  |  |
 | yt-dlp-autohotkey-gui | ✅ | ✅ |  |  |  |  |  |
+| Plexo |  |  | ✅ |  |  |  |  |
 | yt-channel-downloader | ✅ | ✅ |  |  |  |  |  |
 | pytube-downloader | ✅ |  |  |  |  |  |  |
 | Sunder | ✅ |  |  |  |  |  |  |
@@ -117,6 +141,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | youwee | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| DownloadCraft | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | Mister Download Manager | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | Prism | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | GDownloader | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
@@ -129,25 +154,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | ytDownloader | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |
 | neodlp | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |  | ✅ |  |
+| Firelink | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | YTSage | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |  |  | ✅ |  |
+| SwiftDL | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | ezytdl | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  | ✅ |
 | Bili23 Downloader | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
 | XDM | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |
+| Harbor | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | Pulsar | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ |  |  |  |
+| Motrix | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ |  |
+| FluxDown |  | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | vibedownloader-desktop | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
 | MediaGo | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |
 | KGet | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | Vividl | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |
 | yt-grabber | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | youtube-dl-wpf | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |  |  |
+| ArrowDL | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |
 | YoutubeDownloader (Tyrrrz) | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | varia | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  | ✅ |  |
+| Ketch |  | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
+| Brisk |  | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | YouStealD | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ | ✅ | ✅ |
 | streamfetch | ✅ | ✅ |  | ✅ | ✅ |  |  |  |  | ✅ |  |
 | media-downloader | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |  |  |
+| Gopeed |  |  |  |  |  | ✅ |  | ✅ |  |  |  |
+| AB Download Manager |  |  |  |  |  | ✅ |  | ✅ |  | ✅ |  |
 | arcdlp | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |
 | FastDownloader | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |
 | yt-dlp-autohotkey-gui | ✅ | ✅ |  |  | ✅ | ✅ |  |  |  |  |  |
+| Plexo |  |  |  |  |  |  |  | ✅ |  | ✅ |  |
 | yt-channel-downloader | ✅ | ✅ |  |  | ✅ |  |  |  | ✅ |  |  |
 | pytube-downloader | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |
 | Sunder | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
@@ -162,6 +198,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | youwee | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| DownloadCraft |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | Mister Download Manager |  |  | ✅ | ✅ | ✅ | ✅ |  |
 | Prism | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | GDownloader | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
@@ -174,25 +211,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ | ✅ | ✅ |  | ✅ |  |  |
 | ytDownloader |  | ✅ | ✅ |  |  | ✅ |  |
 | neodlp | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
+| Firelink | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | YTSage | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| SwiftDL | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | ezytdl |  | ✅ | ✅ |  |  | ✅ |  |
 | Bili23 Downloader |  |  | ✅ | ✅ | ✅ | ✅ |  |
 | XDM |  |  |  | ✅ | ✅ |  |  |
+| Harbor |  |  |  | ✅ | ✅ |  |  |
 | Pulsar | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| Motrix |  |  |  | ✅ | ✅ | ✅ |  |
+| FluxDown |  |  |  | ✅ | ✅ |  |  |
 | vibedownloader-desktop |  | ✅ | ✅ |  |  |  |  |
 | MediaGo |  |  |  |  | ✅ |  |  |
 | KGet |  |  |  | ✅ | ✅ |  |  |
 | Vividl |  | ✅ | ✅ |  |  |  |  |
 | yt-grabber |  | ✅ | ✅ |  |  | ✅ |  |
 | youtube-dl-wpf |  | ✅ | ✅ |  |  | ✅ |  |
+| ArrowDL |  |  |  |  |  | ✅ |  |
 | YoutubeDownloader (Tyrrrz) |  | ✅ | ✅ |  |  | ✅ |  |
 | varia |  |  |  |  | ✅ |  |  |
+| Ketch |  |  |  | ✅ | ✅ |  |  |
+| Brisk |  |  |  | ✅ | ✅ |  |  |
 | YouStealD |  |  |  |  |  |  |  |
 | streamfetch |  |  |  | ✅ | ✅ |  |  |
 | media-downloader |  | ✅ | ✅ | ✅ |  |  |  |
+| Gopeed |  |  |  | ✅ | ✅ |  |  |
+| AB Download Manager |  |  |  | ✅ | ✅ |  |  |
 | arcdlp |  | ✅ | ✅ |  |  |  |  |
 | FastDownloader |  |  | ✅ | ✅ |  |  |  |
 | yt-dlp-autohotkey-gui |  |  |  |  |  |  |  |
+| Plexo |  |  |  | ✅ | ✅ |  |  |
 | yt-channel-downloader |  |  |  |  |  |  |  |
 | pytube-downloader |  |  |  | ✅ |  |  |  |
 | Sunder |  |  |  |  |  |  |  |
@@ -207,6 +255,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ |
 | youwee | ✅ |  | ✅ | ✅ |  |
 | Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ |
+| DownloadCraft | ✅ |  | ✅ | ✅ |  |
 | Mister Download Manager | ✅ |  | ✅ | ✅ |  |
 | Prism | ✅ |  |  | ✅ |  |
 | GDownloader | ✅ | ✅ |  | ✅ |  |
@@ -219,25 +268,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ |  | ✅ | ✅ |  |
 | ytDownloader | ✅ | ✅ |  | ✅ |  |
 | neodlp | ✅ |  |  | ✅ |  |
+| Firelink |  |  |  | ✅ |  |
 | YTSage | ✅ |  |  | ✅ | ✅ |
+| SwiftDL |  |  |  | ✅ |  |
 | ezytdl | ✅ | ✅ |  |  |  |
 | Bili23 Downloader | ✅ |  |  | ✅ |  |
 | XDM |  |  |  |  |  |
+| Harbor |  |  |  |  |  |
 | Pulsar | ✅ | ✅ |  | ✅ |  |
+| Motrix | ✅ |  |  |  |  |
+| FluxDown |  |  |  |  |  |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |
 | MediaGo | ✅ |  |  |  |  |
 | KGet |  |  |  |  |  |
 | Vividl | ✅ | ✅ |  | ✅ |  |
 | yt-grabber | ✅ |  | ✅ |  |  |
 | youtube-dl-wpf |  |  |  | ✅ |  |
+| ArrowDL |  |  |  |  |  |
 | YoutubeDownloader (Tyrrrz) | ✅ |  |  |  |  |
 | varia |  |  |  |  |  |
+| Ketch |  |  |  |  |  |
+| Brisk |  |  |  |  |  |
 | YouStealD | ✅ |  |  |  |  |
 | streamfetch |  |  |  |  |  |
 | media-downloader |  |  |  | ✅ |  |
+| Gopeed |  |  |  |  |  |
+| AB Download Manager |  |  |  |  |  |
 | arcdlp |  |  | ✅ | ✅ |  |
 | FastDownloader |  |  |  |  |  |
 | yt-dlp-autohotkey-gui | ✅ |  |  |  |  |
+| Plexo |  |  |  |  |  |
 | yt-channel-downloader | ✅ |  |  |  |  |
 | pytube-downloader |  |  |  |  |  |
 | Sunder |  |  |  |  |  |
@@ -252,6 +312,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ |  | ✅ | ✅ |
 | youwee | ✅ | ✅ | ✅ | ✅ |
 | Arroxy | ✅ | ✅ | ✅ |  |
+| DownloadCraft | ✅ |  |  |  |
 | Mister Download Manager | ✅ | ✅ |  |  |
 | Prism | ✅ | ✅ | ✅ |  |
 | GDownloader | ✅ | ✅ | ✅ |  |
@@ -264,25 +325,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ | ✅ | ✅ |  |
 | ytDownloader | ✅ |  | ✅ |  |
 | neodlp |  | ✅ |  |  |
+| Firelink | ✅ | ✅ |  |  |
 | YTSage | ✅ | ✅ | ✅ |  |
+| SwiftDL |  | ✅ |  |  |
 | ezytdl |  |  |  |  |
 | Bili23 Downloader | ✅ | ✅ | ✅ |  |
 | XDM | ✅ |  | ✅ |  |
+| Harbor | ✅ |  | ✅ |  |
 | Pulsar | ✅ | ✅ |  |  |
+| Motrix | ✅ |  |  |  |
+| FluxDown |  |  |  |  |
 | vibedownloader-desktop | ✅ |  | ✅ |  |
 | MediaGo |  |  |  |  |
 | KGet |  |  |  |  |
 | Vividl |  |  |  |  |
 | yt-grabber |  |  |  |  |
 | youtube-dl-wpf |  | ✅ |  |  |
+| ArrowDL | ✅ |  | ✅ |  |
 | YoutubeDownloader (Tyrrrz) |  | ✅ |  |  |
 | varia |  |  |  |  |
+| Ketch |  |  |  |  |
+| Brisk |  | ✅ |  |  |
 | YouStealD |  |  |  |  |
 | streamfetch |  |  |  |  |
 | media-downloader | ✅ | ✅ |  |  |
+| Gopeed |  |  |  |  |
+| AB Download Manager |  |  |  |  |
 | arcdlp |  |  |  |  |
 | FastDownloader |  |  |  |  |
 | yt-dlp-autohotkey-gui |  | ✅ |  |  |
+| Plexo |  |  |  |  |
 | yt-channel-downloader |  |  |  |  |
 | pytube-downloader |  |  |  |  |
 | Sunder |  |  |  |  |
@@ -297,6 +369,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | youwee | ✅ | ✅ |  |  | ✅ | ✅ |
 | Arroxy | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| DownloadCraft | ✅ |  | ✅ | ✅ | ✅ |  |
 | Mister Download Manager | ✅ | ✅ |  |  | ✅ | ✅ |
 | Prism | ✅ |  |  |  | ✅ |  |
 | GDownloader | ✅ | ✅ |  |  | ✅ | ✅ |
@@ -309,25 +382,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ | ✅ |  |  | ✅ | ✅ |
 | ytDownloader | ✅ | ✅ |  |  | ✅ | ✅ |
 | neodlp | ✅ | ✅ |  |  | ✅ | ✅ |
+| Firelink | ✅ | ✅ |  |  | ✅ |  |
 | YTSage | ✅ | ✅ |  |  | ✅ | ✅ |
+| SwiftDL | ✅ |  |  |  | ✅ |  |
 | ezytdl |  |  |  |  | ✅ | ✅ |
 | Bili23 Downloader |  |  |  |  | ✅ |  |
 | XDM | ✅ |  |  |  | ✅ | ✅ |
+| Harbor |  |  | ✅ |  | ✅ |  |
 | Pulsar | ✅ |  |  |  |  | ✅ |
+| Motrix | ✅ |  |  |  | ✅ |  |
+| FluxDown | ✅ |  |  |  | ✅ |  |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |  |
 | MediaGo | ✅ |  | ✅ | ✅ | ✅ |  |
 | KGet | ✅ |  |  |  | ✅ |  |
 | Vividl |  |  |  |  | ✅ | ✅ |
 | yt-grabber |  | ✅ |  |  |  | ✅ |
 | youtube-dl-wpf | ✅ | ✅ |  |  | ✅ | ✅ |
+| ArrowDL |  |  |  |  | ✅ |  |
 | YoutubeDownloader (Tyrrrz) |  |  | ✅ |  |  |  |
 | varia | ✅ | ✅ |  |  |  |  |
+| Ketch | ✅ |  |  |  | ✅ |  |
+| Brisk | ✅ |  |  |  | ✅ |  |
 | YouStealD | ✅ | ✅ |  |  | ✅ |  |
 | streamfetch | ✅ | ✅ |  |  |  |  |
 | media-downloader |  |  |  |  |  |  |
+| Gopeed | ✅ |  |  |  | ✅ |  |
+| AB Download Manager |  |  | ✅ | ✅ | ✅ |  |
 | arcdlp |  |  | ✅ |  | ✅ |  |
 | FastDownloader | ✅ |  |  |  |  |  |
 | yt-dlp-autohotkey-gui |  |  |  |  |  |  |
+| Plexo | ✅ |  |  |  | ✅ |  |
 | yt-channel-downloader | ✅ |  |  |  | ✅ |  |
 | pytube-downloader |  |  |  |  |  |  |
 | Sunder | ✅ | ✅ |  |  |  |  |
@@ -342,6 +426,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | LibreGet | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | youwee | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |  |
 | Arroxy |  | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ |
+| DownloadCraft | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 | Mister Download Manager | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 | Prism | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |
 | GDownloader |  | ✅ |  |  | ✅ |  | ✅ |  |  |
@@ -354,25 +439,36 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Parabolic | ✅ |  |  |  |  |  | ✅ |  |  |
 | ytDownloader |  |  |  |  | ✅ | ✅ | ✅ |  |  |
 | neodlp | ✅ |  |  |  | ✅ |  | ✅ |  |  |
+| Firelink | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | YTSage |  |  |  |  |  |  | ✅ |  |  |
+| SwiftDL | ✅ |  |  | ✅ | ✅ |  | ✅ |  | ✅ |
 | ezytdl |  | ✅ |  |  | ✅ |  | ✅ |  |  |
 | Bili23 Downloader |  | ✅ |  |  | ✅ |  |  |  | ✅ |
 | XDM | ✅ |  |  | ✅ | ✅ |  | ✅ |  |  |
+| Harbor | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | Pulsar |  |  |  |  | ✅ |  | ✅ |  |  |
+| Motrix | ✅ |  |  |  | ✅ |  |  | ✅ |  |
+| FluxDown | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | vibedownloader-desktop | ✅ |  |  |  | ✅ |  | ✅ |  |  |
 | MediaGo | ✅ |  |  |  | ✅ |  |  |  | ✅ |
 | KGet | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | Vividl |  | ✅ |  |  |  |  | ✅ |  |  |
 | yt-grabber |  |  |  |  |  |  |  |  |  |
 | youtube-dl-wpf |  |  |  |  |  |  | ✅ |  |  |
+| ArrowDL | ✅ |  |  |  | ✅ |  | ✅ |  |  |
 | YoutubeDownloader (Tyrrrz) |  |  |  |  |  |  |  |  |  |
 | varia | ✅ |  |  | ✅ | ✅ |  |  |  |  |
+| Ketch | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
+| Brisk | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | YouStealD |  |  | ✅ |  |  |  | ✅ |  |  |
 | streamfetch |  | ✅ |  |  |  |  | ✅ |  |  |
 | media-downloader |  |  |  |  |  |  | ✅ |  |  |
+| Gopeed | ✅ |  |  |  | ✅ |  |  | ✅ | ✅ |
+| AB Download Manager | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | arcdlp |  |  |  |  |  |  |  |  |  |
 | FastDownloader |  |  |  |  | ✅ |  | ✅ |  |  |
 | yt-dlp-autohotkey-gui |  |  |  |  | ✅ | ✅ | ✅ |  |  |
+| Plexo | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | yt-channel-downloader |  |  |  |  |  |  |  |  |  |
 | pytube-downloader |  |  |  |  | ✅ |  |  |  |  |
 | Sunder |  |  |  |  |  |  | ✅ |  |  |
@@ -383,7 +479,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 
 ## Android apps
 
-Apps for your phone or tablet. Also on Android: [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager), [comine](https://github.com/nichind/comine).
+Apps for your phone or tablet. Also on Android: [DownloadCraft](https://github.com/hungry-detective/downloadcraft), [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager), [comine](https://github.com/nichind/comine), [FluxDown](https://github.com/zerx-lab/FluxDown), [Ketch](https://github.com/linroid/Ketch), [Gopeed](https://github.com/GopeedLab/gopeed), [AB Download Manager](https://github.com/amir1376/ab-download-manager).
 
 | App | What it does | Downloads | Runs on | ⭐ | Features |
 | --- | --- | --- | --- | ---: | ---: |
@@ -576,7 +672,7 @@ No window: you type commands in a terminal.
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp)<br><sub>Python · Unlicense · [review](https://opensourcedownloaders.com/apps/yt-dlp/)</sub> | The command-line tool inside many apps on this list, with an option for almost everything. | Video from many sites | Windows, macOS, Linux | 220k | 29 |
 | [gallery-dl](https://github.com/mikf/gallery-dl)<br><sub>Python · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/gallery-dl/)</sub> | Downloads picture galleries and collections from image sites, from the command line. | Video from many sites, photo galleries | Windows, macOS, Linux | 21.1k | 18 |
 | [spotDL](https://github.com/spotDL/spotify-downloader)<br><sub>Python · MIT · [review](https://opensourcedownloaders.com/apps/spotdl/)</sub> | Looks up the songs of a playlist on YouTube Music and saves what it finds, with covers and tags. | Only Spotify, YouTube | Windows, macOS, Linux | 27.4k | 17 |
-| [aria2](https://github.com/aria2/aria2)<br><sub>C++ · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/aria2/)</sub> | Downloads files and torrents, and can take one file from several servers at once. | Any file by its link, torrents | Windows, macOS, Linux | 43.9k | 9 |
+| [aria2](https://github.com/aria2/aria2)<br><sub>C++ · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/aria2/)</sub> | Downloads files and torrents, and can take one file from several servers at once. | Any file by its link, torrents | Windows, macOS, Linux | 44k | 9 |
 | [Surge](https://github.com/SurgeDM/Surge)<br><sub>Go · MIT · [review](https://opensourcedownloaders.com/apps/surge/)</sub> | A download manager inside your terminal, with a queue and a browser extension. | Any file by its link | Windows, macOS, Linux | 3.7k | 9 |
 | [Hydra](https://github.com/Sensifai-BV/hydra)<br><sub>Rust · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/hydra/)</sub> | Takes commands in the style of curl or Wget and gets large files over several connections. | Any file by its link | Windows, macOS, Linux | 1.6k | 9 |
 | [GNU Wget2](https://github.com/rockdaboot/wget2)<br><sub>C · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/wget2/)</sub> | Saves single files or a whole website, and next time fetches only what changed. | Any file by its link | Windows, macOS, Linux | 821 | 9 |
