@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-72 apps: [Desktop apps](#desktop-apps) (41) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
+71 apps: [Desktop apps](#desktop-apps) (40) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -28,7 +28,7 @@ Apps with a window, for Windows, macOS and Linux.
 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/vidbee/)</sub> | Downloads video, writes transcripts on your computer and has an AI assistant built in. | Video from many sites | Windows, macOS, Linux | 11.4k | 29 |
 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri, Rust, React · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/captae/)</sub> | Finds the moment you need by what is said or shown in a video, and saves whole sites. | Video from many sites, photo galleries | Windows, macOS, Linux | 2.8k | 29 |
 | [comine](https://github.com/nichind/comine)<br><sub>Tauri, Rust, Svelte · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/comine/)</sub> | Video, photo galleries and torrents, on a computer or an Android phone. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 230 | 29 |
-| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 923 | 28 |
+| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 925 | 28 |
 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python, Qt (PySide6) · MIT · [review](https://opensourcedownloaders.com/apps/ytget-gui/)</sub> | YouTube and Spotify playlists, downloaded on a schedule. | Video from many sites, music services | Windows, macOS, Linux | 52 | 28 |
 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/bili-downloader/)</sub> | Downloads from Bilibili and YouTube, and follows the creators you choose. | Only Bilibili, YouTube, Douyin | Windows, macOS, Linux | 14 | 28 |
 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>C#, .NET, GTK and WinUI · MIT · [review](https://opensourcedownloaders.com/apps/parabolic/)</sub> | A native app for Linux, Windows and macOS that takes a whole list of links at once. | Video from many sites | Windows, macOS, Linux | 8.1k | 25 |
@@ -57,7 +57,6 @@ Apps with a window, for Windows, macOS and Linux.
 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python, Tkinter · MIT · [review](https://opensourcedownloaders.com/apps/pytube-downloader/)</sub> | A YouTube downloader that shows every video of a playlist in its own row. | Only YouTube | Windows, macOS, Linux | 807 | 7 |
 | [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri, Rust, Svelte · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/sunder/)</sub> | A YouTube music player with an equalizer that also saves songs. | Only YouTube | Windows, macOS, Linux | 24 | 7 |
 | [MusicYT-Downloader](https://github.com/taherx7/MusicYT-Downloader)<br><sub>Electron, JavaScript · MIT · [review](https://opensourcedownloaders.com/apps/musicyt-downloader/)</sub> | Saves YouTube playlists as music files with cover art and tags.<br>⚠ It renames your other files. | Only YouTube | Windows | 20 | 7 |
-| [VidDownloader](https://github.com/AndreaSillano/VidDownloader)<br><sub>Python, Flet · MIT · [review](https://opensourcedownloaders.com/apps/viddownloader/)</sub> | A small YouTube downloader written in Python.<br>⚠ It doesn’t check who it’s connected to. | Only YouTube | Windows, macOS, Linux | 35 | 4 |
 | [VidGrabber](https://github.com/oheyek/VidGrabber)<br><sub>Python, Tkinter · MIT · [review](https://opensourcedownloaders.com/apps/vidgrabber/)</sub> | A small YouTube downloader written in Python. | Only YouTube | Windows, macOS, Linux | 30 | 4 |
 
 <details>
@@ -108,7 +107,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader | ✅ |  |  |  |  |  |  |
 | Sunder | ✅ |  |  |  |  |  |  |
 | MusicYT-Downloader | ✅ |  |  |  |  |  |  |
-| VidDownloader | ✅ |  |  |  |  |  |  |
 | VidGrabber | ✅ |  |  |  |  |  |  |
 
 **Downloading**
@@ -154,7 +152,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader | ✅ | ✅ |  |  | ✅ |  |  | ✅ |  |  |  |
 | Sunder | ✅ |  |  |  | ✅ |  | ✅ |  |  |  |  |
 | MusicYT-Downloader | ✅ | ✅ |  |  | ✅ |  |  |  |  |  |  |
-| VidDownloader | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
 | VidGrabber | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
 
 **Handy extras**
@@ -200,7 +197,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader |  |  |  | ✅ |  |  |  |
 | Sunder |  |  |  |  |  |  |  |
 | MusicYT-Downloader |  | ✅ | ✅ |  |  |  |  |
-| VidDownloader |  |  |  |  |  |  |  |
 | VidGrabber |  |  |  |  |  |  |  |
 
 **Converting**
@@ -246,7 +242,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader |  |  |  |  |  |
 | Sunder |  |  |  |  |  |
 | MusicYT-Downloader |  |  |  | ✅ |  |
-| VidDownloader | ✅ |  |  |  |  |
 | VidGrabber |  |  |  |  |  |
 
 **Subtitles**
@@ -292,7 +287,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader |  |  |  |  |
 | Sunder |  |  |  |  |
 | MusicYT-Downloader |  |  |  |  |
-| VidDownloader |  |  |  |  |
 | VidGrabber |  |  |  |  |
 
 **Sign-in and access**
@@ -338,7 +332,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader |  |  |  |  |  |  |
 | Sunder | ✅ | ✅ |  |  |  |  |
 | MusicYT-Downloader |  |  |  |  |  |  |
-| VidDownloader |  |  |  |  |  |  |
 | VidGrabber |  |  |  |  |  |  |
 
 **Automation**
@@ -384,7 +377,6 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | pytube-downloader |  |  |  |  | ✅ |  |  |  |  |
 | Sunder |  |  |  |  |  |  | ✅ |  |  |
 | MusicYT-Downloader |  |  |  |  |  |  |  |  |  |
-| VidDownloader |  |  |  |  |  |  |  |  |  |
 | VidGrabber |  |  |  |  |  |  | ✅ |  |  |
 
 </details>
