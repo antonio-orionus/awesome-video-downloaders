@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-84 apps: [Desktop apps](#desktop-apps) (52) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
+85 apps: [Desktop apps](#desktop-apps) (53) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -22,7 +22,7 @@ Apps with a window, for Windows, macOS and Linux.
 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri, Rust, Svelte · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/libreget/)</sub> | A separate version of omniget that follows channels and gets torrents and courses.<br>⚠ It removes omniget from your computer. | Video from many sites, torrents, photo galleries, courses | Windows, macOS, Linux | 8.3k | 46 |
 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/youwee/)</sub> | Follows channels, writes subtitles and sums videos up with AI. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.7k | 37 |
 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron, TypeScript, React · AGPL-3.0 · made by this list's maintainer · [review](https://opensourcedownloaders.com/apps/arroxy/)</sub> | Downloads video, sound and photo galleries, with a browser built in. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.1k | 37 |
-| [DownloadCraft](https://github.com/hungry-detective/downloadcraft)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/downloadcraft/)</sub> | Files, torrents, video and photo galleries in one app, on a computer and an Android phone. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 227 | 36 |
+| [DownloadCraft](https://github.com/hungry-detective/downloadcraft)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/downloadcraft/)</sub> | Files, torrents, video and photo galleries in one app, on a computer and an Android phone. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 228 | 36 |
 | [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mister-download-manager/)</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 28.6k | 35 |
 | [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/prism/)</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, files, torrents | Windows, macOS, Linux | 8.6k | 31 |
 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java, Swing · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/gdownloader/)</sub> | Downloads the links you copy: video, Spotify music and photo galleries. | Video from many sites, music services, photo galleries | Windows, macOS, Linux | 254 | 31 |
@@ -44,6 +44,7 @@ Apps with a window, for Windows, macOS and Linux.
 | [Harbor](https://github.com/thsnkhn/harbor)<br><sub>Swift, SwiftUI · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/harbor/)</sub> | A native Mac app for files, videos and torrents in one queue. | Video from many sites, files, torrents | macOS | 863 | 20 |
 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri, Rust, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/pulsar/)</sub> | Saves your settings as presets and can also convert video files. | Video from many sites | Windows, macOS, Linux | 77 | 20 |
 | [Motrix](https://github.com/agalwood/Motrix)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/motrix/)</sub> | Downloads files and torrents, and can also run on a home server. | Video from many sites, torrents | Windows, macOS, Linux, Self-hosted | 60.3k | 19 |
+| [Rayburst](https://github.com/AnInsomniacy/rayburst)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/rayburst/)</sub> | A download manager for files, torrents and video streams, live ones too. | Any file by its link, torrents | Windows, macOS, Linux | 12.4k | 19 |
 | [FluxDown](https://github.com/zerx-lab/FluxDown)<br><sub>Rust, GPUI · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/fluxdown/)</sub> | A download manager for files and torrents, on computers, phones and home servers.<br>⚠ It sends your computer’s name to its maker.<br>⚠ Deleting a torrent can take other files along. | Any file by its link, torrents | Windows, macOS, Linux, Android, Self-hosted | 7.3k | 19 |
 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron, TypeScript, React · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/vibedownloader-desktop/)</sub> | Downloads from nine popular sites and has an editor built in. | Only YouTube, Spotify, Instagram and 6 more | Windows, macOS, Linux | 29 | 19 |
 | [MediaGo](https://github.com/mediago-dev/mediago)<br><sub>Electron, Go, React · MIT · [review](https://opensourcedownloaders.com/apps/mediago/)</sub> | Finds the streams on a page in its own browser and records live ones. | Video from many sites | Windows, macOS, Linux | 9.5k | 18 |
@@ -106,6 +107,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor | ✅ | ✅ | ✅ |  |  |  | ✅ |
 | Pulsar | ✅ | ✅ |  |  |  |  |  |
 | Motrix | ✅ | ✅ | ✅ |  |  |  | ✅ |
+| Rayburst |  |  | ✅ |  |  |  |  |
 | FluxDown |  |  | ✅ |  |  |  |  |
 | vibedownloader-desktop | ✅ |  |  | ✅ |  |  |  |
 | MediaGo | ✅ | ✅ |  |  |  |  | ✅ |
@@ -163,6 +165,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | ✅ |  |
 | Pulsar | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ |  |  |  |
 | Motrix | ✅ | ✅ |  |  |  | ✅ |  | ✅ |  | ✅ |  |
+| Rayburst | ✅ | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | FluxDown |  | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | vibedownloader-desktop | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
 | MediaGo | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |
@@ -220,6 +223,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor |  |  |  | ✅ | ✅ |  |  |
 | Pulsar | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | Motrix |  |  |  | ✅ | ✅ | ✅ |  |
+| Rayburst |  |  |  | ✅ | ✅ | ✅ |  |
 | FluxDown |  |  |  | ✅ | ✅ |  |  |
 | vibedownloader-desktop |  | ✅ | ✅ |  |  |  |  |
 | MediaGo |  |  |  |  | ✅ |  |  |
@@ -277,6 +281,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor |  |  |  |  |  |
 | Pulsar | ✅ | ✅ |  | ✅ |  |
 | Motrix | ✅ |  |  |  |  |
+| Rayburst |  |  |  |  |  |
 | FluxDown |  |  |  |  |  |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |
 | MediaGo | ✅ |  |  |  |  |
@@ -334,6 +339,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor | ✅ |  | ✅ |  |
 | Pulsar | ✅ | ✅ |  |  |
 | Motrix | ✅ |  |  |  |
+| Rayburst | ✅ | ✅ |  |  |
 | FluxDown |  |  |  |  |
 | vibedownloader-desktop | ✅ |  | ✅ |  |
 | MediaGo |  |  |  |  |
@@ -391,6 +397,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor |  |  | ✅ |  | ✅ |  |
 | Pulsar | ✅ |  |  |  |  | ✅ |
 | Motrix | ✅ |  |  |  | ✅ |  |
+| Rayburst | ✅ |  |  |  | ✅ |  |
 | FluxDown | ✅ |  |  |  | ✅ |  |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |  |
 | MediaGo | ✅ |  | ✅ | ✅ | ✅ |  |
@@ -448,6 +455,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Harbor | ✅ |  |  | ✅ | ✅ |  |  |  |  |
 | Pulsar |  |  |  |  | ✅ |  | ✅ |  |  |
 | Motrix | ✅ |  |  |  | ✅ |  |  | ✅ |  |
+| Rayburst | ✅ | ✅ |  |  | ✅ |  |  |  |  |
 | FluxDown | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | vibedownloader-desktop | ✅ |  |  |  | ✅ |  | ✅ |  |  |
 | MediaGo | ✅ |  |  |  | ✅ |  |  |  | ✅ |
