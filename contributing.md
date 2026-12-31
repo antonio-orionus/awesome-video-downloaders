@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping! You can suggest an app, correct one, or tell us that something is wrong. For a mistake, [an issue](https://github.com/antonio-orionus/awesome-video-downloaders/issues/new) with a link to the code is enough.
+Thanks for helping! You can suggest an app, correct one, or tell us that something is wrong. For a mistake, [an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) with a link to the code is enough.
 
 ## What gets on the list
 
@@ -22,7 +22,7 @@ An app has to meet **all** of these:
 
 ## Suggest an app
 
-[Open an issue](https://github.com/antonio-orionus/awesome-video-downloaders/issues/new) called `Add owner/name` with:
+[Open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) called `Add owner/name` with:
 
 - a link to the app's repo
 - the systems it runs on

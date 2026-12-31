@@ -853,19 +853,19 @@ A blank cell means we didn't find it, not that it's certainly missing.
 
 - **The code decides.** When a readme promises something the code doesn't have, the code wins. Planned features don't count.
 - **We read the apps, we don't install them.** So we say nothing about speed or stability.
-- **Not found isn't "no".** It means we didn't see it. If it's there, [tell us](https://github.com/antonio-orionus/awesome-video-downloaders/issues/new).
+- **Not found isn't "no".** It means we didn't see it. If it's there, [tell us](https://github.com/antonio-orionus/awesome-downloaders/issues/new).
 - **Stars** come from GitHub every day. They say nothing about quality.
 - **⚠️** marks something serious, such as an app that can delete files it didn't make.
 
 The older checks are logged in [audits.md](audits.md).
 
-**AI does the checking.** Claude Sonnet reads most of the source code by our rules. Claude Opus 5.6 checks the serious findings again and writes the reviews. The person who runs the list sets the rules and decides what gets on it. AI makes mistakes, so if you find one, please [open an issue](https://github.com/antonio-orionus/awesome-video-downloaders/issues/new).
+**AI does the checking.** Claude Sonnet reads most of the source code by our rules. Claude Opus 5.6 checks the serious findings again and writes the reviews. The person who runs the list sets the rules and decides what gets on it. AI makes mistakes, so if you find one, please [open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new).
 
 **Who runs this list.** Its maintainer also makes Arroxy, one of the desktop apps. Arroxy is checked by the same rules as the rest.
 
 ## Suggest an app
 
-Read [what gets on the list](contributing.md), then [open an issue](https://github.com/antonio-orionus/awesome-video-downloaders/issues/new) with a link to the app. We check it and add it.
+Read [what gets on the list](contributing.md), then [open an issue](https://github.com/antonio-orionus/awesome-downloaders/issues/new) with a link to the app. We check it and add it.
 
 ## License
 
