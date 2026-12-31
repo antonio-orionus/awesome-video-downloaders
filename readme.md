@@ -12,24 +12,24 @@ Features are checked against each app's source code.
 
 | # | Project | ⭐ | Pushed | Score | Stands out for |
 |---:|---|---:|---|---:|---|
-| 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.1k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
+| 1 | [omniget](https://github.com/tonhowtf/omniget)<br><sub>Tauri · GPL-3.0 · Winget, Homebrew</sub> | 15.2k | 2026‑12 | **48** | MCP server for coding agents · in-app browser · course connectors |
 | 2 | [LibreGet](https://github.com/OpenSelena/libreget)<br><sub>Tauri · GPL-3.0 · Homebrew · [fork of omniget](#methodology)</sub> | 8.3k | 2026‑12 | **46** | channel auto-download · Whisper subs · SponsorBlock |
 | 3 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron · AGPL-3.0 · Winget, Scoop, Homebrew, Flatpak · made by this list's maintainer</sub> | 1.1k | 2026‑12 | **37** | in-app browser · MCP server for AI agents · yt-dlp + gallery-dl |
 | 4 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri · MIT</sub> | 1.7k | 2026‑12 | **37** | RSS auto · Whisper subs · AI summary |
-| 5 | [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust/egui · GPL-3.0 · 🪟🍎🐧🤖 · Winget</sub> | 28.2k | 2026‑12 | **35** | torrents and gallery-dl · scheduler with queues · MCP server |
+| 5 | [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust/egui · GPL-3.0 · 🪟🍎🐧🤖 · Winget</sub> | 28.5k | 2026‑12 | **35** | torrents and gallery-dl · scheduler with queues · MCP server |
 | 6 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java/Swing · GPL-3.0</sub> | 254 | 2026‑12 | **31** | clipboard-first · yt-dlp + gallery-dl + spotDL |
-| 7 | [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri · MIT</sub> | 8.1k | 2026‑12 | **31** | torrents and Hugging Face models · SponsorBlock · MCP server |
+| 7 | [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri · MIT</sub> | 8.5k | 2026‑12 | **31** | torrents and Hugging Face models · SponsorBlock · MCP server |
 | 8 | [comine](https://github.com/nichind/comine)<br><sub>Tauri · GPL-3.0 · 🪟🍎🐧🤖</sub> | 230 | 2026‑06 | **29** | Android target · Discord RPC · multi-backend |
 | 9 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron · MIT</sub> | 11.4k | 2026‑12 | **29** | local transcripts · in-app AI agent · MCP server |
-| 10 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri · AGPL-3.0</sub> | 2.7k | 2026‑12 | **29** | subtitle and visual search · site cloning · self-hosted web version |
-| 11 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 916 | 2026‑12 | **28** | bilingual subs merge · HDR aware |
+| 10 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri · AGPL-3.0</sub> | 2.8k | 2026‑12 | **29** | subtitle and visual search · site cloning · self-hosted web version |
+| 11 | [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri · MIT</sub> | 923 | 2026‑12 | **28** | bilingual subs merge · HDR aware |
 | 12 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 52 | 2026‑12 | **28** | pip-installable · Spotify via spotDL · download scheduler |
 | 13 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron · MIT</sub> | 14 | 2026‑12 | **28** | Bilibili + YouTube · follows creators · local MCP server |
 | 14 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>.NET native · MIT · Flathub</sub> | 8.1k | 2026‑12 | **25** | GTK4 + WinUI native · batch URL list · browser extension |
-| 15 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 605 | 2026‑12 | **24** | many sign-in options · browser extension |
-| 16 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 10.9k | 2026‑12 | **24** | built-in video compressor |
+| 15 | [neodlp](https://github.com/neosubhamoy/neodlp)<br><sub>Tauri · MIT · Winget, Homebrew, Flathub</sub> | 606 | 2026‑12 | **24** | many sign-in options · browser extension |
+| 16 | [ytDownloader](https://github.com/aandrew-me/ytDownloader)<br><sub>Electron · GPL-3.0 · Scoop, Winget, Chocolatey</sub> | 11k | 2026‑12 | **24** | built-in video compressor |
 | 17 | [YTSage](https://github.com/oop7/YTSage)<br><sub>Python/PySide6 · MIT · PyPI</sub> | 4.8k | 2026‑12 | **22** | pip-installable · EBU R128 audio · HDR aware |
-| 18 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 808 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
+| 18 | [ezytdl](https://github.com/sylviiu/ezytdl)<br><sub>Electron · GPL-3.0</sub> | 809 | 2026‑04 | **22** | Python bridge for fast yt-dlp startup |
 | 19 | [Bili23 Downloader](https://github.com/ScottSloan/Bili23-Downloader)<br><sub>Python/Qt · GPL-3.0</sub> | 10.5k | 2026‑12 | **21** | Bilibili only · danmaku as ASS subtitles · MCP server |
 | 20 | [XDM](https://github.com/subhra74/xdm)<br><sub>Kotlin/Swing · GPL-3.0</sub> | 9.5k | 2026‑12 | **21** | torrents · HLS and DASH without ffmpeg · grabs all media on a page |
 | 21 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri · GPL-3.0 · Flathub</sub> | 77 | 2026‑12 | **20** | preset system · video converter mode |
@@ -43,7 +43,7 @@ Features are checked against each app's source code.
 | 29 | [FastDownloader](https://github.com/BERNARDO31P/FastDownloader)<br><sub>Electron · GPL-3.0 · AUR</sub> | 45 | 2026‑11 | **11** | YouTube Premium · YT Music conversion |
 | 30 | [arcdlp](https://github.com/archisvaze/arcdlp)<br><sub>Electron · MIT</sub> | 236 | 2026‑12 | **11** | Instagram saved collections · cookie-mint window |
 | 31 | [yt-channel-downloader](https://github.com/hyperfield/yt-channel-downloader)<br><sub>Python/PyQt · MIT · PyPI</sub> | 530 | 2026‑12 | **9** | channel-first UI · size & ETA preview |
-| 32 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python/Tkinter · MIT · 🪟</sub> | 806 | 2026‑12 | **7** | Windows toast notifications |
+| 32 | [pytube-downloader](https://github.com/thisal-d/pytube-downloader)<br><sub>Python/Tkinter · MIT · 🪟</sub> | 807 | 2026‑12 | **7** | Windows toast notifications |
 | 33 | [Sunder](https://github.com/FrogSnot/Sunder)<br><sub>Tauri · AGPL-3.0 · AUR</sub> | 24 | 2026‑12 | **7** | streaming music player · 10-band EQ |
 | 34 | [VidGrabber](https://github.com/oheyek/VidGrabber)<br><sub>Python/Tkinter · MIT</sub> | 30 | 2026‑12 | **4** |  |
 | 35 | [VidDownloader](https://github.com/AndreaSillano/VidDownloader)<br><sub>Flutter · MIT</sub> | 35 | 2025‑10 | **4** | Flutter UI |
@@ -111,8 +111,8 @@ Features are checked against each app's source code.
 
 | Project | ⭐ | Pushed | Stands out for |
 |---|---:|---|---|
-| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32.1k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
-| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 11.9k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
+| [Seal](https://github.com/JunkFood02/Seal)<br><sub>Kotlin · GPL-3.0 · F-Droid</sub> | 32.2k | 2026‑12 | Material You design · custom yt-dlp command templates · aria2 |
+| [YTDLnis](https://github.com/deniscerri/ytdlnis)<br><sub>Kotlin · GPL-3.0</sub> | 12k | 2026‑12 | channel auto-download · scheduler · cut, crop and metadata editor |
 | [Super Video Downloader](https://github.com/alexch33/super-video-downloader)<br><sub>Kotlin · GPL-3.0</sub> | 1.1k | 2026‑12 | built-in browser with ad blocker · live stream capture · proxy chains |
 
 ## Self-hosted
