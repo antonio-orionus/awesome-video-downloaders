@@ -8,10 +8,10 @@ An app has to meet **all** of these:
 
 - **It downloads something.** Video, music, photos, files, or a library it keeps up to date. Media players and converters that don't download are out. So are plain torrent clients.
 - **People can use it as it is.** It has a window, a web page, a phone app or a command line. Libraries for programmers don't count.
-- **Open source.** All of its source is public under an [OSI-approved license](https://opensource.org/licenses), and nothing in the repo forbids commercial use. When only a part is open, we judge the part you run yourself.
+- **Open source.** All of its source is public under an [OSI-approved license](https://opensource.org/licenses), and nothing in the repo forbids commercial use. When only a part is open, we judge the part you run yourself. A bundled part that is free but not open, such as a RAR unpacker, is fine if the project says so.
 - **Free to use.** Downloading needs no payment, trial or subscription. Paid extras and donations are fine.
 - **Does the job itself.** It downloads on your own device or server, or runs your own download client. Apps that send your link to somebody else's service don't count.
-- **Honest with your data.** It doesn't send your history, cookies or logins anywhere you didn't ask, and it doesn't ask you to weaken your browser's security.
+- **Honest with your data.** It doesn't send your history, cookies or logins anywhere without telling you, and it doesn't ask you to weaken your browser's security.
 - **No DRM breaking.** We don't accept apps that unlock copy-protected content, even with keys or a device file you supply yourself.
 - **No piracy apps.** We don't accept apps that come with a pirate source or show a catalog of pirated content to play or download.
 - **Alive.** There was a commit, a release or a reply from a maintainer in the last 12 months. Updates made only by bots don't count.
