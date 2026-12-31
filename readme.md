@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-64 apps: [Desktop apps](#desktop-apps) (40) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (3) · [Automation](#automation) (10)
+72 apps: [Desktop apps](#desktop-apps) (41) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -41,6 +41,7 @@ Apps with a window, for Windows, macOS and Linux.
 | [Pulsar](https://github.com/FuzjaJadrowa/Pulsar)<br><sub>Tauri, Rust, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/pulsar/)</sub> | Saves your settings as presets and can also convert video files. | Video from many sites | Windows, macOS, Linux | 77 | 20 |
 | [vibedownloader-desktop](https://github.com/naeem5877/vibedownloader-desktop)<br><sub>Electron, TypeScript, React · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/vibedownloader-desktop/)</sub> | Downloads from nine popular sites and has an editor built in. | Only YouTube, Spotify, Instagram and 6 more | Windows, macOS, Linux | 29 | 19 |
 | [MediaGo](https://github.com/mediago-dev/mediago)<br><sub>Electron, Go, React · MIT · [review](https://opensourcedownloaders.com/apps/mediago/)</sub> | Finds the streams on a page in its own browser and records live ones. | Video from many sites | Windows, macOS, Linux | 9.5k | 18 |
+| [KGet](https://github.com/davimf721/KGet)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/kget/)</sub> | One app for videos, torrents, ordinary files and AI models. | Video from many sites, files, torrents | Windows, macOS, Linux | 65 | 18 |
 | [Vividl](https://github.com/Bluegrams/Vividl)<br><sub>C#, WPF · BSD-3-Clause · [review](https://opensourcedownloaders.com/apps/vividl/)</sub> | A Windows app that takes links from the clipboard and converts what it downloads. | Video from many sites | Windows | 1.3k | 17 |
 | [yt-grabber](https://github.com/karenpommeroy/yt-grabber)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/yt-grabber/)</sub> | Saves music from YouTube Music with tags, and makes GIFs. | Video from many sites | Windows | 16 | 17 |
 | [youtube-dl-wpf](https://github.com/database64128/youtube-dl-wpf)<br><sub>C#, WPF · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/youtube-dl-wpf/)</sub> | A small window for the yt-dlp you already have, with presets and your own options. | Video from many sites | Windows | 1.4k | 16 |
@@ -91,6 +92,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ | ✅ |  |  |  |  |  |
 | vibedownloader-desktop | ✅ |  |  | ✅ |  |  |  |
 | MediaGo | ✅ | ✅ |  |  |  |  | ✅ |
+| KGet | ✅ | ✅ | ✅ |  |  |  |  |
 | Vividl | ✅ | ✅ |  |  |  |  |  |
 | yt-grabber | ✅ | ✅ |  |  |  |  |  |
 | youtube-dl-wpf | ✅ | ✅ |  |  |  |  |  |
@@ -136,6 +138,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ | ✅ |  | ✅ |  |  | ✅ | ✅ |  |  |  |
 | vibedownloader-desktop | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
 | MediaGo | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ |  | ✅ |
+| KGet | ✅ | ✅ |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | Vividl | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  |  |
 | yt-grabber | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
 | youtube-dl-wpf | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |  |  |
@@ -181,6 +184,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ | ✅ | ✅ |  |  | ✅ |  |
 | vibedownloader-desktop |  | ✅ | ✅ |  |  |  |  |
 | MediaGo |  |  |  |  | ✅ |  |  |
+| KGet |  |  |  | ✅ | ✅ |  |  |
 | Vividl |  | ✅ | ✅ |  |  |  |  |
 | yt-grabber |  | ✅ | ✅ |  |  | ✅ |  |
 | youtube-dl-wpf |  | ✅ | ✅ |  |  | ✅ |  |
@@ -226,6 +230,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ | ✅ |  | ✅ |  |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |
 | MediaGo | ✅ |  |  |  |  |
+| KGet |  |  |  |  |  |
 | Vividl | ✅ | ✅ |  | ✅ |  |
 | yt-grabber | ✅ |  | ✅ |  |  |
 | youtube-dl-wpf |  |  |  | ✅ |  |
@@ -271,6 +276,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ | ✅ |  |  |
 | vibedownloader-desktop | ✅ |  | ✅ |  |
 | MediaGo |  |  |  |  |
+| KGet |  |  |  |  |
 | Vividl |  |  |  |  |
 | yt-grabber |  |  |  |  |
 | youtube-dl-wpf |  | ✅ |  |  |
@@ -316,6 +322,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar | ✅ |  |  |  |  | ✅ |
 | vibedownloader-desktop | ✅ | ✅ |  |  |  |  |
 | MediaGo | ✅ |  | ✅ | ✅ | ✅ |  |
+| KGet | ✅ |  |  |  | ✅ |  |
 | Vividl |  |  |  |  | ✅ | ✅ |
 | yt-grabber |  | ✅ |  |  |  | ✅ |
 | youtube-dl-wpf | ✅ | ✅ |  |  | ✅ | ✅ |
@@ -361,6 +368,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Pulsar |  |  |  |  | ✅ |  | ✅ |  |  |
 | vibedownloader-desktop | ✅ |  |  |  | ✅ |  | ✅ |  |  |
 | MediaGo | ✅ |  |  |  | ✅ |  |  |  | ✅ |
+| KGet | ✅ | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | Vividl |  | ✅ |  |  |  |  | ✅ |  |  |
 | yt-grabber |  |  |  |  |  |  |  |  |  |
 | youtube-dl-wpf |  |  |  |  |  |  | ✅ |  |  |
@@ -576,6 +584,13 @@ No window: you type commands in a terminal.
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp)<br><sub>Python · Unlicense · [review](https://opensourcedownloaders.com/apps/yt-dlp/)</sub> | The command-line tool inside many apps on this list, with an option for almost everything. | Video from many sites | Windows, macOS, Linux | 220k | 29 |
 | [gallery-dl](https://github.com/mikf/gallery-dl)<br><sub>Python · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/gallery-dl/)</sub> | Downloads picture galleries and collections from image sites, from the command line. | Video from many sites, photo galleries | Windows, macOS, Linux | 21.1k | 18 |
 | [spotDL](https://github.com/spotDL/spotify-downloader)<br><sub>Python · MIT · [review](https://opensourcedownloaders.com/apps/spotdl/)</sub> | Looks up the songs of a playlist on YouTube Music and saves what it finds, with covers and tags. | Only Spotify, YouTube | Windows, macOS, Linux | 27.4k | 17 |
+| [aria2](https://github.com/aria2/aria2)<br><sub>C++ · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/aria2/)</sub> | Downloads files and torrents, and can take one file from several servers at once. | Any file by its link, torrents | Windows, macOS, Linux | 43.9k | 9 |
+| [Surge](https://github.com/SurgeDM/Surge)<br><sub>Go · MIT · [review](https://opensourcedownloaders.com/apps/surge/)</sub> | A download manager inside your terminal, with a queue and a browser extension. | Any file by its link | Windows, macOS, Linux | 3.7k | 9 |
+| [Hydra](https://github.com/Sensifai-BV/hydra)<br><sub>Rust · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/hydra/)</sub> | Takes commands in the style of curl or Wget and gets large files over several connections. | Any file by its link | Windows, macOS, Linux | 1.6k | 9 |
+| [GNU Wget2](https://github.com/rockdaboot/wget2)<br><sub>C · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/wget2/)</sub> | Saves single files or a whole website, and next time fetches only what changed. | Any file by its link | Windows, macOS, Linux | 821 | 9 |
+| [HuggingFace Downloader](https://github.com/bodaay/HuggingFaceModelDownloader)<br><sub>Go · Apache-2.0 · [review](https://opensourcedownloaders.com/apps/huggingface-downloader/)</sub> | Downloads AI models and datasets from Hugging Face, in the terminal or on a web page. | Only Hugging Face | Windows, macOS, Linux, Self-hosted | 1.3k | 6 |
+| [ia-get](https://github.com/wimpysworld/ia-get)<br><sub>Rust · MIT · [review](https://opensourcedownloaders.com/apps/ia-get/)</sub> | Saves a whole item from the Internet Archive, folders included, and checks the files. | Only Internet Archive | Windows, macOS, Linux | 304 | 6 |
+| [Axel](https://github.com/axel-download-accelerator/axel)<br><sub>C · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/axel/)</sub> | A small tool that gets one file over several connections. | Any file by its link | macOS, Linux | 3.4k | 5 |
 
 <details>
 <summary><b>Which app has which feature</b></summary>
@@ -589,6 +604,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ |  |  |  |  |  |
 | gallery-dl | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | spotDL | ✅ |  |  | ✅ |  |  |  |
+| aria2 |  |  | ✅ |  |  |  |  |
+| Surge |  |  |  |  |  |  |  |
+| Hydra |  |  |  |  |  |  |  |
+| GNU Wget2 |  |  |  |  |  |  |  |
+| HuggingFace Downloader |  |  |  |  |  |  |  |
+| ia-get |  |  |  |  |  |  |  |
+| Axel |  |  |  |  |  |  |  |
 
 **Downloading**
 
@@ -597,6 +619,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
 | gallery-dl |  | ✅ |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | spotDL | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+| aria2 |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
+| Surge |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
+| Hydra |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
+| GNU Wget2 |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
+| HuggingFace Downloader |  | ✅ |  |  |  |  |  | ✅ | ✅ |  |  |
+| ia-get |  |  |  |  |  |  |  |  | ✅ | ✅ |  |
+| Axel |  |  |  |  |  |  |  |  | ✅ | ✅ |  |
 
 **Handy extras**
 
@@ -605,6 +634,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | gallery-dl |  |  |  | ✅ | ✅ | ✅ |  |
 | spotDL | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| aria2 |  |  |  | ✅ | ✅ |  |  |
+| Surge |  |  |  | ✅ | ✅ |  |  |
+| Hydra |  |  |  | ✅ | ✅ |  |  |
+| GNU Wget2 |  |  |  | ✅ | ✅ |  |  |
+| HuggingFace Downloader |  |  |  | ✅ | ✅ |  |  |
+| ia-get |  |  |  | ✅ | ✅ |  |  |
+| Axel |  |  |  | ✅ | ✅ |  |  |
 
 **Converting**
 
@@ -613,6 +649,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ |  | ✅ | ✅ |  |
 | gallery-dl | ✅ |  |  |  |  |
 | spotDL | ✅ |  |  |  |  |
+| aria2 |  |  |  |  |  |
+| Surge |  |  |  |  |  |
+| Hydra |  |  |  |  |  |
+| GNU Wget2 |  |  |  |  |  |
+| HuggingFace Downloader |  |  |  |  |  |
+| ia-get |  |  |  |  |  |
+| Axel |  |  |  |  |  |
 
 **Subtitles**
 
@@ -621,6 +664,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ |  |
 | gallery-dl |  |  |  |  |
 | spotDL |  |  |  |  |
+| aria2 |  |  |  |  |
+| Surge |  |  |  |  |
+| Hydra |  |  |  |  |
+| GNU Wget2 |  |  |  |  |
+| HuggingFace Downloader |  |  |  |  |
+| ia-get |  |  |  |  |
+| Axel |  |  |  |  |
 
 **Sign-in and access**
 
@@ -629,6 +679,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ |  |  | ✅ | ✅ |
 | gallery-dl | ✅ | ✅ |  |  | ✅ | ✅ |
 | spotDL |  | ✅ |  |  | ✅ | ✅ |
+| aria2 |  | ✅ |  |  | ✅ |  |
+| Surge | ✅ |  |  |  | ✅ |  |
+| Hydra | ✅ | ✅ |  |  | ✅ |  |
+| GNU Wget2 |  | ✅ |  |  | ✅ |  |
+| HuggingFace Downloader |  |  |  |  | ✅ |  |
+| ia-get |  | ✅ |  |  | ✅ |  |
+| Axel |  |  |  |  | ✅ |  |
 
 **Automation**
 
@@ -637,6 +694,13 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp |  |  |  |  |  |  |  | ✅ |  |
 | gallery-dl |  |  |  |  |  |  |  | ✅ |  |
 | spotDL |  |  |  |  |  |  |  |  |  |
+| aria2 |  |  |  |  |  |  |  |  |  |
+| Surge | ✅ |  |  |  |  |  |  |  |  |
+| Hydra |  |  |  |  |  |  |  |  |  |
+| GNU Wget2 |  |  |  |  |  |  |  | ✅ |  |
+| HuggingFace Downloader |  |  |  |  |  |  |  |  |  |
+| ia-get |  |  |  |  |  |  |  |  |  |
+| Axel |  |  |  |  |  |  |  |  |  |
 
 </details>
 
@@ -646,16 +710,16 @@ These apps follow a list you make, pass the work to your download client and kee
 
 | App | What it does | Runs on | ⭐ |
 | --- | --- | --- | ---: |
-| [Sonarr](https://github.com/Sonarr/Sonarr)<br><sub>C#, .NET, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/sonarr/)</sub> | Keeps a library of TV series in order, in the quality you choose. | Windows, macOS, Linux, Self-hosted | 18.3k |
+| [Sonarr](https://github.com/Sonarr/Sonarr)<br><sub>C#, .NET, React · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/sonarr/)</sub> | Keeps a library of TV series in order, in the quality you choose. | Windows, macOS, Linux, Self-hosted | 18.3k |
 | [Radarr](https://github.com/Radarr/Radarr)<br><sub>C#, .NET, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/radarr/)</sub> | Keeps a film library in order, in the quality you choose. | Windows, macOS, Linux, Self-hosted | 15.1k |
 | [Lidarr](https://github.com/Lidarr/Lidarr)<br><sub>C#, .NET, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/lidarr/)</sub> | Follows artists and albums, and can write the tags into the music files. | Windows, macOS, Linux, Self-hosted | 5.9k |
 | [Bazarr](https://github.com/morpheus65535/bazarr)<br><sub>Python, Flask, React · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/bazarr/)</sub> | Finds subtitles for everything in your Sonarr and Radarr libraries. | Windows, macOS, Linux, Self-hosted | 4.5k |
-| [autobrr](https://github.com/autobrr/autobrr)<br><sub>Go, React · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/autobrr/)</sub> | Watches announce channels in real time and sends matching releases to your arr apps or torrent client. | Windows, macOS, Linux, Self-hosted | 3.3k |
+| [autobrr](https://github.com/autobrr/autobrr)<br><sub>Go, React · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/autobrr/)</sub> | Watches announce channels in real time and sends matching releases to your arr apps or torrent client. | Windows, macOS, Linux, Self-hosted | 3.3k |
 | [Explo](https://github.com/LumePart/Explo)<br><sub>Go, React · MIT · [review](https://opensourcedownloaders.com/apps/explo/)</sub> | Builds playlists of music you may like from your listening history and adds them to your library.<br>⚠ There’s no password at first. | Self-hosted | 2.1k |
-| [Medusa](https://github.com/pymedusa/Medusa)<br><sub>Python, Vue · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/medusa/)</sub> | Follows TV series and anime, finds subtitles, and lets you pick a release by hand. | Windows, macOS, Linux, Self-hosted | 2k |
+| [Medusa](https://github.com/pymedusa/Medusa)<br><sub>Python, Vue · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/medusa/)</sub> | Follows TV series and anime, finds subtitles, and lets you pick a release by hand. | Windows, macOS, Linux, Self-hosted | 2k |
 | [FlexGet](https://github.com/Flexget/Flexget)<br><sub>Python · MIT · [review](https://opensourcedownloaders.com/apps/flexget/)</sub> | Automates downloads from feeds, web pages, lists and searches, all set up in a YAML file. | Windows, macOS, Linux, Self-hosted | 2k |
-| [Mylar3](https://github.com/mylar3/mylar3)<br><sub>Python, CherryPy · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mylar3/)</sub> | Follows comics, with weekly pull lists and story arcs. | Windows, macOS, Linux, Self-hosted | 1.5k |
-| [SickGear](https://github.com/SickGear/SickGear)<br><sub>Python, Tornado · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/sickgear/)</sub> | Follows TV series and anime, and can delete the episodes you’ve watched. | Windows, macOS, Linux, Self-hosted | 811 |
+| [Mylar3](https://github.com/mylar3/mylar3)<br><sub>Python, CherryPy · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/mylar3/)</sub> | Follows comics, with weekly pull lists and story arcs. | Windows, macOS, Linux, Self-hosted | 1.5k |
+| [SickGear](https://github.com/SickGear/SickGear)<br><sub>Python, Tornado · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/sickgear/)</sub> | Follows TV series and anime, and can delete the episodes you’ve watched. | Windows, macOS, Linux, Self-hosted | 811 |
 
 <details>
 <summary><b>Which app has which feature</b></summary>
