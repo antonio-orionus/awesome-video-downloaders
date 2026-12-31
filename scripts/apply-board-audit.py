@@ -19,7 +19,7 @@ import sys
 README = "readme.md"
 BOARD_START = "\n## Cross-platform desktop GUIs\n"
 BOARD_END = "<table>"  # the capabilities matrix
-GROUP_SIZES = [7, 11, 7, 5, 4, 7, 9]
+GROUP_SIZES = [7, 11, 7, 5, 4, 6, 9]
 GROUP_NAMES = ["S", "D", "Q", "P", "Su", "A", "Au"]
 REPO_RE = re.compile(r"github\.com/([\w.-]+/[\w.-]+)")
 
