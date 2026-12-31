@@ -4,6 +4,8 @@
 
 We read an app's code, write down what it can do and who it's for, and warn you about anything that can harm your files or your privacy.
 
+**[opensourcedownloaders.com](https://opensourcedownloaders.com)** has the full reviews, filters and side-by-side comparison.
+
 <!-- apps:start, written by a script: edits here get lost -->
 
 64 apps: [Desktop apps](#desktop-apps) (40) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (3) · [Automation](#automation) (10)
