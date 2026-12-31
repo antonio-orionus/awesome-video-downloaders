@@ -8,7 +8,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-83 apps: [Desktop apps](#desktop-apps) (52) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (10) · [Automation](#automation) (10)
+84 apps: [Desktop apps](#desktop-apps) (52) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
 
 **Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
 
@@ -23,13 +23,13 @@ Apps with a window, for Windows, macOS and Linux.
 | [youwee](https://github.com/vanloctech/youwee)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/youwee/)</sub> | Follows channels, writes subtitles and sums videos up with AI. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.7k | 37 |
 | [Arroxy](https://github.com/Arroxy/Arroxy)<br><sub>Electron, TypeScript, React · AGPL-3.0 · made by this list's maintainer · [review](https://opensourcedownloaders.com/apps/arroxy/)</sub> | Downloads video, sound and photo galleries, with a browser built in. | Video from many sites, photo galleries | Windows, macOS, Linux | 1.1k | 37 |
 | [DownloadCraft](https://github.com/hungry-detective/downloadcraft)<br><sub>Rust, egui · MIT · [review](https://opensourcedownloaders.com/apps/downloadcraft/)</sub> | Files, torrents, video and photo galleries in one app, on a computer and an Android phone. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 227 | 36 |
-| [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mister-download-manager/)</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 28.5k | 35 |
-| [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/prism/)</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, files, torrents | Windows, macOS, Linux | 8.5k | 31 |
+| [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>Rust, egui · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/mister-download-manager/)</sub> | A free replacement for Internet Download Manager, with video, torrents and photo galleries. | Video from many sites, files, torrents, photo galleries | Windows, macOS, Linux, Android | 28.6k | 35 |
+| [Prism](https://github.com/FortoGraphy/prism-download-manager)<br><sub>Tauri, Rust, React · MIT · [review](https://opensourcedownloaders.com/apps/prism/)</sub> | A download manager for files, torrents, video and Hugging Face models. | Video from many sites, files, torrents | Windows, macOS, Linux | 8.6k | 31 |
 | [GDownloader](https://github.com/hstr0100/GDownloader)<br><sub>Java, Swing · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/gdownloader/)</sub> | Downloads the links you copy: video, Spotify music and photo galleries. | Video from many sites, music services, photo galleries | Windows, macOS, Linux | 254 | 31 |
 | [VidBee](https://github.com/nexmoe/VidBee)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/vidbee/)</sub> | Downloads video, writes transcripts on your computer and has an AI assistant built in. | Video from many sites | Windows, macOS, Linux | 11.4k | 29 |
 | [Captae](https://github.com/sol1560/Captae)<br><sub>Tauri, Rust, React · AGPL-3.0 · [review](https://opensourcedownloaders.com/apps/captae/)</sub> | Finds the moment you need by what is said or shown in a video, and saves whole sites. | Video from many sites, photo galleries | Windows, macOS, Linux | 2.8k | 29 |
 | [comine](https://github.com/nichind/comine)<br><sub>Tauri, Rust, Svelte · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/comine/)</sub> | Video, photo galleries and torrents, on a computer or an Android phone. | Video from many sites, torrents, photo galleries | Windows, macOS, Linux, Android | 230 | 29 |
-| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 926 | 28 |
+| [yt-dlp-gui (imsyy)](https://github.com/imsyy/yt-dlp-gui)<br><sub>Tauri, Rust, Vue · MIT · [review](https://opensourcedownloaders.com/apps/yt-dlp-gui-imsyy/)</sub> | Lists whole channels, saves comments and chat, and merges subtitles in two languages. | Video from many sites | Windows, macOS, Linux | 927 | 28 |
 | [ytget-gui](https://github.com/ErfanNamira/ytget-gui)<br><sub>Python, Qt (PySide6) · MIT · [review](https://opensourcedownloaders.com/apps/ytget-gui/)</sub> | YouTube and Spotify playlists, downloaded on a schedule. | Video from many sites, music services | Windows, macOS, Linux | 52 | 28 |
 | [bili-downloader](https://github.com/wangzi6224/bili-downloader)<br><sub>Electron, TypeScript, React · MIT · [review](https://opensourcedownloaders.com/apps/bili-downloader/)</sub> | Downloads from Bilibili and YouTube, and follows the creators you choose. | Only Bilibili, YouTube, Douyin | Windows, macOS, Linux | 14 | 28 |
 | [Parabolic](https://github.com/NickvisionApps/Parabolic)<br><sub>C#, .NET, GTK and WinUI · MIT · [review](https://opensourcedownloaders.com/apps/parabolic/)</sub> | A native app for Linux, Windows and macOS that takes a whole list of links at once. | Video from many sites | Windows, macOS, Linux | 8.1k | 25 |
@@ -672,6 +672,7 @@ No window: you type commands in a terminal.
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp)<br><sub>Python · Unlicense · [review](https://opensourcedownloaders.com/apps/yt-dlp/)</sub> | The command-line tool inside many apps on this list, with an option for almost everything. | Video from many sites | Windows, macOS, Linux | 220k | 29 |
 | [gallery-dl](https://github.com/mikf/gallery-dl)<br><sub>Python · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/gallery-dl/)</sub> | Downloads picture galleries and collections from image sites, from the command line. | Video from many sites, photo galleries | Windows, macOS, Linux | 21.1k | 18 |
 | [spotDL](https://github.com/spotDL/spotify-downloader)<br><sub>Python · MIT · [review](https://opensourcedownloaders.com/apps/spotdl/)</sub> | Looks up the songs of a playlist on YouTube Music and saves what it finds, with covers and tags. | Only Spotify, YouTube | Windows, macOS, Linux | 27.4k | 17 |
+| [aria2-next](https://github.com/AnInsomniacy/aria2-next)<br><sub>C++ · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/aria2-next/)</sub> | Takes aria2’s commands and gets files, torrents and video streams. | Any file by its link, torrents | Windows, macOS, Linux, Android | 947 | 15 |
 | [aria2](https://github.com/aria2/aria2)<br><sub>C++ · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/aria2/)</sub> | Downloads files and torrents, and can take one file from several servers at once. | Any file by its link, torrents | Windows, macOS, Linux | 44k | 9 |
 | [Surge](https://github.com/SurgeDM/Surge)<br><sub>Go · MIT · [review](https://opensourcedownloaders.com/apps/surge/)</sub> | A download manager inside your terminal, with a queue and a browser extension. | Any file by its link | Windows, macOS, Linux | 3.7k | 9 |
 | [Hydra](https://github.com/Sensifai-BV/hydra)<br><sub>Rust · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/hydra/)</sub> | Takes commands in the style of curl or Wget and gets large files over several connections. | Any file by its link | Windows, macOS, Linux | 1.6k | 9 |
@@ -692,6 +693,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ |  |  |  |  |  |
 | gallery-dl | ✅ | ✅ |  |  | ✅ |  | ✅ |
 | spotDL | ✅ |  |  | ✅ |  |  |  |
+| aria2-next |  |  | ✅ |  |  |  |  |
 | aria2 |  |  | ✅ |  |  |  |  |
 | Surge |  |  |  |  |  |  |  |
 | Hydra |  |  |  |  |  |  |  |
@@ -707,6 +709,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ |
 | gallery-dl |  | ✅ |  |  | ✅ | ✅ |  |  | ✅ | ✅ |  |
 | spotDL | ✅ | ✅ |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |  |  |
+| aria2-next | ✅ | ✅ |  | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ |
 | aria2 |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | Surge |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
 | Hydra |  |  |  |  |  | ✅ |  | ✅ | ✅ | ✅ |  |
@@ -722,6 +725,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
 | gallery-dl |  |  |  | ✅ | ✅ | ✅ |  |
 | spotDL | ✅ | ✅ | ✅ |  |  | ✅ |  |
+| aria2-next |  |  |  | ✅ | ✅ |  |  |
 | aria2 |  |  |  | ✅ | ✅ |  |  |
 | Surge |  |  |  | ✅ | ✅ |  |  |
 | Hydra |  |  |  | ✅ | ✅ |  |  |
@@ -737,6 +741,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ |  | ✅ | ✅ |  |
 | gallery-dl | ✅ |  |  |  |  |
 | spotDL | ✅ |  |  |  |  |
+| aria2-next |  |  |  |  |  |
 | aria2 |  |  |  |  |  |
 | Surge |  |  |  |  |  |
 | Hydra |  |  |  |  |  |
@@ -752,6 +757,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ | ✅ |  |
 | gallery-dl |  |  |  |  |
 | spotDL |  |  |  |  |
+| aria2-next | ✅ | ✅ |  |  |
 | aria2 |  |  |  |  |
 | Surge |  |  |  |  |
 | Hydra |  |  |  |  |
@@ -767,6 +773,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp | ✅ | ✅ |  |  | ✅ | ✅ |
 | gallery-dl | ✅ | ✅ |  |  | ✅ | ✅ |
 | spotDL |  | ✅ |  |  | ✅ | ✅ |
+| aria2-next |  | ✅ |  |  | ✅ |  |
 | aria2 |  | ✅ |  |  | ✅ |  |
 | Surge | ✅ |  |  |  | ✅ |  |
 | Hydra | ✅ | ✅ |  |  | ✅ |  |
@@ -782,6 +789,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | yt-dlp |  |  |  |  |  |  |  | ✅ |  |
 | gallery-dl |  |  |  |  |  |  |  | ✅ |  |
 | spotDL |  |  |  |  |  |  |  |  |  |
+| aria2-next |  |  |  |  |  |  |  |  |  |
 | aria2 |  |  |  |  |  |  |  |  |  |
 | Surge | ✅ |  |  |  |  |  |  |  |  |
 | Hydra |  |  |  |  |  |  |  |  |  |
