@@ -45,10 +45,8 @@ In board order.
 | FastDownloader | 2026-11-25 | Source (`fec7981`) |
 | arcdlp | 2026-11-25 | Source (`ee1b41f`) |
 | yt-channel-downloader | 2026-11-25 | Source (`f682e60`) |
-| YT-Forge | 2026-11-25 | Source (`4c3793d`) |
 | pytube-downloader | 2026-11-25 | Source (`c501ed5`) |
 | Sunder | 2026-11-25 | Source (`038efeb`) |
-| avrix-downloader | 2026-11-25 | Source (`22ac3b7`) |
 | VidGrabber | 2026-11-25 | Source (`24d8f8b`) |
 | VidDownloader | 2026-11-25 | Source (`3003517`) |
 
@@ -56,6 +54,7 @@ In board order.
 
 | Date | Project | Depth | Changes |
 |---|---|---|---|
+| 2026-12-31 | YT-Forge, avrix-downloader | License | Removed from the board: YT-Forge moved from MIT to PolyForm Noncommercial and avrix-downloader from MIT to PolyForm Strict. Neither license is open source, so both fail the **Open source** criterion. The board has 35 rows. |
 | 2026-12-31 | All rows | Column removed | The **Cookie-free anti-bot** column is gone. Arroxy, GDownloader, yt-dlp-gui (imsyy), neodlp, yt-grabber and YT-Forge had it, so each scores one less. No other cells changed. |
 | 2026-12-31 | Ghost Downloader, mediaharbor | Listing rules | Removed from the board: neither meets the listing rules. Maglev and YTPTube left the other tables for the same reason. The board has 37 rows. |
 | 2026-12-28 | YoutubeDownloader (Tyrrrz) | Source (`559fcce`, 1.17.2 plus the commits after it) | New row (Tyrrrz/YoutubeDownloader, C#/Avalonia, MIT). Credited 15: YouTube; Audio-only, Format picker, HDR (the picker shows YouTube's own quality labels), Playlists, URL list, Text search, Concurrent downloads (1 to 10), Skip downloaded (skips files that already exist, off by default); Metadata embed, Thumbnail embed, Filename templates; Convert / transcode (MP3 through FFmpeg); Embed in container; In-app sign-in. It downloads with the author's YoutubeExplode library, not yt-dlp. Not credited: 1000+ sites (YouTube only), Auto-retry (only the library's own segment retries), Resume on restart (the queue isn't saved), Live recording (a Live label only), Cookies from browser (its own login window only), In-app browser, Proxy, Auto-update yt-dlp, Channel / RSS auto, Clipboard watch, and the remaining columns. #28. The board has 39 rows. |
