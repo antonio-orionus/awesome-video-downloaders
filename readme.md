@@ -10,7 +10,7 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 96 apps: [Desktop apps](#desktop-apps) (54) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Torrent clients](#torrent-clients) (10) · [Automation](#automation) (10)
 
-**Features** is how many of the 49 features we look for an app has; for torrent clients, it's of 24. More isn't always better: an app made for one site needs fewer.
+**Features** is how many of the 49 features we look for an app has; for torrent clients, it's of 25. More isn't always better: an app made for one site needs fewer.
 
 ## Desktop apps
 
@@ -824,7 +824,7 @@ Apps made for torrents, on computers, phones and servers.
 | --- | --- | --- | ---: | ---: |
 | [BoltTorrent](https://github.com/Piwqust/BoltTorrent)<br><sub>Rust, GPUI · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/bolttorrent/)</sub> | A new torrent client that works like qBittorrent, takes over its list and plays files early. | Windows, macOS, Linux, Self-hosted | 707 | 23 |
 | [qBittorrent](https://github.com/qbittorrent/qBittorrent)<br><sub>C++, Qt, libtorrent · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/qbittorrent/)</sub> | A full torrent client with queues, feeds, categories and a page you can open in a browser. | Windows, macOS, Linux, Self-hosted | 43.3k | 21 |
-| [qBittorrent Enhanced Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition)<br><sub>C++, Qt, libtorrent · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/qbittorrent-enhanced-edition/)</sub> | qBittorrent with extra ways to block apps that take from others and give nothing back. | Windows, macOS, Linux, Self-hosted | 27.3k | 20 |
+| [qBittorrent Enhanced Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition)<br><sub>C++, Qt, libtorrent · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/qbittorrent-enhanced-edition/)</sub> | qBittorrent with extra ways to block apps that take from others and give nothing back. | Windows, macOS, Linux, Self-hosted | 27.3k | 21 |
 | [Deluge](https://github.com/deluge-torrent/deluge)<br><sub>Python, GTK, libtorrent · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/deluge/)</sub> | A torrent client in two parts: a service that downloads, and a window, web page or terminal to control it.<br>⚠ Change the password of its web page.<br>⚠ Security fixes are waiting for a release. | Windows, Linux, Self-hosted | 1.8k | 20 |
 | [KTorrent](https://github.com/KDE/ktorrent)<br><sub>C++, Qt, KDE Frameworks · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/ktorrent/)</sub> | KDE’s torrent client for Linux, with most extras as plugins you switch on. | Linux | 98 | 17 |
 | [Transmission](https://github.com/transmission/transmission)<br><sub>C++, GTK, Qt, AppKit · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/transmission/)</sub> | A small torrent client that looks at home on Mac, Windows and Linux, and also runs on servers. | Windows, macOS, Linux, Self-hosted | 15.7k | 16 |
@@ -885,18 +885,18 @@ A blank cell means we didn't find it, not that it's certainly missing.
 
 **Connection**
 
-| App | Stays on one connection | Proxy for torrents | Encrypted connections | Block list | Version 2 torrents |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| BoltTorrent | ✅ | ✅ | ✅ | ✅ | ✅ |
-| qBittorrent | ✅ | ✅ | ✅ | ✅ | ✅ |
-| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ | ✅ |  |
-| Deluge | ✅ | ✅ | ✅ | ✅ | ✅ |
-| KTorrent |  | ✅ | ✅ | ✅ |  |
-| Transmission |  |  | ✅ | ✅ |  |
-| LibreTorrent |  | ✅ | ✅ | ✅ | ✅ |
-| rTorrent | ✅ | ✅ | ✅ | ✅ |  |
-| rqbit | ✅ | ✅ |  | ✅ |  |
-| PikaTorrent |  |  | ✅ |  |  |
+| App | Stays on one connection | Proxy for torrents | Encrypted connections | Block list | Blocks unfair clients | Version 2 torrents |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| Deluge | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+| KTorrent |  | ✅ | ✅ | ✅ |  |  |
+| Transmission |  |  | ✅ | ✅ |  |  |
+| LibreTorrent |  | ✅ | ✅ | ✅ |  | ✅ |
+| rTorrent | ✅ | ✅ | ✅ | ✅ |  |  |
+| rqbit | ✅ | ✅ |  | ✅ |  |  |
+| PikaTorrent |  |  | ✅ |  |  |  |
 
 **Does by itself**
 
@@ -1122,6 +1122,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Proxy for torrents | Sends the traffic with other people and with trackers through a proxy | A proxy used only for web requests |
 | Encrypted connections | Supports encrypted connections to other people’s apps |  |
 | Block list | Blocks a list of addresses |  |
+| Blocks unfair clients | Recognizes apps known for taking without sharing, and blocks them by itself | A list of addresses; blocking somebody by hand |
 | Version 2 torrents | Downloads torrents made only for version 2 of BitTorrent | Using the version 1 part of a torrent made for both |
 | Follows feeds | Reads RSS feeds and adds new torrents by rules you set |  |
 | Watches a folder | Adds torrent files that appear in a folder |  |
