@@ -6,7 +6,7 @@ Thanks for helping! You can suggest an app, correct one, or tell us that somethi
 
 An app has to meet **all** of these:
 
-- **It downloads something.** Video, music, photos, files, or a library it keeps up to date. Media players and converters that don't download are out. So are plain torrent clients.
+- **It downloads something.** Video, music, photos, files, torrents, or a library it keeps up to date. Media players and converters that don't download are out.
 - **People can use it as it is.** It has a window, a web page, a phone app or a command line. Libraries for programmers don't count.
 - **Open source.** All of its source is public under an [OSI-approved license](https://opensource.org/licenses), and nothing in the repo forbids commercial use. When only a part is open, we judge the part you run yourself. A bundled part that is free but not open, such as a RAR unpacker, is fine if the project says so.
 - **Free to use.** Downloading needs no payment, trial or subscription. Paid extras and donations are fine.

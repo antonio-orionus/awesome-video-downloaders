@@ -1,6 +1,6 @@
 # Awesome Downloaders [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Free, open-source downloaders for video, music, photos and files, each one checked in its source code.
+> Free, open-source downloaders for video, music, photos, files and torrents, each one checked in its source code.
 
 We read an app's code, write down what it can do and who it's for, and warn you about anything that can harm your files or your privacy.
 
@@ -8,9 +8,9 @@ We read an app's code, write down what it can do and who it's for, and warn you 
 
 <!-- apps:start, written by a script: edits here get lost -->
 
-86 apps: [Desktop apps](#desktop-apps) (54) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Automation](#automation) (10)
+96 apps: [Desktop apps](#desktop-apps) (54) · [Android apps](#android-apps) (4) · [Self-hosted apps](#self-hosted-apps) (7) · [Command-line tools](#command-line-tools) (11) · [Torrent clients](#torrent-clients) (10) · [Automation](#automation) (10)
 
-**Features** is how many of the 49 features we look for an app has. More isn't always better: an app made for one site needs fewer.
+**Features** is how many of the 49 features we look for an app has; for torrent clients, it's of 24. More isn't always better: an app made for one site needs fewer.
 
 ## Desktop apps
 
@@ -816,6 +816,120 @@ A blank cell means we didn't find it, not that it's certainly missing.
 
 </details>
 
+## Torrent clients
+
+Apps made for torrents, on computers, phones and servers.
+
+| App | What it does | Runs on | ⭐ | Features |
+| --- | --- | --- | ---: | ---: |
+| [BoltTorrent](https://github.com/Piwqust/BoltTorrent)<br><sub>Rust, GPUI · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/bolttorrent/)</sub> | A new torrent client that works like qBittorrent, takes over its list and plays files early. | Windows, macOS, Linux, Self-hosted | 707 | 23 |
+| [qBittorrent](https://github.com/qbittorrent/qBittorrent)<br><sub>C++, Qt, libtorrent · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/qbittorrent/)</sub> | A full torrent client with queues, feeds, categories and a page you can open in a browser. | Windows, macOS, Linux, Self-hosted | 43.3k | 21 |
+| [qBittorrent Enhanced Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition)<br><sub>C++, Qt, libtorrent · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/qbittorrent-enhanced-edition/)</sub> | qBittorrent with extra ways to block apps that take from others and give nothing back. | Windows, macOS, Linux, Self-hosted | 27.3k | 20 |
+| [Deluge](https://github.com/deluge-torrent/deluge)<br><sub>Python, GTK, libtorrent · GPL-3.0-or-later · [review](https://opensourcedownloaders.com/apps/deluge/)</sub> | A torrent client in two parts: a service that downloads, and a window, web page or terminal to control it.<br>⚠ Change the password of its web page.<br>⚠ Security fixes are waiting for a release. | Windows, Linux, Self-hosted | 1.8k | 20 |
+| [KTorrent](https://github.com/KDE/ktorrent)<br><sub>C++, Qt, KDE Frameworks · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/ktorrent/)</sub> | KDE’s torrent client for Linux, with most extras as plugins you switch on. | Linux | 98 | 17 |
+| [Transmission](https://github.com/transmission/transmission)<br><sub>C++, GTK, Qt, AppKit · GPL-2.0-or-later · [review](https://opensourcedownloaders.com/apps/transmission/)</sub> | A small torrent client that looks at home on Mac, Windows and Linux, and also runs on servers. | Windows, macOS, Linux, Self-hosted | 15.7k | 16 |
+| [LibreTorrent](https://github.com/proninyaroslav/libretorrent)<br><sub>Java, libtorrent · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/libretorrent/)</sub> | A full torrent client for Android phones, tablets and TVs, without ads.<br>⚠ Moving a download replaces files. | Android | 4.3k | 15 |
+| [rTorrent](https://github.com/rakshasa/rtorrent)<br><sub>C++, ncurses · GPL-2.0 · [review](https://opensourcedownloaders.com/apps/rtorrent/)</sub> | A torrent client for the terminal that you set up in a text file.<br>⚠ Be careful with remote control. | Linux, macOS | 4.9k | 12 |
+| [rqbit](https://github.com/ikatson/rqbit)<br><sub>Rust, React, Tauri · Apache-2.0 · [review](https://opensourcedownloaders.com/apps/rqbit/)</sub> | One small program that downloads torrents from the terminal or a page in your browser.<br>⚠ It replaces files with the same name. | Windows, macOS, Linux, Self-hosted | 2.1k | 11 |
+| [PikaTorrent](https://github.com/G-Ray/pikatorrent)<br><sub>Flutter, Dart, Transmission’s engine · GPL-3.0 · [review](https://opensourcedownloaders.com/apps/pikatorrent/)</sub> | A simple torrent client for computers and Android, with a player that starts before the download ends. | Windows, macOS, Linux, Android | 1k | 6 |
+
+<details>
+<summary><b>Which app has which feature</b></summary>
+
+A blank cell means we didn't find it, not that it's certainly missing.
+
+**Files**
+
+| App | Choice of files | Important files first | Downloads in order | Plays while it downloads |
+| --- | :---: | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ |  |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ |  |
+| Deluge | ✅ | ✅ | ✅ |  |
+| KTorrent | ✅ | ✅ |  |  |
+| Transmission | ✅ | ✅ |  |  |
+| LibreTorrent | ✅ | ✅ | ✅ | ✅ |
+| rTorrent | ✅ | ✅ |  |  |
+| rqbit | ✅ |  | ✅ | ✅ |
+| PikaTorrent | ✅ |  |  | ✅ |
+
+**Sharing**
+
+| App | Stops at a share ratio | Stops sharing after a time | Makes torrents |
+| --- | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ |
+| Deluge | ✅ |  | ✅ |
+| KTorrent | ✅ | ✅ | ✅ |
+| Transmission | ✅ | ✅ | ✅ |
+| LibreTorrent |  |  | ✅ |
+| rTorrent | ✅ |  |  |
+| rqbit |  |  | ✅ |
+| PikaTorrent |  |  |  |
+
+**Speed and queue**
+
+| App | Speed limit | Speed by timetable | A queue |
+| --- | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ |
+| Deluge | ✅ | ✅ | ✅ |
+| KTorrent | ✅ | ✅ | ✅ |
+| Transmission | ✅ | ✅ | ✅ |
+| LibreTorrent | ✅ |  | ✅ |
+| rTorrent | ✅ |  | ✅ |
+| rqbit | ✅ |  |  |
+| PikaTorrent | ✅ |  | ✅ |
+
+**Connection**
+
+| App | Stays on one connection | Proxy for torrents | Encrypted connections | Block list | Version 2 torrents |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ | ✅ | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ | ✅ | ✅ |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ | ✅ |  |
+| Deluge | ✅ | ✅ | ✅ | ✅ | ✅ |
+| KTorrent |  | ✅ | ✅ | ✅ |  |
+| Transmission |  |  | ✅ | ✅ |  |
+| LibreTorrent |  | ✅ | ✅ | ✅ | ✅ |
+| rTorrent | ✅ | ✅ | ✅ | ✅ |  |
+| rqbit | ✅ | ✅ |  | ✅ |  |
+| PikaTorrent |  |  | ✅ |  |  |
+
+**Does by itself**
+
+| App | Follows feeds | Watches a folder | Starts a program when done | Moves finished files |
+| --- | :---: | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ | ✅ |
+| qBittorrent | ✅ | ✅ | ✅ | ✅ |
+| qBittorrent Enhanced Edition | ✅ | ✅ | ✅ | ✅ |
+| Deluge |  | ✅ | ✅ | ✅ |
+| KTorrent | ✅ | ✅ |  | ✅ |
+| Transmission |  | ✅ | ✅ | ✅ |
+| LibreTorrent | ✅ | ✅ |  | ✅ |
+| rTorrent |  | ✅ | ✅ |  |
+| rqbit |  | ✅ |  |  |
+| PikaTorrent |  |  |  |  |
+
+**Order and control**
+
+| App | Labels | Takes over your list | Page in your browser | Works with other programs | Add-ons |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| BoltTorrent | ✅ | ✅ | ✅ | ✅ |  |
+| qBittorrent | ✅ |  | ✅ | ✅ |  |
+| qBittorrent Enhanced Edition | ✅ |  | ✅ | ✅ |  |
+| Deluge | ✅ |  | ✅ | ✅ | ✅ |
+| KTorrent | ✅ |  |  | ✅ | ✅ |
+| Transmission | ✅ |  | ✅ | ✅ |  |
+| LibreTorrent | ✅ |  |  |  |  |
+| rTorrent |  |  |  | ✅ |  |
+| rqbit |  |  | ✅ | ✅ |  |
+| PikaTorrent | ✅ |  |  |  |  |
+
+</details>
+
 ## Automation
 
 These apps follow a list you make, pass the work to your download client and keep your library sorted.
@@ -933,7 +1047,7 @@ A blank cell means we didn't find it, not that it's certainly missing.
 ## What each feature means
 
 <details>
-<summary><b>All apps except Automation</b></summary>
+<summary><b>All apps except Torrent clients and Automation</b></summary>
 
 | Feature | Counts | Doesn't count |
 |---|---|---|
@@ -986,6 +1100,38 @@ A blank cell means we didn't find it, not that it's certainly missing.
 | Keeps yt-dlp up to date | Checks for a new yt-dlp by itself and updates it, on its own or on one click | Updating only when the user goes looking |
 | Plugins | Installs third-party plugins into the app, including yt-dlp plugins it imports and loads |  |
 | Works with AI agents | Exposes the app's features to AI agents over the Model Context Protocol | Code behind an unreleased flag |
+
+</details>
+
+<details>
+<summary><b>Torrent clients</b></summary>
+
+| Feature | Counts | Doesn't count |
+|---|---|---|
+| Choice of files | Lets you choose which files of a torrent to download, before it starts or while it runs |  |
+| Important files first | Gives some files or pieces a higher priority than others |  |
+| Downloads in order | Downloads a torrent from its beginning to its end, always or with a switch in the app | A setting only in a configuration file when the app has a window; an order used only while a file is playing |
+| Plays while it downloads | Plays a file before it’s complete, and you can skip ahead | Only opening the unfinished file in another program |
+| Stops at a share ratio | Stops sharing by itself after uploading as much as you choose, compared with what it downloaded |  |
+| Stops sharing after a time | Stops sharing by itself after a set time, or after a set time in which nobody downloaded from you |  |
+| Makes torrents | Makes a torrent from your own files |  |
+| Speed limit | Caps the download and upload speed |  |
+| Speed by timetable | Changes the speed limits by the time of day | Only starting and stopping the app at set times |
+| A queue | Limits how many torrents run at once; the rest wait |  |
+| Stays on one connection | You choose one network connection for torrents, and they stop instead of using another one when it drops | A choice that falls back to another connection |
+| Proxy for torrents | Sends the traffic with other people and with trackers through a proxy | A proxy used only for web requests |
+| Encrypted connections | Supports encrypted connections to other people’s apps |  |
+| Block list | Blocks a list of addresses |  |
+| Version 2 torrents | Downloads torrents made only for version 2 of BitTorrent | Using the version 1 part of a torrent made for both |
+| Follows feeds | Reads RSS feeds and adds new torrents by rules you set |  |
+| Watches a folder | Adds torrent files that appear in a folder |  |
+| Starts a program when done | Starts a program or script of yours when a torrent is finished |  |
+| Moves finished files | Moves finished files to another folder, or keeps unfinished ones apart |  |
+| Labels | Sorts torrents by categories or tags |  |
+| Takes over your list | Takes over the torrents of another client | Adding files you already have, one torrent at a time |
+| Page in your browser | Has its own page to control it from a browser |  |
+| Works with other programs | Lets other programs control it over an interface made for that |  |
+| Add-ons | Can be extended with plugins | Plugins that only add sites to a search |
 
 </details>
 
